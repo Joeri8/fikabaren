@@ -14,15 +14,29 @@
   veckovis Lighthouse efter aktivering och 90 dagars artifact-historik.
 - Tester av saknad/fel publicerad version och felaktiga HTTP-svar.
 
-### Ändrat – förberett, inte verifierat i drift
+### Ändrat
 
 - Production-konfiguration för SPA-rewrite och cache, med lång cache enbart
   för hashade assets. Vites filnamnsmallar använder innehållshash.
 
+### Verifierat
+
+- Publicerad routing, cache-headers, gzip/Brotli, Cloudflare HIT och SHA för
+  deployment a79a744 dokumenterade i HTTP-/deployment-efterrapporterna.
+- Användaren har verifierat lyckad Build och Lighthouse i CI #13, försök 2,
+  samt Availability och Lighthouse i Production monitoring #1 med artifacts.
+- Repository-variabeln `PRODUCTION_MEASUREMENTS_ENABLED=true` är aktiverad
+  enligt användaren. Schema och konfigurerad lagringstid har kontrollerats:
+  Build 7 dagar, Lighthouse-/monitoringrapporter 90 dagar.
+- Jobbtider, artifact-storlekar, källavgränsning och hur historiken bevaras
+  dokumenteras i [actions-verification.md](reports/devops/actions-verification.md).
+
 ### Kvar före slutversion
 
-- Granska/merga ändringar, tillämpa production-inställningar i Render och
-  verifiera verkliga efterheaders.
-- Merga och publicera Jonatans frontendoptimeringar före slutmätningen.
+- Granska dokumentationsuppdateringen och kontrollera kommande schemalagda
+  monitoringkörningar samt arkivera viktiga artifacts innan de löper ut.
+- Kontrollera att alla avsedda frontendoptimeringar är publicerade och att
+  rätt SHA används före slutmätningen. Inga slutresultat för senaste main
+  påstås utifrån de tidigare redovisade Actions-körningarna.
 - Kör slutmätning med befintligt mätskript och dokumentera jämförelsen.
 - Skapa sluttagg först efter granskning. Inga befintliga taggar ändras.

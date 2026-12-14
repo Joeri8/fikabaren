@@ -49,9 +49,12 @@ publicering väntar. **Slutsats:** Initial JS-fil blev mindre utan nya bibliotek
 ## Status och avgränsning
 
 Utvecklingen startade från `origin/main` af3dca7. Denna dokumentationsuppdatering
-utgår från senaste hämtade `origin/main` a79a744, 2026-12-14, som innehåller
-både DevOps-arbetet och Jonatans bildoptimeringar. Production har verifierats
-mot samma commit. Baseline-branschen och taggen `v0.1.0-baseline`
+utgår från senaste hämtade `origin/main` af90f00, 2026-12-14, som innehåller
+DevOps-arbetet och Jonatans bild-, JavaScript- och tillgänglighetsändringar.
+Den sparade HTTP-efterverifieringen gäller tidigare deployment a79a744;
+Actions-resultaten nedan gäller de körningar användaren redovisat och är
+inte nya slutmätningar eller bevis för publicering av senaste main.
+Baseline-branschen och taggen `v0.1.0-baseline`
 ska lämnas oförändrade. Inga ändringar görs i `src/`, `public/` eller HTML-mallen.
 Jonatan ansvarar för frontendoptimeringarna. Inga slutmätningar har körts här.
 
@@ -196,6 +199,11 @@ annan hårdvara/webbläsare och jämförs främst med tidigare Actions-körninga
 
 ### Aktivering efter granskning
 
+Status 2026-12-14: användaren har satt repository-variabeln
+`PRODUCTION_MEASUREMENTS_ENABLED=true` och verifierat lyckade CI-/monitoringjobb
+i GitHub. Nedanstående punkter är konfigurationsreferens, inte en uppmaning
+att skapa variabeln igen.
+
 1. Caching, CI/CD och monitoring finns nu i main via granskade merges; ingen
    ytterligare merge behövs för att få med dessa områden.
 2. På production i Render: välj **Auto-Deploy: On Commit** och använd den
@@ -215,12 +223,31 @@ Lokal verifiering: `npm run build`, hashkontroll och
 `node --test --test-isolation=none scripts/devops.test.mjs` lyckades.
 Samtliga fem tester passerade (rätt SHA, fel SHA, olika HTML-resurser, saknad
 markör och HTML i stället för JSON). `actionlint` 1.7.12 godkände workflow-filen.
-Full kedja Render → publicerad SHA → Lighthouse är ännu inte verifierad i drift.
+Kedjan med publiceringskontroll och Lighthouse har därefter lyckats i CI #13,
+försök 2, enligt användarens kontroll i GitHub. Resultat och källavgränsning
+finns i [actions-verification.md](reports/devops/actions-verification.md).
 En tidigare kontroll före konfigureringen stoppades som avsett eftersom
 versionsmarkören saknades; se [deployment-before.json](reports/devops/deployment-before.json).
 Efter publiceringen passerade kontrollen av exakt SHA och matchande HTML;
 se [deployment-after.json](reports/devops/deployment-after.json). Ingen av
 dessa HTTP-/versionskontroller startade någon Lighthouse-mätning.
+
+### Verifierade GitHub Actions-resultat
+
+Användaren har verifierat följande i GitHub Actions. Agenten har inte läst
+autentiserad körstatus eller laddat ned artifacts. Tiderna är jobbtider och
+storlekarna gäller artifacts, inte webbplatsens prestandamått.
+
+| Körning | Jobb | Resultat | Jobbtid | Artifact-storlek |
+|---|---|---|---|---|
+| CI #13, försök 2 | Build | Lyckades | 17 s | Build: 861 KB |
+| CI #13, försök 2 | Lighthouse | Lyckades | 45 s | Lighthouse: 458 KB |
+| Production monitoring #1 | Availability | Lyckades | 9 s | Uptime: 544 bytes |
+| Production monitoring #1 | Lighthouse | Lyckades | 50 s | Performance: 460 KB |
+
+Inga Lighthouse-poäng eller medianer kan härledas ur dessa tider/storlekar.
+Detta verifierar de redovisade körningarna, inte femkörnings-slutmätningen.
+Inga ytterligare körningar startades under denna dokumentationsuppdatering.
 
 ## Monitoring – feature/monitoring
 
@@ -228,6 +255,11 @@ Branchen bygger på `feature/ci-cd`. `monitoring.yml` kör HTTP-kontroller var
 sjätte timme, minut 17 (00:17, 06:17, 12:17 och 18:17 UTC). Varje måndag
 07:37 UTC körs också en kontroll och, efter aktivering, Lighthouse-stickprov.
 GitHubs schema kan försenas och körs först när workflow finns på default branch.
+Cron-uttrycken har kontrollerats i senaste main: `17 */6 * * *` och
+`37 7 * * 1`. I december är svensk tid 01:17, 07:17, 13:17 och 19:17 samt
+måndag 08:37. Sommartid ändras svensk klocktid eftersom cron ligger kvar i UTC.
+Den veckovisa körningen gör även en extra HTTP-kontroll. Push/merge startar
+inte monitoring; manuell start eller schemat krävs.
 
 `scripts/monitor.mjs` kontrollerar `/`, `/meny` och `/om-oss`: HTTP 200,
 HTML och React-roten krävs. Nätverksfel eller timeout efter 15 sekunder ger
@@ -243,6 +275,14 @@ misslyckade körningar har artifacts med 90 dagars retention. Ladda ned äldre
 resultat innan dess om längre historik behövs. Ingen historik skrivs som
 automatiska Git-commits och inga externa betaltjänster behövs. Actions använder
 GitHubs runner-/lagringskvot; rapporterna är inte obegränsat permanenta.
+Lagringstiderna har kontrollerats i workflow-filerna: Build 7 dagar, CI
+Lighthouse 90 dagar, monitoringens uptime och performance 90 dagar vardera.
+Historiken består av separata körningars artifacts med run-ID, och för
+monitoring även försöksnummer. Den är inte en automatiskt committad loggfil.
+Runnerns `reports/monitoring/` och `reports/deployments/` ignoreras av Git.
+Viktiga rapporter behöver laddas ned före utgångsdatum för längre arkivering;
+kontrollera faktiskt utgångsdatum i GitHub om repository-/organisationspolicy
+begränsar lagringen. Se [lagringsöversikten](reports/devops/actions-verification.md).
 
 Manuell start efter merge: Actions → Production monitoring → Run workflow →
 branch main. Låt Lighthouse vara avstängt för enbart HTTP-kontroll. För
@@ -256,9 +296,11 @@ godkändes av actionlint 1.7.12. HTTP-monitoreringen före konfigureringen rappo
 Det gav korrekt felstatus. Se [monitoring-before.json](reports/devops/monitoring-before.json).
 Den sparade efterverifieringen visar nu HTTP 200 och giltig versionsmarkör;
 de gamla felen beskriver alltså före-läget. Ingen Lighthouse-mätning startades.
-GitHub Actions-körningarnas status kunde
-inte läsas med tillgänglig API-åtkomst; att filerna är pushade och lokalt
-validerade är inte bevis för en lyckad körning på GitHub.
+Tidigare kunde agenten inte läsa GitHub Actions-status. Användaren har nu
+verifierat lyckad Availability och Lighthouse i Production monitoring #1,
+med sparade uptime-/performance-artifacts enligt tabellen ovan. Detta visar
+att monitoringjobben fungerade vid körningen. En framtida automatisk
+cron-start och artifact-innehåll/utgångsdatum har inte verifierats av agenten.
 
 ## Mergehistorik och kvarvarande manuellt arbete
 
@@ -268,19 +310,22 @@ CI/CD in i caching via [PR #4](https://github.com/Joeri8/fikabaren/pull/4).
 [PR #7](https://github.com/Joeri8/fikabaren/pull/7) tog därefter resterande
 DevOps-arbete till main (a79a744). Jonatans bildoptimeringar finns kvar från
 [PR #6](https://github.com/Joeri8/fikabaren/pull/6). Inga nya brancher eller
-PR:er krävs för att få med redan mergad kod. Efterrapporterna och denna
-dokumentationsuppdatering granskas separat på `docs/devops-verification`.
+PR:er krävs för att få med redan mergad kod. HTTP-efterrapporterna kom in via
+PR #8, JavaScript-optimeringen via PR #10 och tillgänglighetsändringarna via
+PR #11 (af90f00). Denna dokumentationsuppdatering utgår från den versionen
+och lämnar Jonatans avsnitt och frontendfiler oförändrade.
 
 Kort checklista:
 
-1. Kontrollera Build-jobbet på GitHub manuellt. Behåll Lighthouse-variabeln
-   avstängd tills alla avsedda frontendoptimeringar är publicerade.
+1. CI #13, försök 2, och Production monitoring #1 är verifierade av användaren.
+   Variabeln är aktiverad. Kontrollera kommande main-körningar och schemalagda
+   körningar i GitHub; särskilt efter nya frontendmerges eller deployer.
 2. HTTP-routing, cache, komprimering, CDN och publicerad SHA för a79a744 är
    verifierade och sparade. Node-version, Auto-Deploy On Commit och övrigt
    dashboard-/workflow-beteende har inte verifierats genom dessa HTTP-anrop.
-3. När alla avsedda frontendändringar är mergade/publicerade: aktivera variabeln, kör
-   Production monitoring manuellt på main och kontrollera artifacts. Aktivera
-   GitHub-aviseringar för misslyckade Actions-körningar för att få larm.
+3. Bevara monitoring-historiken genom att ladda ned viktiga artifacts före
+   deras utgångsdatum. Aktivera GitHub-aviseringar för misslyckade körningar
+   om det inte redan gjorts. Inga nya secrets behövs.
 4. Gör därefter separat slutmätning på samma dator/Edge som baseline:
    sätt `PUPPETEER_EXECUTABLE_PATH` enligt reports/README.md och
    `EXPECTED_DEPLOY_SHA` till publicerad main-SHA, kör
@@ -312,6 +357,9 @@ verifierade. Efterrapporteringen omfattade en upprepad production-kontroll av
 HTTP-svar och SHA, sparande av rådata samt denna dokumentationsuppdatering.
 Själva HTTP-verifieringen ändrade inte frontend eller baseline, körde inga
 slutmätningar och skapade inga commits, merges, pushar eller taggar.
+Den senare Actions-redovisningen bygger på användarens verifierade uppgifter
+och kontroll av workflows på senaste main. Inga nya Actions-körningar,
+slutmätningar eller autentiserade API-anrop gjordes i det steget.
 Fullständig separat uppgiftsmall för AI-redovisning finns inte i
 repot; denna redovisning behöver kompletteras om läraren har fler formkrav.
 
