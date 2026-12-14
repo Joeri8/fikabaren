@@ -1,5 +1,19 @@
 # DevOps och mätningar – G-nivå
 
+## Rendering och typsnitt – feature/rendering
+
+**Problem:** Två Google Fonts-anrop, varav ett blockerande CSS-`@import`,
+hämtade även typsnitt som inte används. **Åtgärd:** Det dubbla `@import` togs
+bort. HTML hämtar nu endast Lato, Playfair Display och Pacifico, med
+`display=swap` och anslutning i förväg till fontvärdarna. Den befintliga
+hero-bilden behåller `fetchPriority="high"`. **Teknisk motivering:** Färre
+fontförfrågningar och reservtext kan visas medan fonten laddas.
+**Pull Request:** [feature/rendering → main](https://github.com/Joeri8/fikabaren/compare/main...feature/rendering?expand=1).
+**Före/efter, lokalt Vite-bygge:** CSS 106,64 kB (8,62 kB gzip) → 106,47 kB
+(8,49 kB gzip). Faktiskt antal fontförfrågningar och Johans Lighthouse-mätning
+efter publicering väntar. **Slutsats:** Dubbla och oanvända fontladdningar
+är borttagna utan ändring av sidans avsedda typsnitt.
+
 ## Status och avgränsning
 
 Arbetet utgår från `origin/main` af3dca7, hämtad 2026-12-14. Baseline-mätningen
