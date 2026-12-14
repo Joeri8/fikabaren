@@ -1,7 +1,7 @@
 [
   {
     "route": "/",
-    "checkedAt": "2026-12-14T13:24:24.780Z",
+    "checkedAt": "2026-12-14T13:34:48.753Z",
     "violations": [],
     "incomplete": [
       "color-contrast",
@@ -10,7 +10,7 @@
   },
   {
     "route": "/meny",
-    "checkedAt": "2026-12-14T13:24:28.959Z",
+    "checkedAt": "2026-12-14T13:34:52.058Z",
     "violations": [],
     "incomplete": [
       "color-contrast",
@@ -19,7 +19,7 @@
   },
   {
     "route": "/om-oss",
-    "checkedAt": "2026-12-14T13:24:32.587Z",
+    "checkedAt": "2026-12-14T13:34:54.942Z",
     "violations": [],
     "incomplete": [
       "color-contrast",
