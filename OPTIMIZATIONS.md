@@ -1,5 +1,32 @@
 # DevOps och mätningar – G-nivå
 
+## Bildoptimering – feature/images
+
+**Problem:** 19 stora bilder belastade sidladdningen. **Åtgärd:** Bilderna
+konverterades till WebP och skalades ned; bilder längre ned på sidan laddas
+lazy, hero-bilden prioriteras och bildmått förhindrar layoutförskjutningar.
+**Teknisk motivering:** Färre överförda byte och reserverat bildutrymme.
+**Pull Request:** [feature/images → main](https://github.com/Joeri8/fikabaren/pull/6)
+(mergad). **Före/efter:** 28,78 MB → 369 kB bildfiler lokalt. Johans
+Lighthouse-mätning efter publicering väntar. **Slutsats:** Bildfilerna är
+betydligt mindre; effekt på användarupplevd laddning är ännu inte mätt.
+
+## JavaScript och bundle – feature/javascript
+
+**Problem:** Vites minifiering var avstängd, alla sidor låg i en JS-fil och
+ett gammalt spårningsskript laddade jQuery och gjorde en tung beräkning.
+**Åtgärd:** Vites standardminifiering aktiverades, oanvänd spårning och
+jQuery-laddning togs bort, endast använda ikoner importeras och sidor utanför
+startsidan laddas med `React.lazy` och `Suspense`. Inga npm-beroenden var
+helt oanvända. **Teknisk motivering:** Mindre initial JavaScript och diagramkod
+hämtas först när sidan Om oss öppnas. **Pull Request:**
+[feature/javascript → main](https://github.com/Joeri8/fikabaren/compare/main...feature/javascript?expand=1).
+**Före/efter, lokalt Vite-bygge:** En JS-fil på 4 682,35 kB (892,83 kB gzip)
+→ initial JS-fil på 1 681,08 kB (398,99 kB gzip), plus separata sidfiler;
+Om oss är 219,42 kB (75,26 kB gzip). Vite skriver gzip-storlek i
+byggloggen; faktisk serverkomprimering och Johans Lighthouse-mätning efter
+publicering väntar. **Slutsats:** Initial JS-fil blev mindre utan nya bibliotek.
+
 ## Status och avgränsning
 
 Arbetet utgår från `origin/main` af3dca7, hämtad 2026-12-14. Baseline-mätningen
