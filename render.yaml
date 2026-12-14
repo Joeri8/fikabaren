@@ -1,17 +1,47 @@
 services:
   - type: web
-    name: fikabaren
+    # Endast production. Baseline ska behålla sin befintliga konfiguration.
+    name: fikabaren-production
+    branch: main
     runtime: static
-    buildCommand: npm ci && npm run build
+    buildCommand: npm ci && npm run build && node scripts/check-assets.mjs
     staticPublishPath: dist
     routes:
       - type: rewrite
         source: /*
         destination: /index.html
     headers:
-      - path: /*
+      # Inga överlappande Cache-Control-regler. Endast hashade filer i assets/.
+      - path: /assets/*
         name: Cache-Control
-        value: no-store, no-cache, must-revalidate
-      - path: /*
-        name: Pragma
+        value: public, max-age=31536000, immutable
+      - path: /
+        name: Cache-Control
+        value: no-cache
+      - path: /*.html
+        name: Cache-Control
+        value: no-cache
+      - path: /meny*
+        name: Cache-Control
+        value: no-cache
+      - path: /om-oss*
+        name: Cache-Control
+        value: no-cache
+      - path: /kontakt*
+        name: Cache-Control
+        value: no-cache
+      - path: /varukorg*
+        name: Cache-Control
+        value: no-cache
+      - path: /version.json
+        name: Cache-Control
+        value: no-cache
+      - path: /images/*
+        name: Cache-Control
+        value: no-cache
+      - path: /js/*
+        name: Cache-Control
+        value: no-cache
+      - path: /favicon.png
+        name: Cache-Control
         value: no-cache
