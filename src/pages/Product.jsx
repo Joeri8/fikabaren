@@ -30,7 +30,7 @@ export default function Product() {
     <div className="page">
       <Link to="/meny" className="back"><Icon name="ArrowLeft" size={16} /> Tillbaka</Link>
       <div className="product">
-        <img src={product.image} className="product-img" />
+        <img src={product.image} className="product-img" width="1000" height="750" alt={product.name} />
         <div className="product-info">
           <div className="page-title">{product.name}</div>
           <div className="muted">{categories[product.category]} · ★ {avg} ({productReviews.length} omdömen)</div>

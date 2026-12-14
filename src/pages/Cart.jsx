@@ -30,7 +30,7 @@ export default function Cart() {
           <div className="cart">
             {items.map(({ id, qty, product }) => (
               <div key={id} className="cart-row">
-                <img src={product.image} className="cart-img" />
+                <img src={product.image} className="cart-img" width="1000" height="750" alt={product.name} />
                 <div className="cart-name">{product.name}</div>
                 <div className="qty">
                   <div className="btn btn-icon" onClick={() => setQty(id, qty - 1)}><Icon name="Minus" size={16} /></div>
