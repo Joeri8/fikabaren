@@ -1,5 +1,24 @@
 # DevOps och mätningar – G-nivå
 
+## Tillgänglighet – feature/accessibility
+
+**Problem:** Baseline-axe visade bland annat saknade namn på kontroller och
+diagram, låg textkontrast, saknade landmärken och ingen synlig fokusmarkering.
+**Åtgärd:** Klickbara `div`/`span` ersattes med knappar eller länkar, fält och
+ikoner fick namn, rubriker och landmärken fick semantisk HTML, fokusmarkering
+återställdes och textfärger justerades. **Teknisk motivering:** Tangentbord och
+hjälpmedel kan nå och förstå samma funktioner som musanvändare.
+**Pull Request:** [feature/accessibility → main](https://github.com/Joeri8/fikabaren/compare/main...feature/accessibility?expand=1).
+**Före/efter:** Sparad baseline hade kritiska och allvarliga axe-fynd på de tre
+sidorna. Den nya lokala körningen gav 0 axe-regelbrott på `/`, `/meny` och
+`/om-oss`; två regler per sida kräver manuell bedömning. Se
+[axe-resultatet](reports/accessibility/axe.json). Den lokala
+körningen blockerade externa typsnitt, karta och jQuery i webbläsaren för att
+undvika nätverksväntan; den gamla spårningen fick en lokal jQuery-stub.
+Johans mätning efter publicering väntar. **Slutsats:** Inga automatiskt
+upptäckta fel kvarstår på de tre testade sidorna; manuell kontroll och
+slutmätning återstår.
+
 ## Bildoptimering – feature/images
 
 **Problem:** 19 stora bilder belastade sidladdningen. **Åtgärd:** Bilderna
