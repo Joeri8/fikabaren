@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-14T12:36:25.921Z",
+  "origin": "https://fikabaren-production.onrender.com",
+  "runner": "local",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "ok": true,
+      "responseHeadersMs": 73,
+      "totalMs": 75,
+      "slow": false,
+      "hasApp": true
+    },
+    {
+      "route": "/meny",
+      "status": 404,
+      "ok": false,
+      "responseHeadersMs": 263,
+      "totalMs": 264,
+      "slow": false,
+      "hasApp": false
+    },
+    {
+      "route": "/om-oss",
+      "status": 404,
+      "ok": false,
+      "responseHeadersMs": 248,
+      "totalMs": 249,
+      "slow": false,
+      "hasApp": false
+    }
+  ],
+  "versionWarning": "Publicerad version.json saknas eller är inte JSON.",
+  "ok": false
+}

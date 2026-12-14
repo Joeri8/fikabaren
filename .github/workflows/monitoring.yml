@@ -1,0 +1,72 @@
+name: Production monitoring
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+    - cron: '37 7 * * 1'
+  workflow_dispatch:
+    inputs:
+      lighthouse:
+        description: Run Lighthouse sample (requires enabled production measurements)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-monitoring
+  cancel-in-progress: false
+
+jobs:
+  availability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: node --test scripts/monitoring.test.mjs
+      - name: Check HTTP availability and response times
+        run: node scripts/monitor.mjs
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: uptime-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/monitoring/
+          retention-days: 90
+          if-no-files-found: warn
+
+  lighthouse:
+    needs: availability
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      vars.PRODUCTION_MEASUREMENTS_ENABLED == 'true' &&
+      ((github.event_name == 'schedule' && github.event.schedule == '37 7 * * 1') ||
+       (github.event_name == 'workflow_dispatch' && inputs.lighthouse == true))
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      EXPECTED_DEPLOY_SHA: ${{ github.sha }}
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: node scripts/wait-for-production.mjs
+      - run: npx puppeteer browsers install chrome
+      - run: npm run measure -- production --ci
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: performance-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            reports/production/
+            reports/deployments/
+          retention-days: 90
+          if-no-files-found: warn

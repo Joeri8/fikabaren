@@ -10,6 +10,9 @@
 - GitHub Actions för installation, bygge och publicerad Lighthouse med befintligt mätskript.
 - Commit-/resursmarkör som stoppar mätning av fel publicerad version.
 - Separat CI-läge för enstaka stickprov; vanliga femkörningsmätningar behålls.
+- Schemalagd production-monitorering med HTTP-kontroller var sjätte timme,
+  veckovis Lighthouse efter aktivering och 90 dagars artifact-historik.
+- Tester av saknad/fel publicerad version och felaktiga HTTP-svar.
 
 ### Ändrat – förberett, inte verifierat i drift
 
