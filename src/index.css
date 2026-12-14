@@ -260,6 +260,10 @@ h2 {
   min-height: 60vh;
 }
 
+.page-loading {
+  min-height: 100vh;
+}
+
 .page-title {
   margin: 0;
   font-size: 2.6rem;

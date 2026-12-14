@@ -1,13 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 export default function PromoBanner() {
-  const [visible, setVisible] = useState(false)
-
-  useEffect(() => {
-    // Hämta veckans erbjudande (simulerad fördröjning från CMS)
-    const t = setTimeout(() => setVisible(true), 1800)
-    return () => clearTimeout(t)
-  }, [])
+  const [visible, setVisible] = useState(true)
 
   if (!visible) return null
 
