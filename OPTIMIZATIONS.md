@@ -2,8 +2,10 @@
 
 ## Status och avgränsning
 
-Arbetet utgår från `origin/main` af3dca7, hämtad 2026-12-14. Baseline-mätningen
-är redan mergad till main. Baseline-branschen och taggen `v0.1.0-baseline`
+Utvecklingen startade från `origin/main` af3dca7. Denna dokumentationsuppdatering
+utgår från senaste hämtade `origin/main` a79a744, 2026-12-14, som innehåller
+både DevOps-arbetet och Jonatans bildoptimeringar. Production har verifierats
+mot samma commit. Baseline-branschen och taggen `v0.1.0-baseline`
 ska lämnas oförändrade. Inga ändringar görs i `src/`, `public/` eller HTML-mallen.
 Jonatan ansvarar för frontendoptimeringarna. Inga slutmätningar har körts här.
 
@@ -11,7 +13,7 @@ Jonatan ansvarar för frontendoptimeringarna. Inga slutmätningar har körts hä
 
 `vite.config.js` ändrar endast filnamnsmallarna till `[name]-[hash]`.
 Inställningar för minifiering, CSS och bundling lämnas åt frontendansvarig.
-Lokalt bygge producerade `assets/index-B3Yotybx.js` och
+Det första lokala cachebygget producerade `assets/index-B3Yotybx.js` och
 `assets/style-BLZ_fVT1.css`; alla filer i `dist/assets` klarade hashkontrollen.
 `scripts/check-assets.mjs` stoppar bygget om en fil i denna katalog saknar
 hashformatet. Se [byggbevis](reports/devops/build-assets.json).
@@ -30,25 +32,71 @@ motsvarande HTML-regel. Lång cache får bara aktiveras samtidigt med hashbygget
 
 HTTP GET-testet skickade både `Accept-Encoding: gzip` och `br`. Endast
 utvalda HTTP-headers sparas; inga cookies eller autentiseringsuppgifter.
-Rådata: [http-before.json](reports/devops/http-before.json).
+Föredata: [http-before.json](reports/devops/http-before.json).
+Efterdata: [http-after.json](reports/devops/http-after.json) och
+[deployment-after.json](reports/devops/deployment-after.json).
+Efterkontrollen upprepades och sparades 2026-12-14 kl. 13:17 UTC; rapportens
+tidsstämplar gäller dessa nya HTTP-anrop, inte den tidigare osparade kontrollen.
 
 | Kontroll | Publicerad production före | Efter kodändring lokalt | Efter publicering |
 |---|---|---|---|
-| `/`, `/meny`, `/om-oss` | 200, 404, 404 | Rewrite finns i Render-konfiguration | Ej verifierat; dashboard-åtkomst saknas |
-| JavaScript/CSS-filnamn | `/assets/index.js`, `/assets/style.css` utan hash | Hashade filnamn verifierade i `dist` | Ej publicerat |
-| HTML/asset Cache-Control | `public, max-age=0, s-maxage=300` | Regler för no-cache respektive ett år immutable | Ej verifierat |
-| Komprimering, HTML/JS/CSS | Faktiskt `gzip` respektive `br` vid förhandling | Ingen extra komprimeringslösning införs | Ingen ny mätning behövs före deploy |
-| CDN | `server: cloudflare`, faktiska `cf-cache-status: HIT/MISS`; 404 gav BYPASS | Render hanterar CDN | Ingen förbättring påstås |
+| `/`, `/meny`, `/om-oss` | 200, 404, 404 | Rewrite finns i Render-konfiguration | 200, 200, 200 vid direktbesök |
+| JavaScript/CSS-filnamn | `/assets/index.js`, `/assets/style.css` utan hash | Hashade filnamn verifierade i `dist` | `/assets/index-aRQqsObA.js`, `/assets/style-D0GXmfE4.css` |
+| HTML/asset Cache-Control | `public, max-age=0, s-maxage=300` | Regler för no-cache respektive ett år immutable | HTML och version.json: `no-cache`; hashade JS/CSS: `public, max-age=31536000, immutable` |
+| Komprimering, HTML/JS/CSS | Faktiskt `gzip` respektive `br` vid förhandling | Ingen extra komprimeringslösning införs | Både `gzip` och `br` verifierade; samma avkodade innehåll som utan komprimering |
+| CDN | `server: cloudflare`, faktiska `cf-cache-status: HIT/MISS`; 404 gav BYPASS | Render hanterar CDN | `server: cloudflare` och `cf-cache-status: HIT` i efterkontrollen |
 
-Baseline gav fortsatt HTTP 200 på alla tre rutter och
+**Komprimering och CDN fanns redan före optimeringen.** Detta arbete har inte
+infört gzip, Brotli eller Cloudflare och tillskriver dem ingen ny prestandavinst.
+Ändringarna gäller fungerande direktlänkar, hashade byggfilnamn och cachepolicy.
+
+### Verifierat publicerat resultat
+
+- 49 HTTP GET-anrop mot enbart production gav HTTP 200. Direktadresserna
+  `/`, `/meny`, `/om-oss`, `/kontakt`, `/varukorg`, `/index.html` och samtliga
+  tolv produktadresser under `/meny/` gav HTML med React-roten utan redirect.
+  Detta verifierar HTTP-routing och appens HTML-skal, inte alla interaktioner
+  eller JavaScript-rendering i en webbläsare.
+- Samtliga kontrollerade HTML-svar och `/version.json` hade exakt
+  `Cache-Control: no-cache`. Gamla Pragma-headern saknades i svaren.
+- `/assets/index-aRQqsObA.js` och `/assets/style-D0GXmfE4.css` hade exakt
+  `Cache-Control: public, max-age=31536000, immutable` vid alla kontrollerade
+  överföringsformat.
+- Alla 21 resurser i deploymentens `public/` (WebP-bilder, favicon och
+  `/js/fikatracker.js`) svarade med `Cache-Control: no-cache`. Ingen av dessa
+  resurser med fasta filnamn fick ett års cachetid eller `immutable`.
+- HTML, hashad JS och hashad CSS testades med `Accept-Encoding: identity`,
+  `gzip` respektive `br`. Svaren hade rätt `Content-Encoding` för gzip/Brotli;
+  SHA-256 för avkodat innehåll var identisk mellan formaten. `Vary` innehöll
+  `Accept-Encoding` (i textresurserna förekom värdet två gånger).
+- Samtliga 49 svar hade `server: cloudflare` och `cf-cache-status: HIT`.
+  Det visar träffar i den aktuella kontrollen, inte en generell CDN-hitgrad
+  eller bevis för webbläsarcache. Den tidigare kontrollen hade redan värmt CDN.
+- `/version.json` angav fullständig SHA
+  `a79a7449a50a4643f224c238e51bee6677c9736a`, samma som hämtad `origin/main`
+  och användarens rapporterade lyckade Render-deployment a79a744. Markörens
+  JS-/CSS-adresser matchade verklig HTML. Deploymentkontrollen passerade både
+  före och efter HTTP-anropen; inget versionsbyte upptäcktes.
+
+Inga blockerande HTTP-/deploymentproblem hittades. Render-dashboarden och
+GitHub Actions-status har inte lästs; verifieringen avser offentliga HTTP-svar.
+Rårapporterna sparar tillåtna headers, URL, status och innehållshash, utan
+cookies, autentiseringsuppgifter eller svarskroppar. Alla booleska kontroller
+i `http-after.json` är godkända. Inga Lighthouse- eller slutmätningar kördes.
+
+Förekontrollen visade HTTP 200 på alla tre baseline-rutter och
 `no-store, no-cache, must-revalidate`. Baseline hade också gzip/Brotli och
 Cloudflare-headers. CDN-HIT är inte samma sak som webbläsarcache. Inga nya
 Lighthouse-resultat eller prestandavinster påstås från dessa HTTP-kontroller.
 
-### Render – manuellt när ändringen är granskad
+### Render – tillämpad konfiguration och referens
 
-Ingen Render-integration eller API-nyckel fanns tillgänglig. Att ändra
-`render.yaml` ändrar inte automatiskt en manuellt skapad Static Site.
+Användaren har uppgett att headers, rewrite och Build Command har tillämpats
+manuellt och att deployment a79a744 samt hashkontrollen lyckades. De publika
+effekterna har verifierats ovan. Följande är konfigurationsreferensen, inte
+kvarstående krav att göra om samma inställningar. Ingen Render-integration
+eller API-nyckel användes. Att ändra `render.yaml` ändrar inte automatiskt en
+manuellt skapad Static Site.
 
 1. Öppna den **befintliga production-tjänsten**, inte baseline och inte New
    Static Site. Kontrollera repo `Joeri8/fikabaren`, branch `main`, typ Static
@@ -58,15 +106,15 @@ Ingen Render-integration eller API-nyckel fanns tillgänglig. Att ändra
 3. Vid merge/publicering av hashbygget: kopiera header-reglerna från
    `render.yaml` till production Headers. Ta bort gamla breda `/*`-regler för
    både Cache-Control och Pragma så att de inte överlappar asset-regeln.
-   Sätt aldrig ett års cache på dagens `/assets/index.js` eller `/images/*`.
+   Sätt aldrig ett års cache på filer med fasta namn som `/assets/index.js`
+   eller `/images/*`.
 4. Använd buildCommand från aktuell `render.yaml`. Om tjänsten redan förvaltas
    via Blueprint: granska sync-diffen, kontrollera att den endast träffar
    production och ta bort gamla header-regler även i dashboarden. Render kan
    bevara tidigare regler som saknas i YAML. Byt inte baseline-konfiguration.
-5. Publicera från main först efter granskning. Kör sedan
-   `node scripts/check-http.mjs after` och lägg till den faktiska efterrapporten.
-   Kontrollera HTTP 200 för de tre sidorna, hashade JS/CSS, rätt Cache-Control
-   och gzip/Brotli. Om någon header inte stämmer är ändringen inte verifierad.
+5. Efterverifieringen är nu sparad i rapporterna ovan. Vid senare deployment
+   behöver SHA, HTML-referenser och headers kontrolleras på nytt. Ändra inte
+   baseline-inställningar när production verifieras.
 
 ## CI/CD och Lighthouse i CI – feature/ci-cd
 
@@ -102,7 +150,8 @@ annan hårdvara/webbläsare och jämförs främst med tidigare Actions-körninga
 
 ### Aktivering efter granskning
 
-1. Merga först caching och sedan CI/CD (ingen merge görs av AI).
+1. Caching, CI/CD och monitoring finns nu i main via granskade merges; ingen
+   ytterligare merge behövs för att få med dessa områden.
 2. På production i Render: välj **Auto-Deploy: On Commit** och använd den
    uppdaterade buildCommand-raden från `render.yaml`, inklusive hashkontrollen
    och `write-version.mjs`. Låt branch vara main. Inga deploy-hooks eller
@@ -121,9 +170,11 @@ Lokal verifiering: `npm run build`, hashkontroll och
 Samtliga fem tester passerade (rätt SHA, fel SHA, olika HTML-resurser, saknad
 markör och HTML i stället för JSON). `actionlint` 1.7.12 godkände workflow-filen.
 Full kedja Render → publicerad SHA → Lighthouse är ännu inte verifierad i drift.
-En faktisk kontroll av dagens production stoppades som avsett eftersom
-versionsmarkören saknas; se [deployment-before.json](reports/devops/deployment-before.json).
-Den kontrollen startade ingen Lighthouse-mätning.
+En tidigare kontroll före konfigureringen stoppades som avsett eftersom
+versionsmarkören saknades; se [deployment-before.json](reports/devops/deployment-before.json).
+Efter publiceringen passerade kontrollen av exakt SHA och matchande HTML;
+se [deployment-after.json](reports/devops/deployment-after.json). Ingen av
+dessa HTTP-/versionskontroller startade någon Lighthouse-mätning.
 
 ## Monitoring – feature/monitoring
 
@@ -154,41 +205,37 @@ prestandaprov krävs både kryssrutan Lighthouse och repository-variabeln
 merge/publicering. Detta startar inte femkörnings-slutmätningen.
 
 Lokalt passerade åtta tester för deployment och monitoring. Båda workflows
-godkändes av actionlint 1.7.12. Den faktiska HTTP-monitoreringen rapporterade
+godkändes av actionlint 1.7.12. HTTP-monitoreringen före konfigureringen rapporterade
 200 på `/`, 404 på `/meny` och 404 på `/om-oss` samt saknad versionsmarkör.
 Det gav korrekt felstatus. Se [monitoring-before.json](reports/devops/monitoring-before.json).
-Ingen Lighthouse-mätning startades. GitHub Actions-körningarnas status kunde
+Den sparade efterverifieringen visar nu HTTP 200 och giltig versionsmarkör;
+de gamla felen beskriver alltså före-läget. Ingen Lighthouse-mätning startades.
+GitHub Actions-körningarnas status kunde
 inte läsas med tillgänglig API-åtkomst; att filerna är pushade och lokalt
 validerade är inte bevis för en lyckad körning på GitHub.
 
-## Granskning, PR-ordning och kvarvarande manuellt arbete
+## Mergehistorik och kvarvarande manuellt arbete
 
-Tre staplade brancher behåller beroenden utan att några merges görs här:
-
-1. [feature/caching → main](https://github.com/Joeri8/fikabaren/compare/main...feature/caching?expand=1).
-2. [feature/ci-cd → feature/caching](https://github.com/Joeri8/fikabaren/compare/feature/caching...feature/ci-cd?expand=1).
-3. [feature/monitoring → feature/ci-cd](https://github.com/Joeri8/fikabaren/compare/feature/ci-cd...feature/monitoring?expand=1).
-
-Granska i den ordningen. Använd vanliga merge-commits för att bevara den
-staplade historiken; när föregående PR mergats, ändra nästa PR:s base till
-main innan den mergas. Om squash/rebase används behöver nästa branch först
-anpassas till nya main. Inga brancher behöver mergas av AI och inga taggar skapas.
+Caching kom in via [PR #5](https://github.com/Joeri8/fikabaren/pull/5), monitoring
+mergades in i CI/CD via [PR #3](https://github.com/Joeri8/fikabaren/pull/3) och
+CI/CD in i caching via [PR #4](https://github.com/Joeri8/fikabaren/pull/4).
+[PR #7](https://github.com/Joeri8/fikabaren/pull/7) tog därefter resterande
+DevOps-arbete till main (a79a744). Jonatans bildoptimeringar finns kvar från
+[PR #6](https://github.com/Joeri8/fikabaren/pull/6). Inga nya brancher eller
+PR:er krävs för att få med redan mergad kod. Efterrapporterna och denna
+dokumentationsuppdatering granskas separat på `docs/devops-verification`.
 
 Kort checklista:
 
-1. Skapa/granska PR:erna ovan och kontrollera Build-jobbet på GitHub. Behåll
-   Lighthouse-variabeln avstängd tills frontendoptimeringarna är publicerade.
-2. Tillämpa production-inställningarna i Render enligt avsnitten ovan:
-   main, dist, Node 24, aktuell buildCommand, On Commit, rewrite och headers.
-   Endast befintlig production ändras; baseline lämnas orörd.
-3. Efter publicering: jämför Render Deploys-SHA med `/version.json` och kör
-   `node scripts/check-http.mjs after`. Granska HTTP 200, hashade resurser,
-   no-cache för HTML samt ett års immutable för de hashade resurserna.
-   Den faktiska efterverifieringen återstår tills ändringarna är publicerade.
-4. När Jonatans ändringar är mergade/publicerade: aktivera variabeln, kör
+1. Kontrollera Build-jobbet på GitHub manuellt. Behåll Lighthouse-variabeln
+   avstängd tills alla avsedda frontendoptimeringar är publicerade.
+2. HTTP-routing, cache, komprimering, CDN och publicerad SHA för a79a744 är
+   verifierade och sparade. Node-version, Auto-Deploy On Commit och övrigt
+   dashboard-/workflow-beteende har inte verifierats genom dessa HTTP-anrop.
+3. När alla avsedda frontendändringar är mergade/publicerade: aktivera variabeln, kör
    Production monitoring manuellt på main och kontrollera artifacts. Aktivera
    GitHub-aviseringar för misslyckade Actions-körningar för att få larm.
-5. Gör därefter separat slutmätning på samma dator/Edge som baseline:
+4. Gör därefter separat slutmätning på samma dator/Edge som baseline:
    sätt `PUPPETEER_EXECUTABLE_PATH` enligt reports/README.md och
    `EXPECTED_DEPLOY_SHA` till publicerad main-SHA, kör
    `npm run measure -- production`. Granska resultaten före sluttagg.
@@ -215,7 +262,11 @@ välja enklast möjliga fungerande lösning för G, bevara frontend/baseline/tag
 inte hitta på mätvärden och inte köra slutmätningar före frontendens publicering.
 Genererade ändringar ska granskas av studenten före merge. Faktiska resultat
 länkas ovan; ej körda deployment-/workflow-steg anges uttryckligen som ej
-verifierade. Fullständig separat uppgiftsmall för AI-redovisning finns inte i
+verifierade. Efterrapporteringen omfattade en upprepad production-kontroll av
+HTTP-svar och SHA, sparande av rådata samt denna dokumentationsuppdatering.
+Själva HTTP-verifieringen ändrade inte frontend eller baseline, körde inga
+slutmätningar och skapade inga commits, merges, pushar eller taggar.
+Fullständig separat uppgiftsmall för AI-redovisning finns inte i
 repot; denna redovisning behöver kompletteras om läraren har fler formkrav.
 
 ## Referenser

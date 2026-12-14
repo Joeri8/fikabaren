@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T13:17:42.549Z",
+  "origin": "https://fikabaren-production.onrender.com",
+  "expectedSha": "a79a7449a50a4643f224c238e51bee6677c9736a",
+  "publishedVersion": {
+    "sha": "a79a7449a50a4643f224c238e51bee6677c9736a",
+    "entryAssets": [
+      "/assets/index-aRQqsObA.js",
+      "/assets/style-D0GXmfE4.css"
+    ]
+  },
+  "checkedVersionBefore": {
+    "sha": "a79a7449a50a4643f224c238e51bee6677c9736a",
+    "entryAssets": [
+      "/assets/index-aRQqsObA.js",
+      "/assets/style-D0GXmfE4.css"
+    ]
+  },
+  "checkedVersionAfter": {
+    "sha": "a79a7449a50a4643f224c238e51bee6677c9736a",
+    "entryAssets": [
+      "/assets/index-aRQqsObA.js",
+      "/assets/style-D0GXmfE4.css"
+    ]
+  },
+  "shaMatches": true,
+  "htmlAssetsMatchVersion": true,
+  "allHttpChecksPassed": true,
+  "httpReport": "http-after.json"
+}
