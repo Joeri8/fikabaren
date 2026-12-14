@@ -1,0 +1,68 @@
+name: Build and published Lighthouse
+
+on:
+  push:
+    branches: [main, feature/ci-cd, feature/monitoring]
+  pull_request:
+    branches: [main, feature/caching, feature/ci-cd]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: node --test scripts/devops.test.mjs
+      - run: npm run build
+      - run: node scripts/check-assets.mjs
+      - run: node scripts/write-version.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: build-${{ github.sha }}-${{ github.run_id }}
+          path: dist/
+          retention-days: 7
+
+  lighthouse:
+    needs: build
+    # Aktiveras först när Jonatans optimeringar är mergade OCH publicerade.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.PRODUCTION_MEASUREMENTS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      EXPECTED_DEPLOY_SHA: ${{ github.sha }}
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Wait for successful publication of this commit
+        run: node scripts/wait-for-production.mjs
+      - run: npx puppeteer browsers install chrome
+      - name: Lighthouse CI using existing measurement script
+        run: npm run measure -- production --ci
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: lighthouse-${{ github.sha }}-${{ github.run_id }}
+          path: |
+            reports/production/
+            reports/deployments/
+          retention-days: 90
+          if-no-files-found: warn

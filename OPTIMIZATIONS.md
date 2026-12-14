@@ -68,6 +68,63 @@ Ingen Render-integration eller API-nyckel fanns tillgänglig. Att ändra
    Kontrollera HTTP 200 för de tre sidorna, hashade JS/CSS, rätt Cache-Control
    och gzip/Brotli. Om någon header inte stämmer är ändringen inte verifierad.
 
+## CI/CD och Lighthouse i CI – feature/ci-cd
+
+Branchen bygger på `feature/caching`. `.github/workflows/ci.yml` kör `npm ci`,
+fem tester av versionskontrollen, produktionsbygge, hashkontroll och
+versionsmarkör på PR och relevanta pushar. Node 24 används. Bygget sparas som
+artifact i sju dagar. Inga nya npm-beroenden behövs.
+
+`scripts/write-version.mjs` skapar `dist/version.json` med
+`RENDER_GIT_COMMIT` (eller GitHub-SHA/lokal HEAD) och filnamnen från byggd HTML.
+Den körs efter Vite, både på Render och i CI. Den ändrar inte frontendkoden.
+
+Efter ett lyckat byggjobb på main väntar Lighthouse-jobbet upp till tio
+minuter på exakt samma SHA på production. Både SHA och byggfilerna i verklig
+HTML måste matcha. Saknad markör, deployfel eller timeout stoppar mätningen.
+Kontrollen upprepas före/efter varje Lighthouse-körning; nätverkslistan måste
+innehålla markörens resurser. Ett versionsbyte under körningen stoppar den.
+Detta ersätter antagandet att senaste push automatiskt betyder publicerad.
+
+Lighthouse i CI återanvänder `scripts/measure.mjs` genom
+`npm run measure -- production --ci`: ett kallt mobilt stickprov på varje
+sida, utan axe. Det är trendövervakning, **inte slutmätningen** och ingen
+femkörningsjämförelse. Ingen separat LHCI-server, extern rapportuppladdning
+eller `@lhci/cli` behövs. Rårapporter, sammanfattning, metadata och fel sparas
+som GitHub-artifacts i 90 dagar, även när mätjobbet misslyckas.
+
+Vanliga `npm run measure -- production` behåller fem kalla/varma körningar
+och axe. Baseline-inställningarna och de sparade baseline-resultaten ändras
+inte. Production kräver nu en giltig publicerad versionsmarkör. Vid manuell
+slutmätning: ange `EXPECTED_DEPLOY_SHA` till den granskade publicerade main-SHA:n
+och använd samma Edge/verktyg/dator som baseline. Linux/Chrome i Actions har
+annan hårdvara/webbläsare och jämförs främst med tidigare Actions-körningar.
+
+### Aktivering efter granskning
+
+1. Merga först caching och sedan CI/CD (ingen merge görs av AI).
+2. På production i Render: välj **Auto-Deploy: On Commit** och använd den
+   uppdaterade buildCommand-raden från `render.yaml`, inklusive hashkontrollen
+   och `write-version.mjs`. Låt branch vara main. Inga deploy-hooks eller
+   hemliga API-nycklar behövs. Välj inte After CI Checks Pass med detta workflow:
+   ett jobb som väntar på deployment skulle kunna göra att båda väntar på varandra.
+3. Granska Render Deploys och kontrollera att publicerad commit-SHA stämmer
+   med `/version.json` samt att routing och headers fungerar.
+4. Först när Jonatans optimeringar är mergade **och publicerade**: GitHub repo
+   Settings → Secrets and variables → Actions → Variables: skapa
+   `PRODUCTION_MEASUREMENTS_ENABLED` med värdet `true`. Fram tills dess hoppas
+   Lighthouse-jobbet över. En ny main-push kan sedan köra det automatiskt;
+   monitoring-branchen ger även manuell start.
+
+Lokal verifiering: `npm run build`, hashkontroll och
+`node --test --test-isolation=none scripts/devops.test.mjs` lyckades.
+Samtliga fem tester passerade (rätt SHA, fel SHA, olika HTML-resurser, saknad
+markör och HTML i stället för JSON). `actionlint` 1.7.12 godkände workflow-filen.
+Full kedja Render → publicerad SHA → Lighthouse är ännu inte verifierad i drift.
+En faktisk kontroll av dagens production stoppades som avsett eftersom
+versionsmarkören saknas; se [deployment-before.json](reports/devops/deployment-before.json).
+Den kontrollen startade ingen Lighthouse-mätning.
+
 ## Begrepp
 
 - **Bundling:** samlar importerad JavaScript/CSS till byggfiler som webbläsaren
@@ -100,3 +157,5 @@ repot; denna redovisning behöver kompletteras om läraren har fler formkrav.
 - [Render headers](https://render.com/docs/static-site-headers): header-regler.
 - [Render Blueprint](https://render.com/docs/blueprint-spec): YAML och bevarande av gamla regler.
 - [HTTP-cache](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching): no-cache och versionering.
+- [GitHub artifacts](https://docs.github.com/en/actions/tutorials/store-and-share-data): sparad körhistorik.
+- [Render deploys](https://render.com/docs/deploys): automatisk publicering och CI-lägen.
