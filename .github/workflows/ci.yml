@@ -27,6 +27,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node --test scripts/devops.test.mjs
+      - run: node --test scripts/monitoring.test.mjs
       - run: npm run build
       - run: node scripts/check-assets.mjs
       - run: node scripts/write-version.mjs

@@ -125,6 +125,74 @@ En faktisk kontroll av dagens production stoppades som avsett eftersom
 versionsmarkören saknas; se [deployment-before.json](reports/devops/deployment-before.json).
 Den kontrollen startade ingen Lighthouse-mätning.
 
+## Monitoring – feature/monitoring
+
+Branchen bygger på `feature/ci-cd`. `monitoring.yml` kör HTTP-kontroller var
+sjätte timme, minut 17 (00:17, 06:17, 12:17 och 18:17 UTC). Varje måndag
+07:37 UTC körs också en kontroll och, efter aktivering, Lighthouse-stickprov.
+GitHubs schema kan försenas och körs först när workflow finns på default branch.
+
+`scripts/monitor.mjs` kontrollerar `/`, `/meny` och `/om-oss`: HTTP 200,
+HTML och React-roten krävs. Nätverksfel eller timeout efter 15 sekunder ger
+misslyckat jobb. Tid till svarshuvuden och total HTTP-tid sparas; över tre
+sekunder till svarshuvuden ger en varning. Detta är enkla HTTP-observationer
+inklusive eventuell DNS/TLS, inte användarens LCP eller Navigation Timing-TTFB.
+JavaScript-rendering och Lighthouse-prestanda kontrolleras i veckojobbet.
+
+Varje körning får en unik artifact med tidsstämpel, status, svarstider och
+publicerad SHA när den finns. Veckojobbet använder samma SHA-/resurskontroll
+som CI/CD och sparar Lighthouse-rådata och sammanfattning. Både lyckade och
+misslyckade körningar har artifacts med 90 dagars retention. Ladda ned äldre
+resultat innan dess om längre historik behövs. Ingen historik skrivs som
+automatiska Git-commits och inga externa betaltjänster behövs. Actions använder
+GitHubs runner-/lagringskvot; rapporterna är inte obegränsat permanenta.
+
+Manuell start efter merge: Actions → Production monitoring → Run workflow →
+branch main. Låt Lighthouse vara avstängt för enbart HTTP-kontroll. För
+prestandaprov krävs både kryssrutan Lighthouse och repository-variabeln
+`PRODUCTION_MEASUREMENTS_ENABLED=true`. Aktivera den först efter Jonatans
+merge/publicering. Detta startar inte femkörnings-slutmätningen.
+
+Lokalt passerade åtta tester för deployment och monitoring. Båda workflows
+godkändes av actionlint 1.7.12. Den faktiska HTTP-monitoreringen rapporterade
+200 på `/`, 404 på `/meny` och 404 på `/om-oss` samt saknad versionsmarkör.
+Det gav korrekt felstatus. Se [monitoring-before.json](reports/devops/monitoring-before.json).
+Ingen Lighthouse-mätning startades. GitHub Actions-körningarnas status kunde
+inte läsas med tillgänglig API-åtkomst; att filerna är pushade och lokalt
+validerade är inte bevis för en lyckad körning på GitHub.
+
+## Granskning, PR-ordning och kvarvarande manuellt arbete
+
+Tre staplade brancher behåller beroenden utan att några merges görs här:
+
+1. [feature/caching → main](https://github.com/Joeri8/fikabaren/compare/main...feature/caching?expand=1).
+2. [feature/ci-cd → feature/caching](https://github.com/Joeri8/fikabaren/compare/feature/caching...feature/ci-cd?expand=1).
+3. [feature/monitoring → feature/ci-cd](https://github.com/Joeri8/fikabaren/compare/feature/ci-cd...feature/monitoring?expand=1).
+
+Granska i den ordningen. Använd vanliga merge-commits för att bevara den
+staplade historiken; när föregående PR mergats, ändra nästa PR:s base till
+main innan den mergas. Om squash/rebase används behöver nästa branch först
+anpassas till nya main. Inga brancher behöver mergas av AI och inga taggar skapas.
+
+Kort checklista:
+
+1. Skapa/granska PR:erna ovan och kontrollera Build-jobbet på GitHub. Behåll
+   Lighthouse-variabeln avstängd tills frontendoptimeringarna är publicerade.
+2. Tillämpa production-inställningarna i Render enligt avsnitten ovan:
+   main, dist, Node 24, aktuell buildCommand, On Commit, rewrite och headers.
+   Endast befintlig production ändras; baseline lämnas orörd.
+3. Efter publicering: jämför Render Deploys-SHA med `/version.json` och kör
+   `node scripts/check-http.mjs after`. Granska HTTP 200, hashade resurser,
+   no-cache för HTML samt ett års immutable för de hashade resurserna.
+   Den faktiska efterverifieringen återstår tills ändringarna är publicerade.
+4. När Jonatans ändringar är mergade/publicerade: aktivera variabeln, kör
+   Production monitoring manuellt på main och kontrollera artifacts. Aktivera
+   GitHub-aviseringar för misslyckade Actions-körningar för att få larm.
+5. Gör därefter separat slutmätning på samma dator/Edge som baseline:
+   sätt `PUPPETEER_EXECUTABLE_PATH` enligt reports/README.md och
+   `EXPECTED_DEPLOY_SHA` till publicerad main-SHA, kör
+   `npm run measure -- production`. Granska resultaten före sluttagg.
+
 ## Begrepp
 
 - **Bundling:** samlar importerad JavaScript/CSS till byggfiler som webbläsaren
