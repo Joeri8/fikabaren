@@ -1,0 +1,18 @@
+[
+  {
+    "route": "/meny",
+    "method": "DOM anchor click from home",
+    "linkFound": true,
+    "url": "https://fikabaren-production.onrender.com/meny",
+    "text": "Vår meny\n\nAllt bakas på plats varje morgon. Fråga personalen om allergener.\n\nPopulärast\nPris: lägst först\nPris: högst först\nAlla\nBakverk\nTårtor & bakelser\nSmåkakor\nDrycker\nSmörgåsar\nBakverk\nKanelbulle",
+    "checkedAt": "2026-12-14T11:50:37.756Z"
+  },
+  {
+    "route": "/om-oss",
+    "method": "DOM anchor click from home",
+    "linkFound": true,
+    "url": "https://fikabaren-production.onrender.com/om-oss",
+    "text": "Om Fikabaren\n\nFikabaren startades 1998 av Birgitta Lind i en gammal mjölkbutik. Det som började med en ugn och tre sorters bullar har vuxit till ett av stadens mest älskade kaféer.\n\nVi tror på enkla r",
+    "checkedAt": "2026-12-14T11:50:38.647Z"
+  }
+]
