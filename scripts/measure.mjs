@@ -5,10 +5,14 @@ import { execFileSync } from 'node:child_process'
 import puppeteer from 'puppeteer'
 import lighthouse from 'lighthouse'
 import AxePuppeteer from '@axe-core/puppeteer'
+import { checkDeployment } from './deployment.mjs'
 
 const target = process.argv[2] || 'baseline'
 if (!['baseline', 'production'].includes(target)) throw Error('Använd baseline eller production')
 const origin = `https://fikabaren-${target}.onrender.com`
+const ciMode = process.argv.includes('--ci')
+const runs = ciMode ? 1 : 5
+const cacheModes = ciMode ? ['cold'] : ['cold', 'warm']
 const pages = [
   { name: 'home', route: '/', selector: '.hero', text: 'Välkommen till Fikabaren' },
   { name: 'meny', route: '/meny', selector: '.menu-group', text: 'Vår meny' },
@@ -26,7 +30,7 @@ function redact(key, value) {
   return value
 }
 const save = (file, value) => fs.writeFile(path.join(out, file), JSON.stringify(value, redact, 2))
-const launch = () => puppeteer.launch({ headless: true, executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined, defaultViewport: null, ignoreDefaultArgs: ['--enable-automation'] })
+const launch = () => puppeteer.launch({ headless: true, executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined, args: process.env.CI === 'true' ? ['--no-sandbox'] : [], defaultViewport: null, ignoreDefaultArgs: ['--enable-automation'] })
 const settings = {
   onlyCategories: ['performance', 'accessibility'],
   formFactor: 'mobile',
@@ -39,7 +43,7 @@ const rows = []
 const checks = []
 const axeResults = []
 const metricsKeys = Object.fromEntries(['performance', 'accessibility', 'lcpMs', 'tbtMs', 'cls', 'ttfbMs', 'transferredBytes', 'requests', 'javascriptTransferredBytes', 'javascriptResourceBytes', 'cacheResponses', 'httpResponses', 'cachePercent'].map(key => [key, true]))
-const metadata = { started: new Date().toISOString(), target, origin, pages, runsPerPageAndCache: 5, settings, node: process.version, os: `${os.platform()} ${os.release()}`, cpus: os.cpus()[0]?.model, gitHead: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim() }
+const metadata = { started: new Date().toISOString(), target, origin, pages, mode: ciMode ? 'ci-single-sample' : 'five-run-comparison', runsPerPageAndCache: runs, cacheModes, settings, node: process.version, os: `${os.platform()} ${os.release()}`, cpus: os.cpus()[0]?.model, gitHead: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim() }
 metadata.versions = Object.fromEntries(await Promise.all(['lighthouse', 'puppeteer', '@axe-core/puppeteer', 'axe-core'].map(async name => [name, JSON.parse(await fs.readFile(path.join('node_modules', name, 'package.json'), 'utf8')).version])))
 metadata.browserExecutable = process.env.PUPPETEER_EXECUTABLE_PATH || puppeteer.executablePath()
 await save('metadata.json', metadata)
@@ -70,11 +74,15 @@ function metrics(lhr, log) {
 }
 
 try {
+  if (target === 'production') {
+    metadata.deployedVersion = await checkDeployment(process.env.EXPECTED_DEPLOY_SHA)
+    await save('metadata.json', metadata)
+  }
   // Båda miljöerna kontrolleras med riktig rendering, inte bara HTTP-status.
   const browser = await launch()
   metadata.chrome = await browser.version()
   try {
-    for (const environment of ['baseline', 'production']) {
+    for (const environment of ciMode ? [target] : ['baseline', 'production']) {
       for (const entry of pages) {
         const page = await browser.newPage()
         const errors = []
@@ -95,19 +103,25 @@ try {
 
   if (checks.some(c => c.environment === target && !c.ok)) throw Error('Sidkontroll misslyckades i mätmiljön; se route-checks.json')
   for (const entry of pages) {
-    for (let run = 1; run <= 5; run++) {
+    for (let run = 1; run <= runs; run++) {
       // Ny isolerad Chrome-profil per par. Varm körning behåller exakt samma profil och flik.
       const browser = await launch()
       try {
         const page = await browser.newPage()
-        for (const cache of ['cold', 'warm']) {
-          console.log(`${target} ${entry.route} ${run}/5 ${cache}`)
+        for (const cache of cacheModes) {
+          if (metadata.deployedVersion) await checkDeployment(metadata.deployedVersion.sha)
+          console.log(`${target} ${entry.route} ${run}/${runs} ${cache}`)
           const result = await lighthouse(origin + entry.route, { ...settings, disableStorageReset: cache === 'warm', output: 'json', logLevel: 'error' }, undefined, page)
           const stem = `${entry.name}-${run}-${cache}`
           await save(`${stem}.lighthouse.json`, result.lhr)
           const log = result.artifacts.DevtoolsLog
           await save(`${stem}.network.json`, log)
           if (result.lhr.runtimeError) throw Error(JSON.stringify(result.lhr.runtimeError))
+          if (metadata.deployedVersion) {
+            const loaded = new Set(result.lhr.audits['network-requests'].details.items.map(r => new URL(r.url).pathname))
+            if (metadata.deployedVersion.entryAssets.some(asset => !loaded.has(asset))) throw Error('Lighthouse laddade inte resurserna från den verifierade deploymenten.')
+            await checkDeployment(metadata.deployedVersion.sha)
+          }
           const row = { page: entry.route, run, cache, measuredAt: result.lhr.fetchTime, ...metrics(result.lhr, log), warnings: result.lhr.runWarnings }
           // Navigation Timing ger faktisk TTFB för huvuddokumentet, inklusive cache.
           row.ttfbMs = await page.evaluate(() => { const n = performance.getEntriesByType('navigation')[0]; return n ? n.responseStart - n.requestStart : null })
@@ -117,6 +131,7 @@ try {
         }
       } finally { await browser.close() }
     }
+    if (ciMode) continue
     const browser = await launch()
     try {
       const page = await browser.newPage()
@@ -130,12 +145,12 @@ try {
   }
   const median = values => { const sorted = values.toSorted((a, b) => a - b); return sorted.length % 2 ? sorted[(sorted.length - 1) / 2] : (sorted[sorted.length / 2 - 1] + sorted[sorted.length / 2]) / 2 }
   const summary = []
-  for (const entry of pages) for (const cache of ['cold', 'warm']) {
+  for (const entry of pages) for (const cache of cacheModes) {
     const group = rows.filter(r => r.page === entry.route && r.cache === cache)
     const result = { page: entry.route, cache, runs: group.length }
     for (const key of Object.keys(metricsKeys)) {
       const values = group.map(r => r[key]).filter(Number.isFinite)
-      result[key] = values.length === 5 ? median(values) : null
+      result[key] = values.length === runs ? median(values) : null
     }
     result.cacheVerifiedRuns = group.filter(r => r.cacheResponses > 0).length
     summary.push(result)
@@ -145,7 +160,7 @@ try {
   await fs.writeFile(path.join(out, 'summary.csv'), [columns.join(','), ...summary.map(r => columns.map(c => r[c]).join(','))].join('\n'))
   const display = value => value === null ? 'saknas' : Number(value.toFixed(3))
   const markdown = [
-    `# ${target}: medianer av fem körningar`,
+    `# ${target}: ${ciMode ? 'CI, ett stickprov per sida (inte slutmätning)' : 'medianer av fem körningar'}`,
     '',
     '| Sida | Cache | Performance | Accessibility | LCP ms | TBT ms | CLS | TTFB ms | Överförda byte | Requests | JS överförda byte | Cache % |',
     '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',

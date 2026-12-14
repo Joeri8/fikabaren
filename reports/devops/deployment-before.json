@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-12-14T12:32:42.333Z",
+  "expectedSha": "af3dca7ea861f78ca324f928c46aef437fdd92f9",
+  "deployed": null,
+  "ok": false,
+  "error": "Publicerad version.json saknas eller är inte JSON."
+}

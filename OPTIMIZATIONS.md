@@ -68,6 +68,131 @@ Ingen Render-integration eller API-nyckel fanns tillgänglig. Att ändra
    Kontrollera HTTP 200 för de tre sidorna, hashade JS/CSS, rätt Cache-Control
    och gzip/Brotli. Om någon header inte stämmer är ändringen inte verifierad.
 
+## CI/CD och Lighthouse i CI – feature/ci-cd
+
+Branchen bygger på `feature/caching`. `.github/workflows/ci.yml` kör `npm ci`,
+fem tester av versionskontrollen, produktionsbygge, hashkontroll och
+versionsmarkör på PR och relevanta pushar. Node 24 används. Bygget sparas som
+artifact i sju dagar. Inga nya npm-beroenden behövs.
+
+`scripts/write-version.mjs` skapar `dist/version.json` med
+`RENDER_GIT_COMMIT` (eller GitHub-SHA/lokal HEAD) och filnamnen från byggd HTML.
+Den körs efter Vite, både på Render och i CI. Den ändrar inte frontendkoden.
+
+Efter ett lyckat byggjobb på main väntar Lighthouse-jobbet upp till tio
+minuter på exakt samma SHA på production. Både SHA och byggfilerna i verklig
+HTML måste matcha. Saknad markör, deployfel eller timeout stoppar mätningen.
+Kontrollen upprepas före/efter varje Lighthouse-körning; nätverkslistan måste
+innehålla markörens resurser. Ett versionsbyte under körningen stoppar den.
+Detta ersätter antagandet att senaste push automatiskt betyder publicerad.
+
+Lighthouse i CI återanvänder `scripts/measure.mjs` genom
+`npm run measure -- production --ci`: ett kallt mobilt stickprov på varje
+sida, utan axe. Det är trendövervakning, **inte slutmätningen** och ingen
+femkörningsjämförelse. Ingen separat LHCI-server, extern rapportuppladdning
+eller `@lhci/cli` behövs. Rårapporter, sammanfattning, metadata och fel sparas
+som GitHub-artifacts i 90 dagar, även när mätjobbet misslyckas.
+
+Vanliga `npm run measure -- production` behåller fem kalla/varma körningar
+och axe. Baseline-inställningarna och de sparade baseline-resultaten ändras
+inte. Production kräver nu en giltig publicerad versionsmarkör. Vid manuell
+slutmätning: ange `EXPECTED_DEPLOY_SHA` till den granskade publicerade main-SHA:n
+och använd samma Edge/verktyg/dator som baseline. Linux/Chrome i Actions har
+annan hårdvara/webbläsare och jämförs främst med tidigare Actions-körningar.
+
+### Aktivering efter granskning
+
+1. Merga först caching och sedan CI/CD (ingen merge görs av AI).
+2. På production i Render: välj **Auto-Deploy: On Commit** och använd den
+   uppdaterade buildCommand-raden från `render.yaml`, inklusive hashkontrollen
+   och `write-version.mjs`. Låt branch vara main. Inga deploy-hooks eller
+   hemliga API-nycklar behövs. Välj inte After CI Checks Pass med detta workflow:
+   ett jobb som väntar på deployment skulle kunna göra att båda väntar på varandra.
+3. Granska Render Deploys och kontrollera att publicerad commit-SHA stämmer
+   med `/version.json` samt att routing och headers fungerar.
+4. Först när Jonatans optimeringar är mergade **och publicerade**: GitHub repo
+   Settings → Secrets and variables → Actions → Variables: skapa
+   `PRODUCTION_MEASUREMENTS_ENABLED` med värdet `true`. Fram tills dess hoppas
+   Lighthouse-jobbet över. En ny main-push kan sedan köra det automatiskt;
+   monitoring-branchen ger även manuell start.
+
+Lokal verifiering: `npm run build`, hashkontroll och
+`node --test --test-isolation=none scripts/devops.test.mjs` lyckades.
+Samtliga fem tester passerade (rätt SHA, fel SHA, olika HTML-resurser, saknad
+markör och HTML i stället för JSON). `actionlint` 1.7.12 godkände workflow-filen.
+Full kedja Render → publicerad SHA → Lighthouse är ännu inte verifierad i drift.
+En faktisk kontroll av dagens production stoppades som avsett eftersom
+versionsmarkören saknas; se [deployment-before.json](reports/devops/deployment-before.json).
+Den kontrollen startade ingen Lighthouse-mätning.
+
+## Monitoring – feature/monitoring
+
+Branchen bygger på `feature/ci-cd`. `monitoring.yml` kör HTTP-kontroller var
+sjätte timme, minut 17 (00:17, 06:17, 12:17 och 18:17 UTC). Varje måndag
+07:37 UTC körs också en kontroll och, efter aktivering, Lighthouse-stickprov.
+GitHubs schema kan försenas och körs först när workflow finns på default branch.
+
+`scripts/monitor.mjs` kontrollerar `/`, `/meny` och `/om-oss`: HTTP 200,
+HTML och React-roten krävs. Nätverksfel eller timeout efter 15 sekunder ger
+misslyckat jobb. Tid till svarshuvuden och total HTTP-tid sparas; över tre
+sekunder till svarshuvuden ger en varning. Detta är enkla HTTP-observationer
+inklusive eventuell DNS/TLS, inte användarens LCP eller Navigation Timing-TTFB.
+JavaScript-rendering och Lighthouse-prestanda kontrolleras i veckojobbet.
+
+Varje körning får en unik artifact med tidsstämpel, status, svarstider och
+publicerad SHA när den finns. Veckojobbet använder samma SHA-/resurskontroll
+som CI/CD och sparar Lighthouse-rådata och sammanfattning. Både lyckade och
+misslyckade körningar har artifacts med 90 dagars retention. Ladda ned äldre
+resultat innan dess om längre historik behövs. Ingen historik skrivs som
+automatiska Git-commits och inga externa betaltjänster behövs. Actions använder
+GitHubs runner-/lagringskvot; rapporterna är inte obegränsat permanenta.
+
+Manuell start efter merge: Actions → Production monitoring → Run workflow →
+branch main. Låt Lighthouse vara avstängt för enbart HTTP-kontroll. För
+prestandaprov krävs både kryssrutan Lighthouse och repository-variabeln
+`PRODUCTION_MEASUREMENTS_ENABLED=true`. Aktivera den först efter Jonatans
+merge/publicering. Detta startar inte femkörnings-slutmätningen.
+
+Lokalt passerade åtta tester för deployment och monitoring. Båda workflows
+godkändes av actionlint 1.7.12. Den faktiska HTTP-monitoreringen rapporterade
+200 på `/`, 404 på `/meny` och 404 på `/om-oss` samt saknad versionsmarkör.
+Det gav korrekt felstatus. Se [monitoring-before.json](reports/devops/monitoring-before.json).
+Ingen Lighthouse-mätning startades. GitHub Actions-körningarnas status kunde
+inte läsas med tillgänglig API-åtkomst; att filerna är pushade och lokalt
+validerade är inte bevis för en lyckad körning på GitHub.
+
+## Granskning, PR-ordning och kvarvarande manuellt arbete
+
+Tre staplade brancher behåller beroenden utan att några merges görs här:
+
+1. [feature/caching → main](https://github.com/Joeri8/fikabaren/compare/main...feature/caching?expand=1).
+2. [feature/ci-cd → feature/caching](https://github.com/Joeri8/fikabaren/compare/feature/caching...feature/ci-cd?expand=1).
+3. [feature/monitoring → feature/ci-cd](https://github.com/Joeri8/fikabaren/compare/feature/ci-cd...feature/monitoring?expand=1).
+
+Granska i den ordningen. Använd vanliga merge-commits för att bevara den
+staplade historiken; när föregående PR mergats, ändra nästa PR:s base till
+main innan den mergas. Om squash/rebase används behöver nästa branch först
+anpassas till nya main. Inga brancher behöver mergas av AI och inga taggar skapas.
+
+Kort checklista:
+
+1. Skapa/granska PR:erna ovan och kontrollera Build-jobbet på GitHub. Behåll
+   Lighthouse-variabeln avstängd tills frontendoptimeringarna är publicerade.
+2. Tillämpa production-inställningarna i Render enligt avsnitten ovan:
+   main, dist, Node 24, aktuell buildCommand, On Commit, rewrite och headers.
+   Endast befintlig production ändras; baseline lämnas orörd.
+3. Efter publicering: jämför Render Deploys-SHA med `/version.json` och kör
+   `node scripts/check-http.mjs after`. Granska HTTP 200, hashade resurser,
+   no-cache för HTML samt ett års immutable för de hashade resurserna.
+   Den faktiska efterverifieringen återstår tills ändringarna är publicerade.
+4. När Jonatans ändringar är mergade/publicerade: aktivera variabeln, kör
+   Production monitoring manuellt på main och kontrollera artifacts. Aktivera
+   GitHub-aviseringar för misslyckade Actions-körningar för att få larm.
+5. Gör därefter separat slutmätning på samma dator/Edge som baseline:
+   sätt `PUPPETEER_EXECUTABLE_PATH` enligt reports/README.md och
+   `EXPECTED_DEPLOY_SHA` till publicerad main-SHA, kör
+   `npm run measure -- production`. Granska resultaten före sluttagg.
+
 ## Begrepp
 
 - **Bundling:** samlar importerad JavaScript/CSS till byggfiler som webbläsaren
@@ -100,3 +225,5 @@ repot; denna redovisning behöver kompletteras om läraren har fler formkrav.
 - [Render headers](https://render.com/docs/static-site-headers): header-regler.
 - [Render Blueprint](https://render.com/docs/blueprint-spec): YAML och bevarande av gamla regler.
 - [HTTP-cache](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching): no-cache och versionering.
+- [GitHub artifacts](https://docs.github.com/en/actions/tutorials/store-and-share-data): sparad körhistorik.
+- [Render deploys](https://render.com/docs/deploys): automatisk publicering och CI-lägen.
