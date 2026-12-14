@@ -1,5 +1,19 @@
 # DevOps och mätningar – G-nivå
 
+## Rendering och typsnitt – feature/rendering
+
+**Problem:** Två Google Fonts-anrop, varav ett blockerande CSS-`@import`,
+hämtade även typsnitt som inte används. **Åtgärd:** Det dubbla `@import` togs
+bort. HTML hämtar nu endast Lato, Playfair Display och Pacifico, med
+`display=swap` och anslutning i förväg till fontvärdarna. Den befintliga
+hero-bilden behåller `fetchPriority="high"`. **Teknisk motivering:** Färre
+fontförfrågningar och reservtext kan visas medan fonten laddas.
+**Pull Request:** [feature/rendering → main](https://github.com/Joeri8/fikabaren/pull/9).
+**Före/efter, lokalt Vite-bygge:** CSS 106,64 kB (8,62 kB gzip) → 106,47 kB
+(8,49 kB gzip). Faktiskt antal fontförfrågningar och Johans Lighthouse-mätning
+efter publicering väntar. **Slutsats:** Dubbla och oanvända fontladdningar
+är borttagna utan ändring av sidans avsedda typsnitt.
+
 ## Tillgänglighet – feature/accessibility
 
 **Problem:** Baseline-axe visade bland annat saknade namn på kontroller och
@@ -8,7 +22,7 @@ diagram, låg textkontrast, saknade landmärken och ingen synlig fokusmarkering.
 ikoner fick namn, rubriker och landmärken fick semantisk HTML, fokusmarkering
 återställdes och textfärger justerades. **Teknisk motivering:** Tangentbord och
 hjälpmedel kan nå och förstå samma funktioner som musanvändare.
-**Pull Request:** [feature/accessibility → main](https://github.com/Joeri8/fikabaren/compare/main...feature/accessibility?expand=1).
+**Pull Request:** [feature/accessibility → main](https://github.com/Joeri8/fikabaren/pull/11).
 **Före/efter:** Sparad baseline hade kritiska och allvarliga axe-fynd på de tre
 sidorna. Den nya lokala körningen gav 0 axe-regelbrott på `/`, `/meny` och
 `/om-oss`; två regler per sida kräver manuell bedömning. Se
@@ -39,7 +53,7 @@ jQuery-laddning togs bort, endast använda ikoner importeras och sidor utanför
 startsidan laddas med `React.lazy` och `Suspense`. Inga npm-beroenden var
 helt oanvända. **Teknisk motivering:** Mindre initial JavaScript och diagramkod
 hämtas först när sidan Om oss öppnas. **Pull Request:**
-[feature/javascript → main](https://github.com/Joeri8/fikabaren/compare/main...feature/javascript?expand=1).
+[feature/javascript → main](https://github.com/Joeri8/fikabaren/pull/10).
 **Före/efter, lokalt Vite-bygge:** En JS-fil på 4 682,35 kB (892,83 kB gzip)
 → initial JS-fil på 1 681,08 kB (398,99 kB gzip), plus separata sidfiler;
 Om oss är 219,42 kB (75,26 kB gzip). Vite skriver gzip-storlek i
