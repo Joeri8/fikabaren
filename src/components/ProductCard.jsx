@@ -16,9 +16,9 @@ export default function ProductCard({ product }) {
         <p className="card-desc">{product.description}</p>
         <div className="card-footer">
           <span className="price">{formatPrice(product.price)}</span>
-          <div className="btn btn-icon" onClick={() => add(product.id)}>
+          <button className="btn btn-icon" type="button" aria-label={`Lägg till ${product.name} i varukorgen`} onClick={() => add(product.id)}>
             <Icon name="Plus" size={18} />
-          </div>
+          </button>
         </div>
         <Link to={`/meny/${product.id}`} className="read-more">Läs mer</Link>
       </div>

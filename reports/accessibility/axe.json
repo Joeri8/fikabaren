@@ -1,0 +1,29 @@
+[
+  {
+    "route": "/",
+    "checkedAt": "2026-12-14T13:24:24.780Z",
+    "violations": [],
+    "incomplete": [
+      "color-contrast",
+      "label-content-name-mismatch"
+    ]
+  },
+  {
+    "route": "/meny",
+    "checkedAt": "2026-12-14T13:24:28.959Z",
+    "violations": [],
+    "incomplete": [
+      "color-contrast",
+      "label-content-name-mismatch"
+    ]
+  },
+  {
+    "route": "/om-oss",
+    "checkedAt": "2026-12-14T13:24:32.587Z",
+    "violations": [],
+    "incomplete": [
+      "color-contrast",
+      "label-content-name-mismatch"
+    ]
+  }
+]

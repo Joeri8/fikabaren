@@ -6,7 +6,7 @@
   --cream: #f8f1e7;
   --beige: #efe3d0;
   --text: #4a3b30;
-  --muted: #b4a594;
+  --muted: #6b5545;
   --accent: #e8a87c;
   --white: #fffdf9;
 }
@@ -15,8 +15,9 @@
   box-sizing: border-box;
 }
 
-*:focus {
-  outline: none;
+*:focus-visible {
+  outline: 3px solid var(--brown);
+  outline-offset: 3px;
 }
 
 html,
@@ -34,11 +35,11 @@ body {
 }
 
 a {
-  color: var(--brown-light);
+  color: var(--brown);
   text-decoration: none;
 }
 
-h3,
+h2,
 h4,
 h5,
 .page-title,
@@ -48,17 +49,18 @@ h5,
   color: var(--brown);
 }
 
-h3 {
+h2 {
   font-size: 2rem;
   margin: 0 0 0.5rem;
 }
 
-h4 {
+.menu-group h2,
+.newsletter h2 {
   font-size: 1.5rem;
   margin: 2rem 0 1rem;
 }
 
-h5 {
+.page .section h2 {
   font-size: 1.6rem;
   margin: 2rem 0 1rem;
 }
@@ -132,7 +134,7 @@ h5 {
   top: -8px;
   right: -10px;
   background: var(--accent);
-  color: white;
+  color: var(--text);
   font-size: 0.7rem;
   border-radius: 999px;
   padding: 0 6px;
@@ -149,7 +151,7 @@ h5 {
 /* ---------- Promo ---------- */
 .promo {
   background: var(--accent);
-  color: white;
+  color: #2a1c13;
   text-align: center;
   padding: 0.9rem 2.5rem;
   font-size: 0.95rem;
@@ -157,6 +159,10 @@ h5 {
 }
 
 .promo-close {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
   position: absolute;
   right: 1rem;
   top: 0.8rem;
@@ -190,6 +196,7 @@ h5 {
 }
 
 .hero-title {
+  margin: 0;
   font-family: 'Pacifico', cursive;
   font-size: clamp(2.5rem, 7vw, 5rem);
   color: var(--white);
@@ -204,6 +211,8 @@ h5 {
 
 /* ---------- Buttons ---------- */
 .btn {
+  font: inherit;
+  border: 0;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -221,12 +230,12 @@ h5 {
 
 .btn-primary {
   background: var(--accent);
-  color: white;
+  color: var(--text);
 }
 
 .btn-small {
   padding: 0.4rem 1.2rem;
-  background: var(--brown-light);
+  background: var(--brown);
   color: white;
 }
 
@@ -254,6 +263,7 @@ h5 {
 }
 
 .page-title {
+  margin: 0;
   font-size: 2.6rem;
   font-weight: 700;
 }
@@ -325,7 +335,7 @@ h5 {
 
 .price {
   font-weight: 700;
-  color: var(--brown-light);
+  color: var(--brown);
 }
 
 .price.big {
@@ -419,7 +429,7 @@ textarea {
 }
 
 ::placeholder {
-  color: #d3c6b6;
+  color: var(--muted);
 }
 
 /* ---------- Menu ---------- */
@@ -441,6 +451,8 @@ textarea {
 }
 
 .chip {
+  font: inherit;
+  border: 0;
   padding: 0.4rem 1rem;
   border-radius: 999px;
   background: var(--white);
@@ -450,7 +462,7 @@ textarea {
 }
 
 .chip-active {
-  background: var(--brown-light);
+  background: var(--brown);
   color: var(--white);
 }
 
@@ -602,6 +614,9 @@ textarea {
 }
 
 .remove {
+  border: 0;
+  background: none;
+  font: inherit;
   color: var(--muted);
   cursor: pointer;
 }
@@ -621,7 +636,7 @@ textarea {
 
 .footer .muted,
 .footer a {
-  color: #9c7a62;
+  color: #e0cdbb;
 }
 
 .footer-title {
@@ -644,16 +659,16 @@ textarea {
 }
 
 .open {
-  color: #8fb886;
+  color: #d5efcc;
 }
 
 .closed {
-  color: #d98880;
+  color: #ffd2cb;
 }
 
 .copyright {
   text-align: center;
-  color: #9c7a62;
+  color: #e0cdbb;
   font-size: 0.8rem;
   margin-top: 2rem;
 }

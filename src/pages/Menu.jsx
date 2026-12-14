@@ -24,12 +24,13 @@ export default function Menu() {
 
   return (
     <div className="page">
-      <div className="page-title">Vår meny</div>
+      <h1 className="page-title">Vår meny</h1>
       <p className="muted">Allt bakas på plats varje morgon. Fråga personalen om allergener.</p>
 
       <div className="filters">
         <input
           className="search"
+          aria-label="Sök bland produkter"
           placeholder="Sök bland bakverk och drycker..."
           value={input}
           onChange={(e) => {
@@ -37,7 +38,7 @@ export default function Menu() {
             updateQuery(e.target.value)
           }}
         />
-        <select value={sort} onChange={(e) => setSort(e.target.value)}>
+        <select aria-label="Sortera produkter" value={sort} onChange={(e) => setSort(e.target.value)}>
           <option value="popular">Populärast</option>
           <option value="price-asc">Pris: lägst först</option>
           <option value="price-desc">Pris: högst först</option>
@@ -46,9 +47,9 @@ export default function Menu() {
 
       <div className="chips">
         {['alla', ...Object.keys(categories)].map((c) => (
-          <div key={c} className={`chip ${category === c ? 'chip-active' : ''}`} onClick={() => setCategory(c)}>
+          <button key={c} className={`chip ${category === c ? 'chip-active' : ''}`} type="button" aria-pressed={category === c} onClick={() => setCategory(c)}>
             {c === 'alla' ? 'Alla' : categories[c]}
-          </div>
+          </button>
         ))}
       </div>
 
@@ -56,7 +57,7 @@ export default function Menu() {
 
       {Object.keys(grouped).map((cat) => (
         <div key={cat} className="menu-group">
-          <h4>{categories[cat]}</h4>
+          <h2>{categories[cat]}</h2>
           <div className="grid">
             {grouped[cat].map((p) => (
               <ProductCard key={p.id} product={p} />
