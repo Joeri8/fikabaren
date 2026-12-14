@@ -68,3 +68,11 @@ tillgänglighetskontroll.
 Filer per färdig körning: `metadata.json`, `route-checks.json`, 30
 `*.lighthouse.json`, 30 `*.network.json`, tre `*.axe.json`,
 `measurements.json`, `summary.json`, `summary.csv` och `summary.md`.
+
+Production måste nu ha `/version.json` från `scripts/write-version.mjs`.
+Ange `EXPECTED_DEPLOY_SHA` för att kräva en viss publicerad commit.
+Skriptet sparar verklig publicerad SHA och stoppar om deploymenten byts.
+`npm run measure -- production --ci` ger endast ett kallt stickprov per sida
+utan axe för Actions-historik. Det är inte en slutmätning; samma mobilprofil
+används men runnerns dator/webbläsare skiljer sig från baseline.
+Aktivering och deployment-inställningar finns i [OPTIMIZATIONS.md](../OPTIMIZATIONS.md).
