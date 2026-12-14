@@ -63,3 +63,9 @@ Blueprint eller skapa tjänsterna manuellt i Render Dashboard. Kom ihåg att upp
 ```
 
 Bilderna är illustrationer genererade för kursen och får användas fritt inom uppgiften.
+
+## Bildoptimering
+
+19 bilder konverterades till WebP och anpassades i storlek. Lazy loading, bilddimensioner och
+hög laddningsprioritet för hero-bilden implementerades. Den totala filstorleken minskade från
+28,78 MB till 369 kB. Webbplatsen har testats visuellt och `npm run build` fungerar.
