@@ -1,0 +1,12 @@
+{
+  "node": "v24.19.0",
+  "versions": {
+    "lighthouse": "13.8.0",
+    "puppeteer": "26.1.0",
+    "@axe-core/puppeteer": "4.14.1",
+    "axe-core": "4.14.1"
+  },
+  "browser": "Microsoft Edge 159.0.4402.55",
+  "executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "note": "Downloaded Chrome failed to launch; all collected baseline measurements use installed Edge."
+}

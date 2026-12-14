@@ -1,0 +1,294 @@
+{
+  "medians": [
+    {
+      "page": "/",
+      "cache": "cold",
+      "runs": 5,
+      "performance": 67,
+      "accessibility": 42,
+      "lcpMs": 14045.046,
+      "tbtMs": 230,
+      "cls": 0.08502551935617697,
+      "ttfbMs": 10.800000011920929,
+      "transferredBytes": 4427738,
+      "requests": 28,
+      "javascriptTransferredBytes": 802621,
+      "javascriptResourceBytes": 5245783,
+      "cacheResponses": 0,
+      "httpResponses": 28,
+      "cachePercent": 0,
+      "cacheVerifiedRuns": 0
+    },
+    {
+      "page": "/",
+      "cache": "warm",
+      "runs": 5,
+      "performance": 68,
+      "accessibility": 42,
+      "lcpMs": 12689.1666,
+      "tbtMs": 281.2017364501953,
+      "cls": 0.08502551935617697,
+      "ttfbMs": 10.900000005960464,
+      "transferredBytes": 4214827,
+      "requests": 27,
+      "javascriptTransferredBytes": 731955,
+      "javascriptResourceBytes": 5245783,
+      "cacheResponses": 9,
+      "httpResponses": 27,
+      "cachePercent": 33.33333333333333,
+      "cacheVerifiedRuns": 5
+    },
+    {
+      "page": "/meny",
+      "cache": "cold",
+      "runs": 5,
+      "performance": 76,
+      "accessibility": 41,
+      "lcpMs": 6394.132,
+      "tbtMs": 45.5,
+      "cls": 0,
+      "ttfbMs": 11.699999988079071,
+      "transferredBytes": 2255508,
+      "requests": 24,
+      "javascriptTransferredBytes": 802619,
+      "javascriptResourceBytes": 5245783,
+      "cacheResponses": 0,
+      "httpResponses": 24,
+      "cachePercent": 0,
+      "cacheVerifiedRuns": 0
+    },
+    {
+      "page": "/meny",
+      "cache": "warm",
+      "runs": 5,
+      "performance": 81,
+      "accessibility": 41,
+      "lcpMs": 5187.6817,
+      "tbtMs": 52,
+      "cls": 0,
+      "ttfbMs": 11.5,
+      "transferredBytes": 2102878,
+      "requests": 23,
+      "javascriptTransferredBytes": 732061,
+      "javascriptResourceBytes": 5245783,
+      "cacheResponses": 6,
+      "httpResponses": 23,
+      "cachePercent": 26.08695652173913,
+      "cacheVerifiedRuns": 5
+    },
+    {
+      "page": "/om-oss",
+      "cache": "cold",
+      "runs": 5,
+      "performance": 67,
+      "accessibility": 50,
+      "lcpMs": 6837.967999999999,
+      "tbtMs": 38,
+      "cls": 0.0009435566777310198,
+      "ttfbMs": 13,
+      "transferredBytes": 1338594,
+      "requests": 17,
+      "javascriptTransferredBytes": 802308,
+      "javascriptResourceBytes": 5245783,
+      "cacheResponses": 0,
+      "httpResponses": 17,
+      "cachePercent": 0,
+      "cacheVerifiedRuns": 0
+    },
+    {
+      "page": "/om-oss",
+      "cache": "warm",
+      "runs": 5,
+      "performance": 80,
+      "accessibility": 50,
+      "lcpMs": 5562.65065,
+      "tbtMs": 28,
+      "cls": 0.0009435566777310198,
+      "ttfbMs": 12,
+      "transferredBytes": 1186312,
+      "requests": 16,
+      "javascriptTransferredBytes": 732110,
+      "javascriptResourceBytes": 5245783,
+      "cacheResponses": 6,
+      "httpResponses": 16,
+      "cachePercent": 37.5,
+      "cacheVerifiedRuns": 5
+    }
+  ],
+  "axe": [
+    {
+      "page": "/",
+      "violations": 10,
+      "affectedNodes": 111,
+      "incomplete": 1,
+      "rules": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 33
+        },
+        {
+          "id": "html-has-lang",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "nodes": 16
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 10
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 46
+        },
+        {
+          "id": "tabindex",
+          "impact": "serious",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "page": "/meny",
+      "violations": 10,
+      "affectedNodes": 163,
+      "incomplete": 0,
+      "rules": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 52
+        },
+        {
+          "id": "html-has-lang",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "nodes": 13
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 16
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 76
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "page": "/om-oss",
+      "violations": 10,
+      "affectedNodes": 38,
+      "incomplete": 0,
+      "rules": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 13
+        },
+        {
+          "id": "html-has-lang",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "nodes": 6
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 8
+        },
+        {
+          "id": "role-img-alt",
+          "impact": "serious",
+          "nodes": 2
+        }
+      ]
+    }
+  ]
+}

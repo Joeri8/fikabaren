@@ -4,3 +4,7 @@ dist/
 .env
 .env.local
 .DS_Store
+
+# Avbrutna mätförsök; färdiga rapporter ska versionshanteras.
+reports/baseline/2026-12-14T11-43-27.874Z/
+reports/baseline/2026-12-14T11-44-04.123Z/

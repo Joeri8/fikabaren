@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-14T11:52:18.624Z",
+  "lighthouseReports": 30,
+  "networkLogs": 30,
+  "axeReports": 3,
+  "groupsOfFive": 6,
+  "coldCacheRunsWithoutHits": 15,
+  "warmCacheRunsWithHits": 15,
+  "medianChecks": "passed",
+  "rawScoreAndCacheChecks": "passed"
+}
