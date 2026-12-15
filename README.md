@@ -5,7 +5,6 @@ Fikabaren är webbplatsen för ett litet hantverksbageri och kafé. Applikatione
 
 ## Inlämning
 
-- [Teknisk rapport, två sidor (PDF)](reports/TECHNICAL-REPORT.pdf), [textversion](reports/TECHNICAL-REPORT.md).
 - [Screenshots före och efter](reports/screenshots/comparison.md).
 - [Fullständiga mätresultat](reports/final-pr13/README.md).
 - [Optimeringar och AI-redovisning](OPTIMIZATIONS.md).
