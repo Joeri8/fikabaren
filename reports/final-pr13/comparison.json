@@ -1,0 +1,754 @@
+{
+  "sources": {
+    "baseline": "reports/baseline/2026-12-14T11-47-09.565Z",
+    "yesterday": "reports/production/2026-12-14T14-26-26.710Z",
+    "production": "reports/production/2026-12-15T15-05-32.894Z"
+  },
+  "comparison": [
+    {
+      "page": "/",
+      "cache": "cold",
+      "metrics": {
+        "performance": {
+          "baseline": 67,
+          "yesterday": 86,
+          "production": 88,
+          "delta": 21,
+          "reductionPercent": -31.343283582089555
+        },
+        "accessibility": {
+          "baseline": 42,
+          "yesterday": 100,
+          "production": 100,
+          "delta": 58,
+          "reductionPercent": -138.0952380952381
+        },
+        "lcpMs": {
+          "baseline": 14045.046,
+          "yesterday": 3843.5570000000002,
+          "production": 3316.6400000000003,
+          "delta": -10728.405999999999,
+          "reductionPercent": 76.38569499879173
+        },
+        "tbtMs": {
+          "baseline": 230,
+          "yesterday": 153,
+          "production": 216,
+          "delta": -14,
+          "reductionPercent": 6.086956521739131
+        },
+        "cls": {
+          "baseline": 0.08502551935617697,
+          "yesterday": 0.001401535542514388,
+          "production": 0.0004897621797194339,
+          "delta": -0.08453575717645753,
+          "reductionPercent": 99.42398213685965
+        },
+        "ttfbMs": {
+          "baseline": 10.800000011920929,
+          "yesterday": 19,
+          "production": 16.099999994039536,
+          "delta": 5.299999982118607,
+          "reductionPercent": -49.07407385433816
+        },
+        "transferredBytes": {
+          "baseline": 4427738,
+          "yesterday": 615532,
+          "production": 615600,
+          "delta": -3812138,
+          "reductionPercent": 86.0967383345627
+        },
+        "requests": {
+          "baseline": 28,
+          "yesterday": 18,
+          "production": 18,
+          "delta": -10,
+          "reductionPercent": 35.714285714285715
+        },
+        "javascriptTransferredBytes": {
+          "baseline": 802621,
+          "yesterday": 231899,
+          "production": 231959,
+          "delta": -570662,
+          "reductionPercent": 71.09980924994487
+        },
+        "javascriptResourceBytes": {
+          "baseline": 5245783,
+          "yesterday": 1683997,
+          "production": 1683926,
+          "delta": -3561857,
+          "reductionPercent": 67.89943465065177
+        },
+        "cacheResponses": {
+          "baseline": 0,
+          "yesterday": 0,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "httpResponses": {
+          "baseline": 28,
+          "yesterday": 18,
+          "production": 18,
+          "delta": -10,
+          "reductionPercent": 35.714285714285715
+        },
+        "cachePercent": {
+          "baseline": 0,
+          "yesterday": 0,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        }
+      }
+    },
+    {
+      "page": "/",
+      "cache": "warm",
+      "metrics": {
+        "performance": {
+          "baseline": 68,
+          "yesterday": 98,
+          "production": 93,
+          "delta": 25,
+          "reductionPercent": -36.76470588235294
+        },
+        "accessibility": {
+          "baseline": 42,
+          "yesterday": 100,
+          "production": 100,
+          "delta": 58,
+          "reductionPercent": -138.0952380952381
+        },
+        "lcpMs": {
+          "baseline": 12689.1666,
+          "yesterday": 933.2346567962646,
+          "production": 911.3383,
+          "delta": -11777.828300000001,
+          "reductionPercent": 92.81798144253224
+        },
+        "tbtMs": {
+          "baseline": 281.2017364501953,
+          "yesterday": 172.9774856567384,
+          "production": 310.47672271728527,
+          "delta": 29.274986267089957,
+          "reductionPercent": -10.410670515996248
+        },
+        "cls": {
+          "baseline": 0.08502551935617697,
+          "yesterday": 0.001190125467414575,
+          "production": 0.0002699253637435118,
+          "delta": -0.08475559399243346,
+          "reductionPercent": 99.68253606001184
+        },
+        "ttfbMs": {
+          "baseline": 10.900000005960464,
+          "yesterday": 15.299999982118607,
+          "production": 11.299999982118607,
+          "delta": 0.3999999761581421,
+          "reductionPercent": -3.6697245499028393
+        },
+        "transferredBytes": {
+          "baseline": 4214827,
+          "yesterday": 2322,
+          "production": 2327,
+          "delta": -4212500,
+          "reductionPercent": 99.94479014203904
+        },
+        "requests": {
+          "baseline": 27,
+          "yesterday": 17,
+          "production": 17,
+          "delta": -10,
+          "reductionPercent": 37.03703703703704
+        },
+        "javascriptTransferredBytes": {
+          "baseline": 731955,
+          "yesterday": 0,
+          "production": 0,
+          "delta": -731955,
+          "reductionPercent": 100
+        },
+        "javascriptResourceBytes": {
+          "baseline": 5245783,
+          "yesterday": 1683997,
+          "production": 1683926,
+          "delta": -3561857,
+          "reductionPercent": 67.89943465065177
+        },
+        "cacheResponses": {
+          "baseline": 9,
+          "yesterday": 8,
+          "production": 8,
+          "delta": -1,
+          "reductionPercent": 11.11111111111111
+        },
+        "httpResponses": {
+          "baseline": 27,
+          "yesterday": 17,
+          "production": 17,
+          "delta": -10,
+          "reductionPercent": 37.03703703703704
+        },
+        "cachePercent": {
+          "baseline": 33.33333333333333,
+          "yesterday": 47.05882352941176,
+          "production": 47.05882352941176,
+          "delta": 13.725490196078432,
+          "reductionPercent": -41.176470588235304
+        }
+      }
+    },
+    {
+      "page": "/meny",
+      "cache": "cold",
+      "metrics": {
+        "performance": {
+          "baseline": 76,
+          "yesterday": 86,
+          "production": 97,
+          "delta": 21,
+          "reductionPercent": -27.631578947368425
+        },
+        "accessibility": {
+          "baseline": 41,
+          "yesterday": 100,
+          "production": 100,
+          "delta": 59,
+          "reductionPercent": -143.90243902439025
+        },
+        "lcpMs": {
+          "baseline": 6394.132,
+          "yesterday": 2439.3734999999997,
+          "production": 2435.797,
+          "delta": -3958.3349999999996,
+          "reductionPercent": 61.90574420421724
+        },
+        "tbtMs": {
+          "baseline": 45.5,
+          "yesterday": 0,
+          "production": 0,
+          "delta": -45.5,
+          "reductionPercent": 100
+        },
+        "cls": {
+          "baseline": 0,
+          "yesterday": 0.2261159112892994,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "ttfbMs": {
+          "baseline": 11.699999988079071,
+          "yesterday": 21.299999982118607,
+          "production": 17.5,
+          "delta": 5.800000011920929,
+          "reductionPercent": -49.572649725046574
+        },
+        "transferredBytes": {
+          "baseline": 2255508,
+          "yesterday": 423798,
+          "production": 597375,
+          "delta": -1658133,
+          "reductionPercent": 73.51483568224985
+        },
+        "requests": {
+          "baseline": 24,
+          "yesterday": 18,
+          "production": 18,
+          "delta": -6,
+          "reductionPercent": 25
+        },
+        "javascriptTransferredBytes": {
+          "baseline": 802619,
+          "yesterday": 233087,
+          "production": 233129,
+          "delta": -569490,
+          "reductionPercent": 70.95396445885282
+        },
+        "javascriptResourceBytes": {
+          "baseline": 5245783,
+          "yesterday": 1685996,
+          "production": 1685925,
+          "delta": -3559858,
+          "reductionPercent": 67.8613278513427
+        },
+        "cacheResponses": {
+          "baseline": 0,
+          "yesterday": 0,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "httpResponses": {
+          "baseline": 24,
+          "yesterday": 18,
+          "production": 18,
+          "delta": -6,
+          "reductionPercent": 25
+        },
+        "cachePercent": {
+          "baseline": 0,
+          "yesterday": 0,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        }
+      }
+    },
+    {
+      "page": "/meny",
+      "cache": "warm",
+      "metrics": {
+        "performance": {
+          "baseline": 81,
+          "yesterday": 89,
+          "production": 100,
+          "delta": 19,
+          "reductionPercent": -23.456790123456788
+        },
+        "accessibility": {
+          "baseline": 41,
+          "yesterday": 100,
+          "production": 100,
+          "delta": 59,
+          "reductionPercent": -143.90243902439025
+        },
+        "lcpMs": {
+          "baseline": 5187.6817,
+          "yesterday": 914.4355,
+          "production": 912.6487,
+          "delta": -4275.033,
+          "reductionPercent": 82.40738825591401
+        },
+        "tbtMs": {
+          "baseline": 52,
+          "yesterday": 8,
+          "production": 1.9767227172851562,
+          "delta": -50.023277282714844,
+          "reductionPercent": 96.19861015906702
+        },
+        "cls": {
+          "baseline": 0,
+          "yesterday": 0.2260024301336573,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "ttfbMs": {
+          "baseline": 11.5,
+          "yesterday": 24.900000005960464,
+          "production": 13,
+          "delta": 1.5,
+          "reductionPercent": -13.043478260869565
+        },
+        "transferredBytes": {
+          "baseline": 2102878,
+          "yesterday": 2322,
+          "production": 2321,
+          "delta": -2100557,
+          "reductionPercent": 99.88962745342336
+        },
+        "requests": {
+          "baseline": 23,
+          "yesterday": 17,
+          "production": 17,
+          "delta": -6,
+          "reductionPercent": 26.08695652173913
+        },
+        "javascriptTransferredBytes": {
+          "baseline": 732061,
+          "yesterday": 0,
+          "production": 0,
+          "delta": -732061,
+          "reductionPercent": 100
+        },
+        "javascriptResourceBytes": {
+          "baseline": 5245783,
+          "yesterday": 1685996,
+          "production": 1685925,
+          "delta": -3559858,
+          "reductionPercent": 67.8613278513427
+        },
+        "cacheResponses": {
+          "baseline": 6,
+          "yesterday": 8,
+          "production": 8,
+          "delta": 2,
+          "reductionPercent": -33.33333333333333
+        },
+        "httpResponses": {
+          "baseline": 23,
+          "yesterday": 17,
+          "production": 17,
+          "delta": -6,
+          "reductionPercent": 26.08695652173913
+        },
+        "cachePercent": {
+          "baseline": 26.08695652173913,
+          "yesterday": 47.05882352941176,
+          "production": 47.05882352941176,
+          "delta": 20.971867007672632,
+          "reductionPercent": -80.3921568627451
+        }
+      }
+    },
+    {
+      "page": "/om-oss",
+      "cache": "cold",
+      "metrics": {
+        "performance": {
+          "baseline": 67,
+          "yesterday": 82,
+          "production": 93,
+          "delta": 26,
+          "reductionPercent": -38.80597014925373
+        },
+        "accessibility": {
+          "baseline": 50,
+          "yesterday": 100,
+          "production": 100,
+          "delta": 50,
+          "reductionPercent": -100
+        },
+        "lcpMs": {
+          "baseline": 6837.967999999999,
+          "yesterday": 3165.446,
+          "production": 3164.871,
+          "delta": -3673.096999999999,
+          "reductionPercent": 53.71620633498138
+        },
+        "tbtMs": {
+          "baseline": 38,
+          "yesterday": 0,
+          "production": 3,
+          "delta": -35,
+          "reductionPercent": 92.10526315789474
+        },
+        "cls": {
+          "baseline": 0.0009435566777310198,
+          "yesterday": 0.2261159112892994,
+          "production": 0,
+          "delta": -0.0009435566777310198,
+          "reductionPercent": 100
+        },
+        "ttfbMs": {
+          "baseline": 13,
+          "yesterday": 13.400000005960464,
+          "production": 17.5,
+          "delta": 4.5,
+          "reductionPercent": -34.61538461538461
+        },
+        "transferredBytes": {
+          "baseline": 1338594,
+          "yesterday": 441304,
+          "production": 624745,
+          "delta": -713849,
+          "reductionPercent": 53.328268317353874
+        },
+        "requests": {
+          "baseline": 17,
+          "yesterday": 16,
+          "production": 17,
+          "delta": 0,
+          "reductionPercent": 0
+        },
+        "javascriptTransferredBytes": {
+          "baseline": 802308,
+          "yesterday": 304492,
+          "production": 304523,
+          "delta": -497785,
+          "reductionPercent": 62.04412769160971
+        },
+        "javascriptResourceBytes": {
+          "baseline": 5245783,
+          "yesterday": 1891269,
+          "production": 1891198,
+          "delta": -3354585,
+          "reductionPercent": 63.948222791526064
+        },
+        "cacheResponses": {
+          "baseline": 0,
+          "yesterday": 0,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "httpResponses": {
+          "baseline": 17,
+          "yesterday": 16,
+          "production": 17,
+          "delta": 0,
+          "reductionPercent": 0
+        },
+        "cachePercent": {
+          "baseline": 0,
+          "yesterday": 0,
+          "production": 0,
+          "delta": 0,
+          "reductionPercent": null
+        }
+      }
+    },
+    {
+      "page": "/om-oss",
+      "cache": "warm",
+      "metrics": {
+        "performance": {
+          "baseline": 80,
+          "yesterday": 89,
+          "production": 100,
+          "delta": 20,
+          "reductionPercent": -25
+        },
+        "accessibility": {
+          "baseline": 50,
+          "yesterday": 100,
+          "production": 100,
+          "delta": 50,
+          "reductionPercent": -100
+        },
+        "lcpMs": {
+          "baseline": 5562.65065,
+          "yesterday": 952.3296135925293,
+          "production": 954.0235795166016,
+          "delta": -4608.627070483398,
+          "reductionPercent": 82.84947879089617
+        },
+        "tbtMs": {
+          "baseline": 28,
+          "yesterday": 0,
+          "production": 76.47672271728516,
+          "delta": 48.476722717285156,
+          "reductionPercent": -173.1311525617327
+        },
+        "cls": {
+          "baseline": 0.0009435566777310198,
+          "yesterday": 0.2260024301336573,
+          "production": 0,
+          "delta": -0.0009435566777310198,
+          "reductionPercent": 100
+        },
+        "ttfbMs": {
+          "baseline": 12,
+          "yesterday": 16.19999998807907,
+          "production": 21.200000017881393,
+          "delta": 9.200000017881393,
+          "reductionPercent": -76.66666681567827
+        },
+        "transferredBytes": {
+          "baseline": 1186312,
+          "yesterday": 1810,
+          "production": 2066,
+          "delta": -1184246,
+          "reductionPercent": 99.82584682613006
+        },
+        "requests": {
+          "baseline": 16,
+          "yesterday": 15,
+          "production": 16,
+          "delta": 0,
+          "reductionPercent": 0
+        },
+        "javascriptTransferredBytes": {
+          "baseline": 732110,
+          "yesterday": 0,
+          "production": 0,
+          "delta": -732110,
+          "reductionPercent": 100
+        },
+        "javascriptResourceBytes": {
+          "baseline": 5245783,
+          "yesterday": 1891269,
+          "production": 1891198,
+          "delta": -3354585,
+          "reductionPercent": 63.948222791526064
+        },
+        "cacheResponses": {
+          "baseline": 6,
+          "yesterday": 8,
+          "production": 8,
+          "delta": 2,
+          "reductionPercent": -33.33333333333333
+        },
+        "httpResponses": {
+          "baseline": 16,
+          "yesterday": 15,
+          "production": 16,
+          "delta": 0,
+          "reductionPercent": 0
+        },
+        "cachePercent": {
+          "baseline": 37.5,
+          "yesterday": 53.333333333333336,
+          "production": 50,
+          "delta": 12.5,
+          "reductionPercent": -33.33333333333333
+        }
+      }
+    }
+  ],
+  "axe": [
+    {
+      "page": "/",
+      "baseline": {
+        "violations": 10,
+        "critical": 2,
+        "serious": 4,
+        "affectedNodes": 111,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "targets": [
+              [
+                ".hero-title"
+              ],
+              [
+                ".hero-text"
+              ]
+            ]
+          }
+        ]
+      },
+      "yesterday": {
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "affectedNodes": 0,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "targets": [
+              [
+                "h1"
+              ],
+              [
+                ".hero-text"
+              ]
+            ]
+          }
+        ]
+      },
+      "production": {
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "affectedNodes": 0,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "targets": [
+              [
+                ".promo-close"
+              ],
+              [
+                "h1"
+              ],
+              [
+                ".hero-text"
+              ]
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "targets": [
+              [
+                ".promo-close"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "page": "/meny",
+      "baseline": {
+        "violations": 10,
+        "critical": 3,
+        "serious": 3,
+        "affectedNodes": 163,
+        "incomplete": []
+      },
+      "yesterday": {
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "affectedNodes": 0,
+        "incomplete": []
+      },
+      "production": {
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "affectedNodes": 0,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "targets": [
+              [
+                ".promo-close"
+              ]
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "targets": [
+              [
+                ".promo-close"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "page": "/om-oss",
+      "baseline": {
+        "violations": 10,
+        "critical": 2,
+        "serious": 4,
+        "affectedNodes": 38,
+        "incomplete": []
+      },
+      "yesterday": {
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "affectedNodes": 0,
+        "incomplete": []
+      },
+      "production": {
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "affectedNodes": 0,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "targets": [
+              [
+                ".promo-close"
+              ]
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "targets": [
+              [
+                ".promo-close"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

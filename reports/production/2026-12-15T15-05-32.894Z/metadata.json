@@ -1,0 +1,76 @@
+{
+  "started": "2026-12-15T15:05:32.895Z",
+  "target": "production",
+  "origin": "https://fikabaren-production.onrender.com",
+  "pages": [
+    {
+      "name": "home",
+      "route": "/",
+      "selector": ".hero",
+      "text": "Välkommen till Fikabaren"
+    },
+    {
+      "name": "meny",
+      "route": "/meny",
+      "selector": ".menu-group",
+      "text": "Vår meny"
+    },
+    {
+      "name": "om-oss",
+      "route": "/om-oss",
+      "selector": ".team",
+      "text": "Om Fikabaren"
+    }
+  ],
+  "mode": "five-run-comparison",
+  "runsPerPageAndCache": 5,
+  "cacheModes": [
+    "cold",
+    "warm"
+  ],
+  "settings": {
+    "onlyCategories": [
+      "performance",
+      "accessibility"
+    ],
+    "formFactor": "mobile",
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.56,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "maxWaitForLoad": 120000
+  },
+  "node": "v24.19.0",
+  "os": "win32 10.0.26300",
+  "cpus": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+  "gitHead": "a53a4b9aeca912a8d8b18812ab1ec33d72c3478a",
+  "versions": {
+    "lighthouse": "13.8.0",
+    "puppeteer": "26.1.0",
+    "@axe-core/puppeteer": "4.14.1",
+    "axe-core": "4.14.1"
+  },
+  "browserExecutable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "deployedVersion": {
+    "sha": "a53a4b9aeca912a8d8b18812ab1ec33d72c3478a",
+    "entryAssets": [
+      "/assets/index-CyI_Zlf4.js",
+      "/assets/jsx-runtime-BHjaDo2T.js",
+      "/assets/style-_NZKQ1I5.css"
+    ]
+  },
+  "chrome": "Edg/159.0.4402.55",
+  "finished": "2026-12-15T15:09:40.598Z"
+}

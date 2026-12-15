@@ -1,5 +1,67 @@
 # DevOps och mätningar – G-nivå
 
+## Definitiv slutmätning efter PR #13 – 2026-12-15
+
+[Bildunderlag före och efter](reports/screenshots/README.md) kompletterar
+rapporten med Lighthouse-resultat för Performance/Accessibility på alla tre
+sidor, både kall och varm cache. Befintliga rårapporter har renderats till
+HTML och screenshots; inga nya mätningar gjordes. Versionsmärkning och
+urvalsregel finns vid bilderna. Manuell datorgranskning är bekräftad enligt nedan;
+mobilvyn är inte manuellt granskad.
+
+Kompletterande [manuellt granskningsunderlag](reports/final-pr13/manual-review/README.md)
+har tagits fram med Puppeteer på production: bakgrundskontrast i två vyer,
+tillgängligt knappnamn, Tab-fokus och skärmbilder. Användaren har manuellt
+verifierat läsbarheten i datorvy, fokusmarkeringen och stängning med Enter
+och mellanslag. Mobilvyn har endast befintligt automatiserat underlag och
+har inte granskats manuellt. Bekräftelsen tillskrivs användaren, inte Jonatan.
+
+Aktuell slutstatus finns i [slutrapporten](reports/final-pr13/README.md).
+Denna status ersätter äldre formuleringar nedan om att slutmätning väntar;
+de äldre avsnitten beskriver respektive verifieringstillfälle.
+Dokumentationsbranchen `docs/final-results-pr13` utgår från hämtade
+`origin/main` a53a4b9. Publicerad fullständig SHA och HTML-resurser kontrolleras
+före/efter varje Lighthouse-körning. Samma baseline, dator, Edge och låsta
+verktygsversioner återanvänds. Fem kalla och fem varma körningar på vardera
+`/`, `/meny`, `/om-oss`, samt axe på alla tre sidor, ligger till grund för
+jämförelsen. Alla mått, målvärden, cachebevis och verifieringsdetaljer finns
+i den nya rapporten och dess JSON/CSV-filer.
+
+[PR #13](https://github.com/Joeri8/fikabaren/pull/13), mergad som a53a4b9,
+innehåller Jonatans commit 1b1c844: hero-preload, reserverat utrymme för
+Suspense och direkt synlig kampanjbanner. Startsidan når kall Performance
+88 mot baseline 67 (+21, målet uppfyllt). Menyn når 97 och Om oss 93.
+CLS-medianen är cirka 0,000490 på startsidan och 0 på de andra två sidorna
+med kall cache; gårdagens regression på cirka 0,226 är därmed borta i
+medianerna. En enskild kall Om oss-körning har CLS cirka 0,001230.
+Inget separat numeriskt CLS-krav fanns i de tidigare definierade målen.
+
+Separat underlag för Jonatans tidigare manuella kontrastgranskning har
+inte verifierats. Den avslutande manuella bekräftelsen är användarens egen
+och dokumenteras i granskningsunderlaget; inga godkännanden tillskrivs Jonatan.
+Se slutrapportens separata redovisning av axe och manuell granskning.
+Accessibility är 100 i alla sex grupper och axe ger 0 bekräftade regelbrott
+på alla tre sidor. Samtliga tidigare numeriska och automatiska mål klaras:
+LCP minskar med 76,39 %, 61,91 % och 53,72 %; överförda byte med 86,10 %,
+73,51 % och 53,33 % mot baseline (kall cache). Sparade axe-incomplete-fynd
+gäller stängknappens kontrast och etikett/namn samt hero-textens kontrast.
+Bakgrundskontrast och tillgängligt namn stöds av automatiserat underlag;
+användarens manuella bekräftelse omfattar datorvyns läsbarhet, fokus och
+tangentbordsstängning. Mobilvyn är inte manuellt granskad och fullständig
+WCAG-överensstämmelse påstås inte. Varm startsida tappar från 98 till 93
+Performance jämfört med gårdagen; rapporten redovisar även denna försämring
+och den ökade kalla överföringen på undersidorna efter global hero-preload.
+
+Gårdagens slutrapport och rådata bevaras oförändrade från `docs/final-results`
+i `reports/final/` och den ursprungliga tidsstämplade produktionskatalogen.
+Nya resultat ligger separat i `reports/final-pr13/` och
+`reports/production/2026-12-15T15-05-32.894Z/`. Baseline är oförändrad.
+AI (OpenAI Codex) användes för mätning, rådatakontroll och dokumentation.
+Testarbetet avslutas med användarens bekräftelse och dokumentations-PR.
+Samtliga screenshots och slutresultat inkluderas. Inga frontendändringar,
+nya tester, mätningar eller optimeringar görs i färdigställandet. Baseline
+lämnas oförändrad; merge och sluttagg ingår inte.
+
 ## Rendering och typsnitt – feature/rendering
 
 **Problem:** Två Google Fonts-anrop, varav ett blockerande CSS-`@import`,

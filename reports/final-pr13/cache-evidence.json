@@ -1,0 +1,812 @@
+[
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 28,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 28,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 28,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 28,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 28,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "warm",
+    "run": 1,
+    "hits": 9,
+    "responses": 27,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "warm",
+    "run": 2,
+    "hits": 9,
+    "responses": 27,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "warm",
+    "run": 3,
+    "hits": 9,
+    "responses": 27,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "warm",
+    "run": 4,
+    "hits": 9,
+    "responses": 27,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/",
+    "cache": "warm",
+    "run": 5,
+    "hits": 9,
+    "responses": 27,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 24,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 24,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 24,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 24,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 24,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 1,
+    "hits": 6,
+    "responses": 23,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 2,
+    "hits": 6,
+    "responses": 23,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 3,
+    "hits": 6,
+    "responses": 23,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 4,
+    "hits": 6,
+    "responses": 23,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 5,
+    "hits": 6,
+    "responses": 23,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 1,
+    "hits": 6,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 2,
+    "hits": 6,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 3,
+    "hits": 6,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 4,
+    "hits": 6,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "baseline",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 5,
+    "hits": 6,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "warm",
+    "run": 1,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "warm",
+    "run": 2,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "warm",
+    "run": 3,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "warm",
+    "run": 4,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/",
+    "cache": "warm",
+    "run": 5,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 1,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 2,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 3,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 4,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 5,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 1,
+    "hits": 8,
+    "responses": 15,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 2,
+    "hits": 8,
+    "responses": 15,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 3,
+    "hits": 8,
+    "responses": 15,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 4,
+    "hits": 8,
+    "responses": 15,
+    "revalidated304": 0
+  },
+  {
+    "source": "yesterday",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 5,
+    "hits": 8,
+    "responses": 15,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "warm",
+    "run": 1,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "warm",
+    "run": 2,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "warm",
+    "run": 3,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "warm",
+    "run": 4,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/",
+    "cache": "warm",
+    "run": 5,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 18,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 1,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 2,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 3,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 4,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/meny",
+    "cache": "warm",
+    "run": 5,
+    "hits": 8,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 1,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 2,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 3,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 4,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "cold",
+    "run": 5,
+    "hits": 0,
+    "responses": 17,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 1,
+    "hits": 8,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 2,
+    "hits": 8,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 3,
+    "hits": 8,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 4,
+    "hits": 8,
+    "responses": 16,
+    "revalidated304": 0
+  },
+  {
+    "source": "production",
+    "page": "/om-oss",
+    "cache": "warm",
+    "run": 5,
+    "hits": 8,
+    "responses": 16,
+    "revalidated304": 0
+  }
+]

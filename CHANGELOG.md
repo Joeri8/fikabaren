@@ -2,6 +2,34 @@
 
 ## Unreleased
 
+### Definitiva slutmätningar efter PR #13 – 2026-12-15
+
+- [Screenshots före/efter](reports/screenshots/README.md) för Performance och
+  Accessibility på tre sidor och två cachelägen, med HTML-rapporter, historiska
+  sidbilder och spårbar källförteckning. Befintliga mätdata återanvändes.
+
+- Kompletterat med [granskningsunderlag](reports/final-pr13/manual-review/README.md):
+  beräknad kontrast mot renderad bakgrund, knappens tillgängliga namn och
+  skärmbilder i mobil-/skrivbordsvy. Användaren har manuellt verifierat
+  läsbarheten i datorvy, fokusmarkeringen och stängning med Enter och
+  mellanslag. Mobilvyn är inte manuellt granskad; automatiserat underlag används.
+
+- Verifierad production a53a4b9; fem kalla och fem varma Lighthouse-mätningar
+  på `/`, `/meny`, `/om-oss` samt axe på samtliga tre sidor med samma mätprofil
+  och verktyg som baseline. Baseline återanvänds oförändrad.
+- Kall Performance: 88, 97, 93. Startsidan förbättras från 67 med 21 poäng.
+  Kall CLS-median: cirka 0,000490, 0, 0; gårdagens stora CLS-regression är borta.
+- [Ny slutrapport](reports/final-pr13/README.md) med samtliga jämförelsevärden,
+  resultatmål, PR #13, axe och avgränsning av Jonatans manuella kontrastgranskning.
+  Användarens manuella bekräftelse finns i granskningsunderlaget; separat
+  granskning av Jonatan tillskrivs inga verifierade godkännanden.
+- Gårdagens rapport och mätdata från `docs/final-results` bevaras oförändrade;
+  nya data sparas separat. Äldre punkter nedan om väntande slutmätning är historiska.
+- Testarbetet avslutat på användarens begäran. Samtliga screenshots och
+  slutresultat inkluderas i dokumentations-PR. Inga nya tester, mätningar,
+  optimeringar eller frontendändringar görs. Baseline är oförändrad;
+  merge och sluttagg återstår efter granskning.
+
 ### Tillagt
 
 - Automatiserade Lighthouse-/axe-baselinemätningar och rårapporter (redan i main).
@@ -35,8 +63,9 @@
 
 - Granska dokumentationsuppdateringen och kontrollera kommande schemalagda
   monitoringkörningar samt arkivera viktiga artifacts innan de löper ut.
-- Kontrollera att alla avsedda frontendoptimeringar är publicerade och att
-  rätt SHA används före slutmätningen. Inga slutresultat för senaste main
-  påstås utifrån de tidigare redovisade Actions-körningarna.
-- Kör slutmätning med befintligt mätskript och dokumentera jämförelsen.
+- Slutmätningarna är genomförda på verifierad production a53a4b9 och
+  jämförelsen samt samtliga screenshots är dokumenterade. Testarbetet är
+  avslutat; inga fler tester eller mätningar ingår i färdigställandet.
+- Mobilvyn är inte manuellt granskad. Detta redovisas som avgränsning med
+  befintligt automatiserat underlag och innebär inget manuellt godkännande.
 - Skapa sluttagg först efter granskning. Inga befintliga taggar ändras.

@@ -1,0 +1,677 @@
+{
+  "sources": {
+    "baseline": "reports/baseline/2026-12-14T11-47-09.565Z",
+    "production": "reports/production/2026-12-14T14-26-26.710Z"
+  },
+  "comparison": [
+    {
+      "page": "/",
+      "cache": "cold",
+      "runsPerVersion": 5,
+      "changes": {
+        "performance": {
+          "before": 67,
+          "after": 86,
+          "delta": 19,
+          "reductionPercent": -28.35820895522388
+        },
+        "accessibility": {
+          "before": 42,
+          "after": 100,
+          "delta": 58,
+          "reductionPercent": -138.0952380952381
+        },
+        "lcpMs": {
+          "before": 14045.046,
+          "after": 3843.5570000000002,
+          "delta": -10201.489,
+          "reductionPercent": 72.63407325259027
+        },
+        "tbtMs": {
+          "before": 230,
+          "after": 153,
+          "delta": -77,
+          "reductionPercent": 33.47826086956522
+        },
+        "cls": {
+          "before": 0.08502551935617697,
+          "after": 0.001401535542514388,
+          "delta": -0.08362398381366258,
+          "reductionPercent": 98.3516295423692
+        },
+        "ttfbMs": {
+          "before": 10.800000011920929,
+          "after": 19,
+          "delta": 8.199999988079071,
+          "reductionPercent": -75.92592573174069
+        },
+        "transferredBytes": {
+          "before": 4427738,
+          "after": 615532,
+          "delta": -3812206,
+          "reductionPercent": 86.09827410745622
+        },
+        "requests": {
+          "before": 28,
+          "after": 18,
+          "delta": -10,
+          "reductionPercent": 35.714285714285715
+        },
+        "javascriptTransferredBytes": {
+          "before": 802621,
+          "after": 231899,
+          "delta": -570722,
+          "reductionPercent": 71.10728475831058
+        },
+        "javascriptResourceBytes": {
+          "before": 5245783,
+          "after": 1683997,
+          "delta": -3561786,
+          "reductionPercent": 67.89808118254224
+        },
+        "cacheResponses": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "httpResponses": {
+          "before": 28,
+          "after": 18,
+          "delta": -10,
+          "reductionPercent": 35.714285714285715
+        },
+        "cachePercent": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "reductionPercent": null
+        }
+      }
+    },
+    {
+      "page": "/",
+      "cache": "warm",
+      "runsPerVersion": 5,
+      "changes": {
+        "performance": {
+          "before": 68,
+          "after": 98,
+          "delta": 30,
+          "reductionPercent": -44.11764705882353
+        },
+        "accessibility": {
+          "before": 42,
+          "after": 100,
+          "delta": 58,
+          "reductionPercent": -138.0952380952381
+        },
+        "lcpMs": {
+          "before": 12689.1666,
+          "after": 933.2346567962646,
+          "delta": -11755.931943203735,
+          "reductionPercent": 92.64542198700217
+        },
+        "tbtMs": {
+          "before": 281.2017364501953,
+          "after": 172.9774856567384,
+          "delta": -108.22425079345692,
+          "reductionPercent": 38.48633801471028
+        },
+        "cls": {
+          "before": 0.08502551935617697,
+          "after": 0.001190125467414575,
+          "delta": -0.08383539388876239,
+          "reductionPercent": 98.60027262823404
+        },
+        "ttfbMs": {
+          "before": 10.900000005960464,
+          "after": 15.299999982118607,
+          "delta": 4.399999976158142,
+          "reductionPercent": -40.366972236257645
+        },
+        "transferredBytes": {
+          "before": 4214827,
+          "after": 2322,
+          "delta": -4212505,
+          "reductionPercent": 99.94490877087007
+        },
+        "requests": {
+          "before": 27,
+          "after": 17,
+          "delta": -10,
+          "reductionPercent": 37.03703703703704
+        },
+        "javascriptTransferredBytes": {
+          "before": 731955,
+          "after": 0,
+          "delta": -731955,
+          "reductionPercent": 100
+        },
+        "javascriptResourceBytes": {
+          "before": 5245783,
+          "after": 1683997,
+          "delta": -3561786,
+          "reductionPercent": 67.89808118254224
+        },
+        "cacheResponses": {
+          "before": 9,
+          "after": 8,
+          "delta": -1,
+          "reductionPercent": 11.11111111111111
+        },
+        "httpResponses": {
+          "before": 27,
+          "after": 17,
+          "delta": -10,
+          "reductionPercent": 37.03703703703704
+        },
+        "cachePercent": {
+          "before": 33.33333333333333,
+          "after": 47.05882352941176,
+          "delta": 13.725490196078432,
+          "reductionPercent": -41.176470588235304
+        }
+      }
+    },
+    {
+      "page": "/meny",
+      "cache": "cold",
+      "runsPerVersion": 5,
+      "changes": {
+        "performance": {
+          "before": 76,
+          "after": 86,
+          "delta": 10,
+          "reductionPercent": -13.157894736842104
+        },
+        "accessibility": {
+          "before": 41,
+          "after": 100,
+          "delta": 59,
+          "reductionPercent": -143.90243902439025
+        },
+        "lcpMs": {
+          "before": 6394.132,
+          "after": 2439.3734999999997,
+          "delta": -3954.7585,
+          "reductionPercent": 61.84981010714199
+        },
+        "tbtMs": {
+          "before": 45.5,
+          "after": 0,
+          "delta": -45.5,
+          "reductionPercent": 100
+        },
+        "cls": {
+          "before": 0,
+          "after": 0.2261159112892994,
+          "delta": 0.2261159112892994,
+          "reductionPercent": null
+        },
+        "ttfbMs": {
+          "before": 11.699999988079071,
+          "after": 21.299999982118607,
+          "delta": 9.599999994039536,
+          "reductionPercent": -82.05128208393855
+        },
+        "transferredBytes": {
+          "before": 2255508,
+          "after": 423798,
+          "delta": -1831710,
+          "reductionPercent": 81.21052995600104
+        },
+        "requests": {
+          "before": 24,
+          "after": 18,
+          "delta": -6,
+          "reductionPercent": 25
+        },
+        "javascriptTransferredBytes": {
+          "before": 802619,
+          "after": 233087,
+          "delta": -569532,
+          "reductionPercent": 70.95919732774829
+        },
+        "javascriptResourceBytes": {
+          "before": 5245783,
+          "after": 1685996,
+          "delta": -3559787,
+          "reductionPercent": 67.85997438323315
+        },
+        "cacheResponses": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "httpResponses": {
+          "before": 24,
+          "after": 18,
+          "delta": -6,
+          "reductionPercent": 25
+        },
+        "cachePercent": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "reductionPercent": null
+        }
+      }
+    },
+    {
+      "page": "/meny",
+      "cache": "warm",
+      "runsPerVersion": 5,
+      "changes": {
+        "performance": {
+          "before": 81,
+          "after": 89,
+          "delta": 8,
+          "reductionPercent": -9.876543209876543
+        },
+        "accessibility": {
+          "before": 41,
+          "after": 100,
+          "delta": 59,
+          "reductionPercent": -143.90243902439025
+        },
+        "lcpMs": {
+          "before": 5187.6817,
+          "after": 914.4355,
+          "delta": -4273.2462,
+          "reductionPercent": 82.37294512498713
+        },
+        "tbtMs": {
+          "before": 52,
+          "after": 8,
+          "delta": -44,
+          "reductionPercent": 84.61538461538461
+        },
+        "cls": {
+          "before": 0,
+          "after": 0.2260024301336573,
+          "delta": 0.2260024301336573,
+          "reductionPercent": null
+        },
+        "ttfbMs": {
+          "before": 11.5,
+          "after": 24.900000005960464,
+          "delta": 13.400000005960464,
+          "reductionPercent": -116.52173918226492
+        },
+        "transferredBytes": {
+          "before": 2102878,
+          "after": 2322,
+          "delta": -2100556,
+          "reductionPercent": 99.88957989954719
+        },
+        "requests": {
+          "before": 23,
+          "after": 17,
+          "delta": -6,
+          "reductionPercent": 26.08695652173913
+        },
+        "javascriptTransferredBytes": {
+          "before": 732061,
+          "after": 0,
+          "delta": -732061,
+          "reductionPercent": 100
+        },
+        "javascriptResourceBytes": {
+          "before": 5245783,
+          "after": 1685996,
+          "delta": -3559787,
+          "reductionPercent": 67.85997438323315
+        },
+        "cacheResponses": {
+          "before": 6,
+          "after": 8,
+          "delta": 2,
+          "reductionPercent": -33.33333333333333
+        },
+        "httpResponses": {
+          "before": 23,
+          "after": 17,
+          "delta": -6,
+          "reductionPercent": 26.08695652173913
+        },
+        "cachePercent": {
+          "before": 26.08695652173913,
+          "after": 47.05882352941176,
+          "delta": 20.971867007672632,
+          "reductionPercent": -80.3921568627451
+        }
+      }
+    },
+    {
+      "page": "/om-oss",
+      "cache": "cold",
+      "runsPerVersion": 5,
+      "changes": {
+        "performance": {
+          "before": 67,
+          "after": 82,
+          "delta": 15,
+          "reductionPercent": -22.388059701492537
+        },
+        "accessibility": {
+          "before": 50,
+          "after": 100,
+          "delta": 50,
+          "reductionPercent": -100
+        },
+        "lcpMs": {
+          "before": 6837.967999999999,
+          "after": 3165.446,
+          "delta": -3672.521999999999,
+          "reductionPercent": 53.70779740414111
+        },
+        "tbtMs": {
+          "before": 38,
+          "after": 0,
+          "delta": -38,
+          "reductionPercent": 100
+        },
+        "cls": {
+          "before": 0.0009435566777310198,
+          "after": 0.2261159112892994,
+          "delta": 0.22517235461156837,
+          "reductionPercent": -23864.210802157915
+        },
+        "ttfbMs": {
+          "before": 13,
+          "after": 13.400000005960464,
+          "delta": 0.4000000059604645,
+          "reductionPercent": -3.0769231227728033
+        },
+        "transferredBytes": {
+          "before": 1338594,
+          "after": 441304,
+          "delta": -897290,
+          "reductionPercent": 67.03227416229267
+        },
+        "requests": {
+          "before": 17,
+          "after": 16,
+          "delta": -1,
+          "reductionPercent": 5.88235294117647
+        },
+        "javascriptTransferredBytes": {
+          "before": 802308,
+          "after": 304492,
+          "delta": -497816,
+          "reductionPercent": 62.04799154439442
+        },
+        "javascriptResourceBytes": {
+          "before": 5245783,
+          "after": 1891269,
+          "delta": -3354514,
+          "reductionPercent": 63.94686932341654
+        },
+        "cacheResponses": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "reductionPercent": null
+        },
+        "httpResponses": {
+          "before": 17,
+          "after": 16,
+          "delta": -1,
+          "reductionPercent": 5.88235294117647
+        },
+        "cachePercent": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "reductionPercent": null
+        }
+      }
+    },
+    {
+      "page": "/om-oss",
+      "cache": "warm",
+      "runsPerVersion": 5,
+      "changes": {
+        "performance": {
+          "before": 80,
+          "after": 89,
+          "delta": 9,
+          "reductionPercent": -11.25
+        },
+        "accessibility": {
+          "before": 50,
+          "after": 100,
+          "delta": 50,
+          "reductionPercent": -100
+        },
+        "lcpMs": {
+          "before": 5562.65065,
+          "after": 952.3296135925293,
+          "delta": -4610.32103640747,
+          "reductionPercent": 82.87993128613013
+        },
+        "tbtMs": {
+          "before": 28,
+          "after": 0,
+          "delta": -28,
+          "reductionPercent": 100
+        },
+        "cls": {
+          "before": 0.0009435566777310198,
+          "after": 0.2260024301336573,
+          "delta": 0.2250588734559263,
+          "reductionPercent": -23852.18384518539
+        },
+        "ttfbMs": {
+          "before": 12,
+          "after": 16.19999998807907,
+          "delta": 4.199999988079071,
+          "reductionPercent": -34.99999990065892
+        },
+        "transferredBytes": {
+          "before": 1186312,
+          "after": 1810,
+          "delta": -1184502,
+          "reductionPercent": 99.8474263094363
+        },
+        "requests": {
+          "before": 16,
+          "after": 15,
+          "delta": -1,
+          "reductionPercent": 6.25
+        },
+        "javascriptTransferredBytes": {
+          "before": 732110,
+          "after": 0,
+          "delta": -732110,
+          "reductionPercent": 100
+        },
+        "javascriptResourceBytes": {
+          "before": 5245783,
+          "after": 1891269,
+          "delta": -3354514,
+          "reductionPercent": 63.94686932341654
+        },
+        "cacheResponses": {
+          "before": 6,
+          "after": 8,
+          "delta": 2,
+          "reductionPercent": -33.33333333333333
+        },
+        "httpResponses": {
+          "before": 16,
+          "after": 15,
+          "delta": -1,
+          "reductionPercent": 6.25
+        },
+        "cachePercent": {
+          "before": 37.5,
+          "after": 53.333333333333336,
+          "delta": 15.833333333333336,
+          "reductionPercent": -42.22222222222223
+        }
+      }
+    }
+  ],
+  "axe": {
+    "baseline": [
+      {
+        "page": "/",
+        "violations": 10,
+        "critical": 2,
+        "serious": 4,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  ".hero-title"
+                ],
+                "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+              },
+              {
+                "target": [
+                  ".hero-text"
+                ],
+                "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+              }
+            ]
+          }
+        ],
+        "rawReport": "reports/baseline/2026-12-14T11-47-09.565Z/home.axe.json"
+      },
+      {
+        "page": "/meny",
+        "violations": 10,
+        "critical": 3,
+        "serious": 3,
+        "incomplete": [],
+        "rawReport": "reports/baseline/2026-12-14T11-47-09.565Z/meny.axe.json"
+      },
+      {
+        "page": "/om-oss",
+        "violations": 10,
+        "critical": 2,
+        "serious": 4,
+        "incomplete": [],
+        "rawReport": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss.axe.json"
+      }
+    ],
+    "production": [
+      {
+        "page": "/",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "h1"
+                ],
+                "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".hero-text"
+                ],
+                "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ],
+        "rawReport": "reports/production/2026-12-14T14-26-26.710Z/home.axe.json"
+      },
+      {
+        "page": "/meny",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "incomplete": [],
+        "rawReport": "reports/production/2026-12-14T14-26-26.710Z/meny.axe.json"
+      },
+      {
+        "page": "/om-oss",
+        "violations": 0,
+        "critical": 0,
+        "serious": 0,
+        "incomplete": [],
+        "rawReport": "reports/production/2026-12-14T14-26-26.710Z/om-oss.axe.json"
+      }
+    ]
+  },
+  "goals": {
+    "primaryComparison": "cold-cache medians; warm cache is reported separately",
+    "homepagePerformance": {
+      "baseline": 67,
+      "production": 86,
+      "improvementPoints": 19,
+      "requiredImprovementPoints": 20,
+      "alternativeScore": 90,
+      "pass": false
+    },
+    "lcpAtLeast30PercentLowerOnEveryPage": true,
+    "dataAtLeast30PercentLowerOnEveryPage": true,
+    "accessibilityAtLeast95AllPagesAndCacheModes": true,
+    "noConfirmedCriticalOrSeriousAxeViolations": true,
+    "manualReviewRequired": [
+      {
+        "page": "/",
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              {
+                "target": [
+                  "h1"
+                ],
+                "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": [
+                  ".hero-text"
+                ],
+                "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "perPage": [
+      {
+        "page": "/",
+        "lcpReductionPercent": 72.63407325259027,
+        "transferredBytesReductionPercent": 86.09827410745622,
+        "accessibility": 100,
+        "axeCritical": 0,
+        "axeSerious": 0
+      },
+      {
+        "page": "/meny",
+        "lcpReductionPercent": 61.84981010714199,
+        "transferredBytesReductionPercent": 81.21052995600104,
+        "accessibility": 100,
+        "axeCritical": 0,
+        "axeSerious": 0
+      },
+      {
+        "page": "/om-oss",
+        "lcpReductionPercent": 53.70779740414111,
+        "transferredBytesReductionPercent": 67.03227416229267,
+        "accessibility": 100,
+        "axeCritical": 0,
+        "axeSerious": 0
+      }
+    ],
+    "allNumericAndAutomatedTargetsMet": false
+  }
+}
