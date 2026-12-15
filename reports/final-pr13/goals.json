@@ -1,0 +1,121 @@
+{
+  "homepagePerformance": {
+    "baseline": 67,
+    "production": 88,
+    "improvement": 21,
+    "pass": true
+  },
+  "perPage": [
+    {
+      "page": "/",
+      "lcpReductionPercent": 76.38569499879173,
+      "lcpPass": true,
+      "bytesReductionPercent": 86.0967383345627,
+      "bytesPass": true
+    },
+    {
+      "page": "/meny",
+      "lcpReductionPercent": 61.90574420421724,
+      "lcpPass": true,
+      "bytesReductionPercent": 73.51483568224985,
+      "bytesPass": true
+    },
+    {
+      "page": "/om-oss",
+      "lcpReductionPercent": 53.71620633498138,
+      "lcpPass": true,
+      "bytesReductionPercent": 53.328268317353874,
+      "bytesPass": true
+    }
+  ],
+  "accessibility95": true,
+  "noCriticalSerious": true,
+  "cls": {
+    "assignmentThreshold": null,
+    "explanation": "Ingen separat CLS-gräns i tidigare definierade uppgiftsmål. Regressionen på meny/om-oss kontrolleras separat.",
+    "groups": [
+      {
+        "page": "/",
+        "cache": "cold",
+        "baseline": 0.08502551935617697,
+        "yesterday": 0.001401535542514388,
+        "production": 0.0004897621797194339,
+        "delta": -0.08453575717645753,
+        "reductionPercent": 99.42398213685965
+      },
+      {
+        "page": "/",
+        "cache": "warm",
+        "baseline": 0.08502551935617697,
+        "yesterday": 0.001190125467414575,
+        "production": 0.0002699253637435118,
+        "delta": -0.08475559399243346,
+        "reductionPercent": 99.68253606001184
+      },
+      {
+        "page": "/meny",
+        "cache": "cold",
+        "baseline": 0,
+        "yesterday": 0.2261159112892994,
+        "production": 0,
+        "delta": 0,
+        "reductionPercent": null
+      },
+      {
+        "page": "/meny",
+        "cache": "warm",
+        "baseline": 0,
+        "yesterday": 0.2260024301336573,
+        "production": 0,
+        "delta": 0,
+        "reductionPercent": null
+      },
+      {
+        "page": "/om-oss",
+        "cache": "cold",
+        "baseline": 0.0009435566777310198,
+        "yesterday": 0.2261159112892994,
+        "production": 0,
+        "delta": -0.0009435566777310198,
+        "reductionPercent": 100
+      },
+      {
+        "page": "/om-oss",
+        "cache": "warm",
+        "baseline": 0.0009435566777310198,
+        "yesterday": 0.2260024301336573,
+        "production": 0,
+        "delta": -0.0009435566777310198,
+        "reductionPercent": 100
+      }
+    ]
+  },
+  "manualContrast": {
+    "source": "Användarens bekräftelse 2026-12-15 och befintligt automatiserat granskningsunderlag",
+    "verified": false,
+    "verifiedMeaning": "Ingen generell manuell verifiering av båda vyerna; datorvy bekräftad, mobilvy inte manuellt granskad",
+    "currentInspection": {
+      "report": "manual-review/README.md",
+      "data": "manual-review/inspection.json",
+      "confirmation": "manual-review/user-confirmation.json",
+      "contrastCalculated": true,
+      "accessibleNameVerified": "Stäng erbjudandet",
+      "manualStatus": "desktop-confirmed-mobile-not-manually-reviewed",
+      "reviewer": "Användaren",
+      "attribution": "Användarens egen bekräftelse; inte Jonatans granskning",
+      "desktop": {
+        "readability": "manually-verified-by-user",
+        "focusIndicator": "manually-verified-by-user",
+        "bannerDismissWithEnter": "manually-verified-by-user",
+        "bannerDismissWithSpace": "manually-verified-by-user"
+      },
+      "mobile": {
+        "manualReviewPerformed": false,
+        "evidence": "Befintlig automatiserad Puppeteer-kontroll: bakgrundskontrast, tillgängligt namn, Tab-fokus och screenshots",
+        "inspection": "inspection.json"
+      }
+    }
+  },
+  "allNumericAndAutomatedTargetsMet": true,
+  "testingStatus": "concluded-no-further-tests"
+}

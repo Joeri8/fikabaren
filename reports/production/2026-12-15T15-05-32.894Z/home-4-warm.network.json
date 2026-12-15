@@ -1,0 +1,4073 @@
+[
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "BD3429ECFE7A7622626ADC53ED94191C",
+      "name": "commit",
+      "timestamp": 238737.587419
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "BD3429ECFE7A7622626ADC53ED94191C",
+      "name": "DOMContentLoaded",
+      "timestamp": 238737.587532
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "BD3429ECFE7A7622626ADC53ED94191C",
+      "name": "load",
+      "timestamp": 238737.588188
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "BD3429ECFE7A7622626ADC53ED94191C",
+      "name": "networkAlmostIdle",
+      "timestamp": 238737.588005
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "BD3429ECFE7A7622626ADC53ED94191C",
+      "name": "networkIdle",
+      "timestamp": 238737.588005
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameStartedNavigating",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "url": "https://fikabaren-production.onrender.com/",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "navigationType": "differentDocument"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameStartedLoading",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/",
+        "method": "GET",
+        "headers": {
+          "Upgrade-Insecure-Requests": "1",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1",
+          "sec-ch-ua-platform": "\"Android\""
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.70254,
+      "wallTime": 1797347199.064389,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Document",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/",
+        ":scheme": "https",
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"0321c7f3f58656b88eea6d375821136e\"",
+        "priority": "u=0, i",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "document",
+        "sec-fetch-mode": "navigate",
+        "sec-fetch-site": "none",
+        "sec-fetch-user": "?1",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.703175
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "blockedCookies": [],
+      "headers": {
+        "age": "260",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a6f0fc6c6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"0321c7f3f58656b88eea6d375821136e\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=0,i",
+        "rndr-id": "c988d3de-30b5-4988",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding\nAccept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.721973,
+      "type": "Document",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "accept-ranges": "bytes",
+          "age": "260",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "no-cache",
+          "cf-cache-status": "HIT",
+          "cf-ray": "a6a65a6f0fc6c6d9-ARN",
+          "content-encoding": "br",
+          "content-length": "393",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "etag": "\"0321c7f3f58656b88eea6d375821136e\"",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "priority": "u=0,i",
+          "rndr-id": "c988d3de-30b5-4988",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "vary": "Accept-Encoding\nAccept-Encoding",
+          "x-content-type-options": "nosniff"
+        },
+        "mimeType": "text/html",
+        "charset": "utf-8",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 272,
+        "timing": {
+          "requestTime": 238738.703175,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.402,
+          "sendEnd": 0.534,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 17.65,
+          "receiveHeadersEnd": 17.834
+        },
+        "responseTime": 1797347199082.655,
+        "protocol": "h2",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Runtime.executionContextsCleared",
+    "params": {},
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "init",
+      "timestamp": 238738.725325
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Runtime.executionContextsCleared",
+    "params": {},
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameNavigated",
+    "params": {
+      "frame": {
+        "id": "654B93B3FEB08CA5C822ACCA137FEE5D",
+        "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+        "url": "https://fikabaren-production.onrender.com/",
+        "domainAndRegistry": "fikabaren-production.onrender.com",
+        "securityOrigin": "https://fikabaren-production.onrender.com",
+        "securityOriginDetails": {
+          "isLocalhost": false
+        },
+        "mimeType": "text/html",
+        "adFrameStatus": {
+          "adFrameType": "none"
+        },
+        "secureContextType": "Secure",
+        "crossOriginIsolatedContextType": "NotIsolated",
+        "gatedAPIFeatures": []
+      },
+      "type": "Navigation"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.policyUpdated",
+    "params": {},
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Runtime.executionContextCreated",
+    "params": {
+      "context": {
+        "id": 4,
+        "origin": "https://fikabaren-production.onrender.com",
+        "name": "",
+        "uniqueId": "-9010273405793933119.1811764429655598428",
+        "auxData": {
+          "isDefault": true,
+          "type": "default",
+          "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+        }
+      }
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Runtime.executionContextCreated",
+    "params": {
+      "context": {
+        "id": 5,
+        "origin": "https://fikabaren-production.onrender.com",
+        "name": "__puppeteer_utility_world__26.1.0",
+        "uniqueId": "-6753115192513770183.8583598464218064561",
+        "auxData": {
+          "isDefault": false,
+          "type": "isolated",
+          "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+        }
+      }
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.728364,
+      "dataLength": 903,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.2",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/hero.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isLinkPreload": true,
+        "isSameSite": true
+      },
+      "timestamp": 238738.728649,
+      "wallTime": 1797347199.090505,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fikabaren-production.onrender.com/",
+        "lineNumber": 7,
+        "columnNumber": 62
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.3",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&family=Playfair+Display:wght@400;700&display=swap",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": false
+      },
+      "timestamp": 238738.728856,
+      "wallTime": 1797347199.090713,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fikabaren-production.onrender.com/",
+        "lineNumber": 10,
+        "columnNumber": 161
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Stylesheet",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "Blocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.4",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "High",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.728954,
+      "wallTime": 1797347199.090792,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fikabaren-production.onrender.com/",
+        "lineNumber": 11,
+        "columnNumber": 70
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Script",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.5",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/assets/jsx-runtime-BHjaDo2T.js",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "High",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isLinkPreload": true,
+        "isSameSite": true
+      },
+      "timestamp": 238738.729012,
+      "wallTime": 1797347199.090848,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fikabaren-production.onrender.com/",
+        "lineNumber": 12,
+        "columnNumber": 81
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Script",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.6",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/assets/style-_NZKQ1I5.css",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.729067,
+      "wallTime": 1797347199.090903,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fikabaren-production.onrender.com/",
+        "lineNumber": 13,
+        "columnNumber": 73
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Stylesheet",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "Blocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Runtime.executionContextCreated",
+    "params": {
+      "context": {
+        "id": 6,
+        "origin": "://",
+        "name": "lighthouse_isolated_context",
+        "uniqueId": "2211615400930796520.4992348242932283757",
+        "auxData": {
+          "isDefault": false,
+          "type": "isolated",
+          "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+        }
+      }
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.721288,
+      "encodedDataLength": 272,
+      "encodedBodyLength": 393
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameResized",
+    "params": {},
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.2",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/hero.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"2521145fd8bf1c1b841bccd3b3ad1cee\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.729109
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.6",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.734466,
+      "type": "Stylesheet",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/assets/style-_NZKQ1I5.css",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "content-encoding": "br",
+          "cf-cache-status": "HIT",
+          "etag": "\"97d949cb1851005d0242659d7c44cb43\"",
+          "age": "252",
+          "x-content-type-options": "nosniff",
+          "cf-ray": "a6a65a4b494ac6d9-ARN",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "3404e4e4-3487-49f5",
+          "date": "Tue, 15 Dec 2026 15:06:31 GMT",
+          "content-type": "text/css; charset=utf-8",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "server": "cloudflare",
+          "vary": "Accept-Encoding, Accept-Encoding"
+        },
+        "mimeType": "text/css",
+        "charset": "utf-8",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.729527,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.026,
+          "sendEnd": 0.026,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.422,
+          "receiveHeadersEnd": 0.506
+        },
+        "responseTime": 1797347193360.307,
+        "protocol": "h2",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "TLS 1.3",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.6",
+      "timestamp": 238738.73449,
+      "dataLength": 106078,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.6",
+      "timestamp": 238738.730739,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 8862
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.3",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.736339,
+      "type": "Stylesheet",
+      "response": {
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&family=Playfair+Display:wght@400;700&display=swap",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "content-encoding": "gzip",
+          "x-content-type-options": "nosniff",
+          "expires": "Tue, 15 Dec 2026 15:06:31 GMT",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "date": "Tue, 15 Dec 2026 15:06:31 GMT",
+          "content-type": "text/css; charset=utf-8",
+          "vary": "Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site",
+          "last-modified": "Tue, 15 Dec 2026 15:06:31 GMT",
+          "x-frame-options": "SAMEORIGIN",
+          "link": "<https://fonts.gstatic.com>; rel=preconnect; crossorigin",
+          "cache-control": "private, max-age=86400, stale-while-revalidate=604800",
+          "timing-allow-origin": "*",
+          "cross-origin-opener-policy": "same-origin-allow-popups",
+          "cross-origin-resource-policy": "cross-origin",
+          "access-control-allow-origin": "*",
+          "x-xss-protection": "0",
+          "server": "ESF"
+        },
+        "mimeType": "text/css",
+        "charset": "utf-8",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "[2a00:1450:4010:c06::5f]",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.730896,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.037,
+          "sendEnd": 0.037,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.805,
+          "receiveHeadersEnd": 0.901
+        },
+        "responseTime": 1797347193387.038,
+        "protocol": "h2",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "TLS 1.3",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_256_GCM",
+          "certificateId": 0,
+          "subjectName": "upload.video.google.com",
+          "sanList": [
+            "upload.video.google.com",
+            "*.clients.google.com",
+            "*.docs.google.com",
+            "*.drive.google.com",
+            "*.gdata.youtube.com",
+            "*.googleapis.com",
+            "*.photos.google.com",
+            "*.youtube-3rd-party.com",
+            "upload.google.com",
+            "*.upload.google.com",
+            "upload.youtube.com",
+            "*.upload.youtube.com",
+            "uploads.stage.gdata.youtube.com",
+            "bg-call-donation.goog",
+            "bg-call-donation-alpha.goog",
+            "bg-call-donation-canary.goog",
+            "bg-call-donation-dev.goog"
+          ],
+          "issuer": "WR2",
+          "validFrom": 1796027765,
+          "validTo": 1803285364,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.3",
+      "timestamp": 238738.736364,
+      "dataLength": 6871,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.3",
+      "timestamp": 238738.732297,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 771
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.5",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.736737,
+      "type": "Script",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/assets/jsx-runtime-BHjaDo2T.js",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "content-encoding": "br",
+          "cf-cache-status": "HIT",
+          "etag": "\"139eaa1f74d167c65833a3eda9e37f80\"",
+          "age": "252",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "85f8f1fb-435d-4f6f",
+          "date": "Tue, 15 Dec 2026 15:06:31 GMT",
+          "content-type": "application/javascript",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding, Accept-Encoding",
+          "cache-control": "public, max-age=31536000, immutable",
+          "cf-ray": "a6a65a4b494dc6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "3570",
+          "server": "cloudflare"
+        },
+        "mimeType": "application/javascript",
+        "charset": "",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.729418,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.034,
+          "sendEnd": 0.034,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.515,
+          "receiveHeadersEnd": 0.543
+        },
+        "responseTime": 1797347193360.157,
+        "protocol": "h2",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "TLS 1.3",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.5",
+      "timestamp": 238738.73677,
+      "dataLength": 9174,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.5",
+      "timestamp": 238738.730469,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 3570
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.2",
+      "blockedCookies": [],
+      "headers": {
+        "age": "261",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a6f3827c6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"2521145fd8bf1c1b841bccd3b3ad1cee\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "1c0f0a4d-3764-48ce",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.2",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.741439,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/hero.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"2521145fd8bf1c1b841bccd3b3ad1cee\"",
+          "age": "261",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "1c0f0a4d-3764-48ce",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a6f3827c6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "183072",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 256,
+        "timing": {
+          "requestTime": 238738.729109,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.597,
+          "sendEnd": 0.686,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 11.781,
+          "receiveHeadersEnd": 11.961
+        },
+        "responseTime": 1797347199102.723,
+        "protocol": "h2",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.2",
+      "timestamp": 238738.741459,
+      "dataLength": 65536,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.2",
+      "timestamp": 238738.741659,
+      "dataLength": 117536,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.2",
+      "timestamp": 238738.741591,
+      "encodedDataLength": 256,
+      "encodedBodyLength": 183072
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "firstMeaningfulPaintCandidate",
+      "timestamp": 238738.74431
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "firstPaint",
+      "timestamp": 238738.74431
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.4",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.759844,
+      "type": "Script",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "content-encoding": "br",
+          "cf-cache-status": "HIT",
+          "etag": "\"b2c4e9add52f3d5fbc20406263dbbbb0\"",
+          "age": "252",
+          "x-content-type-options": "nosniff",
+          "cf-ray": "a6a65a4b4940c6d9-ARN",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "4b8a9d7f-389d-4d8e",
+          "date": "Tue, 15 Dec 2026 15:06:31 GMT",
+          "content-type": "application/javascript",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "server": "cloudflare",
+          "vary": "Accept-Encoding, Accept-Encoding"
+        },
+        "mimeType": "application/javascript",
+        "charset": "",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.729276,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.038,
+          "sendEnd": 0.038,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.529,
+          "receiveHeadersEnd": 0.552
+        },
+        "responseTime": 1797347193360.235,
+        "protocol": "h2",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "TLS 1.3",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.4",
+      "timestamp": 238738.759881,
+      "dataLength": 65536,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.4",
+      "timestamp": 238738.759885,
+      "dataLength": 232356,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.4",
+      "timestamp": 238738.759888,
+      "dataLength": 1376860,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.4",
+      "timestamp": 238738.734092,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 227868
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.domContentEventFired",
+    "params": {
+      "timestamp": 238738.787208
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "DOMContentLoaded",
+      "timestamp": 238738.787208
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.loadEventFired",
+    "params": {
+      "timestamp": 238738.78741
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "load",
+      "timestamp": 238738.78741
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameStoppedLoading",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameStartedLoading",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.navigatedWithinDocument",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "url": "https://fikabaren-production.onrender.com/",
+      "navigationType": "historyApi"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.frameStoppedLoading",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.31",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/logo.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.833684,
+      "wallTime": 1797347199.195592,
+      "initiator": {
+        "type": "script",
+        "stack": {
+          "callFrames": [],
+          "parent": {
+            "description": "Image",
+            "callFrames": [
+              {
+                "functionName": "Al",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 96993
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105171
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105148
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104574
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105148
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105148
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104574
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105148
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104574
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105650
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104574
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105650
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105650
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104574
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104574
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 105650
+              },
+              {
+                "functionName": "Mu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 115897
+              },
+              {
+                "functionName": "fu",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 104904
+              },
+              {
+                "functionName": "of",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 131688
+              },
+              {
+                "functionName": "tf",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 130145
+              },
+              {
+                "functionName": "ef",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 129619
+              },
+              {
+                "functionName": "Pd",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 125080
+              },
+              {
+                "functionName": "Nd",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 124387
+              },
+              {
+                "functionName": "Af",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 8,
+                "columnNumber": 136165
+              },
+              {
+                "functionName": "C",
+                "scriptId": "11",
+                "url": "https://fikabaren-production.onrender.com/assets/index-CyI_Zlf4.js",
+                "lineNumber": 1,
+                "columnNumber": 2274
+              }
+            ],
+            "parentId": {
+              "id": "1",
+              "debuggerId": "-6853835125907553042.391484613880285240"
+            }
+          }
+        }
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.31",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/logo.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"ce7d38774223be7258ca31e75ea6d2de\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.834102
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.31",
+      "blockedCookies": [],
+      "headers": {
+        "age": "261",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a6fd979c6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"ce7d38774223be7258ca31e75ea6d2de\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "8f29ba40-22c6-4018",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.20",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6MmBp0u-.woff2",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": false
+      },
+      "timestamp": 238738.835657,
+      "wallTime": 1797347199.197497,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&family=Playfair+Display:wght@400;700&display=swap"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Font",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.13",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXiWtFCc.woff2",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": false
+      },
+      "timestamp": 238738.835724,
+      "wallTime": 1797347199.197553,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&family=Playfair+Display:wght@400;700&display=swap"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Font",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.15",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": false
+      },
+      "timestamp": 238738.835765,
+      "wallTime": 1797347199.197594,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&family=Playfair+Display:wght@400;700&display=swap"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Font",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.24",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2",
+        "method": "GET",
+        "headers": {
+          "Origin": "https://fikabaren-production.onrender.com",
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "VeryHigh",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": false
+      },
+      "timestamp": 238738.835808,
+      "wallTime": 1797347199.197639,
+      "initiator": {
+        "type": "parser",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&family=Playfair+Display:wght@400;700&display=swap"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Font",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false,
+      "renderBlockingBehavior": "NonBlocking"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.resourceChangedPriority",
+    "params": {
+      "requestId": "6516.31",
+      "newPriority": "High",
+      "timestamp": 238738.870629
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.20",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.870888,
+      "type": "Font",
+      "response": {
+        "url": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6MmBp0u-.woff2",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "age": "509802",
+          "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+          "x-content-type-options": "nosniff",
+          "expires": "Thu, 09 Dec 2027 17:29:49 GMT",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "date": "Wed, 09 Dec 2026 17:29:49 GMT",
+          "last-modified": "Tue, 16 Sep 2025 03:41:38 GMT",
+          "content-type": "font/woff2",
+          "cache-control": "public, max-age=31536000",
+          "timing-allow-origin": "*",
+          "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+          "cross-origin-resource-policy": "cross-origin",
+          "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+          "accept-ranges": "bytes",
+          "access-control-allow-origin": "*",
+          "content-length": "22296",
+          "x-xss-protection": "0",
+          "server": "sffe"
+        },
+        "mimeType": "font/woff2",
+        "charset": "",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "[2a00:1450:400f:808::2003]",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.836091,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.031,
+          "sendEnd": 0.031,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.439,
+          "receiveHeadersEnd": 0.468
+        },
+        "responseTime": 1797347193534.615,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "*.gstatic.com",
+          "sanList": [
+            "*.gstatic.com",
+            "gstatic.com",
+            "*.metric.gstatic.com"
+          ],
+          "issuer": "WR2",
+          "validFrom": 1796027764,
+          "validTo": 1803285363,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.20",
+      "timestamp": 238738.870934,
+      "dataLength": 22296,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.20",
+      "timestamp": 238738.837184,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 22296
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.13",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.871249,
+      "type": "Font",
+      "response": {
+        "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXiWtFCc.woff2",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "age": "509810",
+          "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+          "x-content-type-options": "nosniff",
+          "expires": "Thu, 09 Dec 2027 17:29:41 GMT",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "date": "Wed, 09 Dec 2026 17:29:41 GMT",
+          "last-modified": "Mon, 15 Sep 2025 17:09:40 GMT",
+          "content-type": "font/woff2",
+          "cache-control": "public, max-age=31536000",
+          "timing-allow-origin": "*",
+          "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+          "cross-origin-resource-policy": "cross-origin",
+          "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+          "accept-ranges": "bytes",
+          "access-control-allow-origin": "*",
+          "content-length": "13980",
+          "x-xss-protection": "0",
+          "server": "sffe"
+        },
+        "mimeType": "font/woff2",
+        "charset": "",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "[2a00:1450:400f:808::2003]",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.836218,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.016,
+          "sendEnd": 0.016,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.525,
+          "receiveHeadersEnd": 0.632
+        },
+        "responseTime": 1797347193541.219,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "*.gstatic.com",
+          "sanList": [
+            "*.gstatic.com",
+            "gstatic.com",
+            "*.metric.gstatic.com"
+          ],
+          "issuer": "WR2",
+          "validFrom": 1796027764,
+          "validTo": 1803285363,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.13",
+      "timestamp": 238738.871281,
+      "dataLength": 13980,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.13",
+      "timestamp": 238738.837275,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 13980
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.15",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.871493,
+      "type": "Font",
+      "response": {
+        "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "age": "510401",
+          "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+          "x-content-type-options": "nosniff",
+          "expires": "Thu, 09 Dec 2027 17:19:50 GMT",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "date": "Wed, 09 Dec 2026 17:19:50 GMT",
+          "last-modified": "Mon, 15 Sep 2025 17:11:38 GMT",
+          "content-type": "font/woff2",
+          "cache-control": "public, max-age=31536000",
+          "timing-allow-origin": "*",
+          "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+          "cross-origin-resource-policy": "cross-origin",
+          "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+          "accept-ranges": "bytes",
+          "access-control-allow-origin": "*",
+          "content-length": "14168",
+          "x-xss-protection": "0",
+          "server": "sffe"
+        },
+        "mimeType": "font/woff2",
+        "charset": "",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "[2a00:1450:400f:808::2003]",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.836306,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.021,
+          "sendEnd": 0.021,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.459,
+          "receiveHeadersEnd": 0.641
+        },
+        "responseTime": 1797347193547.829,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "*.gstatic.com",
+          "sanList": [
+            "*.gstatic.com",
+            "gstatic.com",
+            "*.metric.gstatic.com"
+          ],
+          "issuer": "WR2",
+          "validFrom": 1796027764,
+          "validTo": 1803285363,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.15",
+      "timestamp": 238738.871526,
+      "dataLength": 14168,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.15",
+      "timestamp": 238738.83735,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 14168
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.31",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.87174,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/logo.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"ce7d38774223be7258ca31e75ea6d2de\"",
+          "age": "261",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "8f29ba40-22c6-4018",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a6fd979c6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "12722",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 256,
+        "timing": {
+          "requestTime": 238738.834102,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.628,
+          "sendEnd": 0.77,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 11.258,
+          "receiveHeadersEnd": 11.442
+        },
+        "responseTime": 1797347199207.19,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.31",
+      "timestamp": 238738.871778,
+      "dataLength": 12722,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.31",
+      "timestamp": 238738.845787,
+      "encodedDataLength": 256,
+      "encodedBodyLength": 12722
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.32",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/products/cafe-latte.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.878148,
+      "wallTime": 1797347199.239987,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.33",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/products/kladdkaka.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.87823,
+      "wallTime": 1797347199.24006,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.34",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/products/chokladboll.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.87828,
+      "wallTime": 1797347199.240107,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.35",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/products/bryggkaffe.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.878319,
+      "wallTime": 1797347199.240151,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.36",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/products/semla.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.878375,
+      "wallTime": 1797347199.240212,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSent",
+    "params": {
+      "requestId": "6516.37",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "documentURL": "https://fikabaren-production.onrender.com/",
+      "request": {
+        "url": "https://fikabaren-production.onrender.com/images/products/chai-te.webp",
+        "method": "GET",
+        "headers": {
+          "sec-ch-ua-platform": "\"Android\"",
+          "Referer": "https://fikabaren-production.onrender.com/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+          "sec-ch-ua-mobile": "?1"
+        },
+        "mixedContentType": "none",
+        "initialPriority": "Low",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "isSameSite": true
+      },
+      "timestamp": 238738.878431,
+      "wallTime": 1797347199.240261,
+      "initiator": {
+        "type": "other"
+      },
+      "redirectHasExtraInfo": false,
+      "type": "Image",
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "hasUserGesture": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.32",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/products/cafe-latte.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"f924a0fb5dc9b6525f6b204d85afa8bb\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.878457
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.33",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/products/kladdkaka.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"e9599f4927a96af0b36df52ab348cea5\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.87864
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.34",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/products/chokladboll.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"a16601f00aaa660317caf7f57dc5349d\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.878751
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.35",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/products/bryggkaffe.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"24f92a35becb4da4907cb381b617feff\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.878852
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.36",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/products/semla.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"c2ec7eaa1e7026db26120e5aaa2675cb\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.879005
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.requestWillBeSentExtraInfo",
+    "params": {
+      "requestId": "6516.37",
+      "associatedCookies": [],
+      "headers": {
+        ":authority": "fikabaren-production.onrender.com",
+        ":method": "GET",
+        ":path": "/images/products/chai-te.webp",
+        ":scheme": "https",
+        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "sv,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+        "if-modified-since": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "if-none-match": "\"3afe74a7da66d4ef67a53224dd1af9be\"",
+        "priority": "i",
+        "referer": "https://fikabaren-production.onrender.com/",
+        "sec-ch-ua": "\"Chromium\";v=\"159\", \"Google Chrome\";v=\"159\"",
+        "sec-ch-ua-mobile": "?1",
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-fetch-dest": "image",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
+      "connectTiming": {
+        "requestTime": 238738.879947
+      },
+      "clientSecurityState": {
+        "initiatorIsSecureContext": true,
+        "initiatorIPAddressSpace": "Public",
+        "localNetworkAccessRequestPolicy": "PermissionBlock"
+      },
+      "siteHasCookieInOtherPartition": false
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.24",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.881945,
+      "type": "Font",
+      "response": {
+        "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "age": "510172",
+          "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+          "x-content-type-options": "nosniff",
+          "expires": "Thu, 09 Dec 2027 17:23:39 GMT",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "date": "Wed, 09 Dec 2026 17:23:39 GMT",
+          "last-modified": "Wed, 10 Sep 2025 16:47:38 GMT",
+          "content-type": "font/woff2",
+          "cache-control": "public, max-age=31536000",
+          "timing-allow-origin": "*",
+          "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+          "cross-origin-resource-policy": "cross-origin",
+          "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+          "accept-ranges": "bytes",
+          "access-control-allow-origin": "*",
+          "content-length": "38460",
+          "x-xss-protection": "0",
+          "server": "sffe"
+        },
+        "mimeType": "font/woff2",
+        "charset": "",
+        "connectionReused": false,
+        "connectionId": 0,
+        "remoteIPAddress": "[2a00:1450:400f:808::2003]",
+        "remotePort": 443,
+        "fromDiskCache": true,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 0,
+        "timing": {
+          "requestTime": 238738.836407,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.017,
+          "sendEnd": 0.017,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 0.37,
+          "receiveHeadersEnd": 0.653
+        },
+        "responseTime": 1797347193547.757,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "*.gstatic.com",
+          "sanList": [
+            "*.gstatic.com",
+            "gstatic.com",
+            "*.metric.gstatic.com"
+          ],
+          "issuer": "WR2",
+          "validFrom": 1796027764,
+          "validTo": 1803285363,
+          "signedCertificateTimestampList": [],
+          "certificateTransparencyCompliance": "unknown",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": false,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.24",
+      "timestamp": 238738.881968,
+      "dataLength": 38460,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.24",
+      "timestamp": 238738.837413,
+      "encodedDataLength": 0,
+      "encodedBodyLength": 38460
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.32",
+      "blockedCookies": [],
+      "headers": {
+        "age": "258",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a702a05c6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"f924a0fb5dc9b6525f6b204d85afa8bb\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "deb16c63-f989-47b2",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.32",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.890396,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/products/cafe-latte.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"f924a0fb5dc9b6525f6b204d85afa8bb\"",
+          "age": "258",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "deb16c63-f989-47b2",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a702a05c6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "11224",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 258,
+        "timing": {
+          "requestTime": 238738.878457,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.838,
+          "sendEnd": 0.968,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 11.328,
+          "receiveHeadersEnd": 11.504
+        },
+        "responseTime": 1797347199251.613,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.32",
+      "timestamp": 238738.890435,
+      "dataLength": 11224,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.32",
+      "timestamp": 238738.890236,
+      "encodedDataLength": 258,
+      "encodedBodyLength": 11224
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.34",
+      "blockedCookies": [],
+      "headers": {
+        "age": "258",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a702a0bc6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"a16601f00aaa660317caf7f57dc5349d\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "0f96436d-4c2d-4835",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.34",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.891405,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/products/chokladboll.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"a16601f00aaa660317caf7f57dc5349d\"",
+          "age": "258",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "0f96436d-4c2d-4835",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a702a0bc6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "16186",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 258,
+        "timing": {
+          "requestTime": 238738.878751,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.783,
+          "sendEnd": 0.832,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 12.187,
+          "receiveHeadersEnd": 12.314
+        },
+        "responseTime": 1797347199252.763,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.34",
+      "timestamp": 238738.891438,
+      "dataLength": 16186,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.34",
+      "timestamp": 238738.891323,
+      "encodedDataLength": 258,
+      "encodedBodyLength": 16186
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.35",
+      "blockedCookies": [],
+      "headers": {
+        "age": "258",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a702a0dc6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"24f92a35becb4da4907cb381b617feff\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "16dd8036-d4d2-450c",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.36",
+      "blockedCookies": [],
+      "headers": {
+        "age": "258",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a702a0fc6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"c2ec7eaa1e7026db26120e5aaa2675cb\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "52e8e0ff-4a56-42f9",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.37",
+      "blockedCookies": [],
+      "headers": {
+        "age": "258",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a702a13c6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"3afe74a7da66d4ef67a53224dd1af9be\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "87744372-8e55-4e0a",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.35",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.892987,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/products/bryggkaffe.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"24f92a35becb4da4907cb381b617feff\"",
+          "age": "258",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "16dd8036-d4d2-450c",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a702a0dc6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "10046",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 258,
+        "timing": {
+          "requestTime": 238738.878852,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.82,
+          "sendEnd": 0.883,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 13.055,
+          "receiveHeadersEnd": 13.341
+        },
+        "responseTime": 1797347199253.733,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.35",
+      "timestamp": 238738.893014,
+      "dataLength": 10046,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.35",
+      "timestamp": 238738.892552,
+      "encodedDataLength": 258,
+      "encodedBodyLength": 10046
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.36",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.893241,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/products/semla.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"c2ec7eaa1e7026db26120e5aaa2675cb\"",
+          "age": "258",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "52e8e0ff-4a56-42f9",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a702a0fc6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "15252",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 256,
+        "timing": {
+          "requestTime": 238738.879005,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.804,
+          "sendEnd": 0.867,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 13.094,
+          "receiveHeadersEnd": 13.35
+        },
+        "responseTime": 1797347199253.922,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.36",
+      "timestamp": 238738.893262,
+      "dataLength": 15252,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.36",
+      "timestamp": 238738.892638,
+      "encodedDataLength": 256,
+      "encodedBodyLength": 15252
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.37",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.8935,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/products/chai-te.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"3afe74a7da66d4ef67a53224dd1af9be\"",
+          "age": "258",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "87744372-8e55-4e0a",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a702a13c6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "11856",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 258,
+        "timing": {
+          "requestTime": 238738.879947,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.285,
+          "sendEnd": 0.366,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 12.196,
+          "receiveHeadersEnd": 12.492
+        },
+        "responseTime": 1797347199253.967,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.37",
+      "timestamp": 238738.893527,
+      "dataLength": 11856,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.37",
+      "timestamp": 238738.892702,
+      "encodedDataLength": 258,
+      "encodedBodyLength": 11856
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceivedExtraInfo",
+    "params": {
+      "requestId": "6516.33",
+      "blockedCookies": [],
+      "headers": {
+        "age": "258",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6a65a702a07c6d9-ARN",
+        "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+        "etag": "\"e9599f4927a96af0b36df52ab348cea5\"",
+        "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+        "priority": "u=3,i",
+        "rndr-id": "1e8bac09-3055-4e10",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "resourceIPAddressSpace": "Public",
+      "statusCode": 304,
+      "cookiePartitionKey": {
+        "topLevelSite": "https://fikabaren-production.onrender.com",
+        "hasCrossSiteAncestor": false
+      },
+      "cookiePartitionKeyOpaque": false,
+      "exemptedCookies": []
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.responseReceived",
+    "params": {
+      "requestId": "6516.33",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "timestamp": 238738.894034,
+      "type": "Image",
+      "response": {
+        "url": "https://fikabaren-production.onrender.com/images/products/kladdkaka.webp",
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "cf-cache-status": "HIT",
+          "etag": "\"e9599f4927a96af0b36df52ab348cea5\"",
+          "age": "258",
+          "x-content-type-options": "nosniff",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "rndr-id": "1e8bac09-3055-4e10",
+          "server-timing": "cfExtPri",
+          "date": "Tue, 15 Dec 2026 15:06:37 GMT",
+          "content-type": "image/webp",
+          "last-modified": "Tue, 15 Dec 2026 15:01:54 UTC",
+          "vary": "Accept-Encoding",
+          "priority": "u=3,i",
+          "strict-transport-security": "max-age=315360000; includeSubdomains; preload",
+          "cache-control": "no-cache",
+          "cf-ray": "a6a65a702a07c6d9-ARN",
+          "accept-ranges": "bytes",
+          "content-length": "9626",
+          "server": "cloudflare"
+        },
+        "mimeType": "image/webp",
+        "charset": "",
+        "connectionReused": true,
+        "connectionId": 248,
+        "remoteIPAddress": "216.24.57.18",
+        "remotePort": 443,
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "fromPrefetchCache": false,
+        "encodedDataLength": 258,
+        "timing": {
+          "requestTime": 238738.87864,
+          "proxyStart": -1,
+          "proxyEnd": -1,
+          "dnsStart": -1,
+          "dnsEnd": -1,
+          "connectStart": -1,
+          "connectEnd": -1,
+          "sslStart": -1,
+          "sslEnd": -1,
+          "workerStart": -1,
+          "workerReady": -1,
+          "workerFetchStart": -1,
+          "workerRespondWithSettled": -1,
+          "sendStart": 0.813,
+          "sendEnd": 0.87,
+          "pushStart": 0,
+          "pushEnd": 0,
+          "receiveHeadersStart": 14.919,
+          "receiveHeadersEnd": 15.072
+        },
+        "responseTime": 1797347199255.385,
+        "protocol": "h3",
+        "alternateProtocolUsage": "unspecifiedReason",
+        "securityState": "secure",
+        "securityDetails": {
+          "protocol": "QUIC",
+          "keyExchange": "",
+          "keyExchangeGroup": "X25519MLKEM768",
+          "cipher": "AES_128_GCM",
+          "certificateId": 0,
+          "subjectName": "onrender.com",
+          "sanList": [
+            "onrender.com",
+            "*.onrender.com"
+          ],
+          "issuer": "WE1",
+          "validFrom": 1795125193,
+          "validTo": 1802904790,
+          "signedCertificateTimestampList": [
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Let's Encrypt Willow2027h1",
+              "logId": "A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D",
+              "timestamp": 1795128794531,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3046022100C399183872E7A0118A541720DF957DA1327C186B8EAD3C64A473D51206EA4DD4022100DF937EC8A8BD6561AA1ACBA0AA02A76F17E9D961DB63ADD02B39C0C9B68DA41F"
+            },
+            {
+              "status": "Verified",
+              "origin": "Embedded in certificate",
+              "logDescription": "Geomys Tuscolo2027h1",
+              "logId": "596E6C338694B25972A256C8A0E8DD904A76E8083DDA873B01083828143CEE59",
+              "timestamp": 1795128794898,
+              "hashAlgorithm": "SHA-256",
+              "signatureAlgorithm": "ECDSA",
+              "signatureData": "3045022100870244FE98696392CE01CC493D79FCFE04256EDCD54B957FC2AAC8347F63E75602207E2FC3B25DB27BCBD63CDE6223AC127C7007B40B1D04A48461D9C542FDE942E3"
+            }
+          ],
+          "certificateTransparencyCompliance": "compliant",
+          "serverSignatureAlgorithm": 1027,
+          "encryptedClientHello": false
+        }
+      },
+      "hasExtraInfo": true,
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D"
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.dataReceived",
+    "params": {
+      "requestId": "6516.33",
+      "timestamp": 238738.894061,
+      "dataLength": 9626,
+      "encodedDataLength": 0
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Network.loadingFinished",
+    "params": {
+      "requestId": "6516.33",
+      "timestamp": 238738.893913,
+      "encodedDataLength": 258,
+      "encodedBodyLength": 9626
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "firstMeaningfulPaintCandidate",
+      "timestamp": 238738.905413
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "firstContentfulPaint",
+      "timestamp": 238738.905413
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "firstImagePaint",
+      "timestamp": 238738.905413
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "networkAlmostIdle",
+      "timestamp": 238738.893354
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "firstMeaningfulPaint",
+      "timestamp": 238738.905413
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  },
+  {
+    "method": "Page.lifecycleEvent",
+    "params": {
+      "frameId": "654B93B3FEB08CA5C822ACCA137FEE5D",
+      "loaderId": "0BD58A73D1EB6D9B9ED6570280AB0F8B",
+      "name": "networkIdle",
+      "timestamp": 238738.894143
+    },
+    "targetType": "page",
+    "sessionId": "07FA9CC05535615D01F9031334DEA217"
+  }
+]

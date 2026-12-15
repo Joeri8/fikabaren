@@ -1,0 +1,26 @@
+{
+  "recordedOn": "2026-12-15",
+  "source": "Användarens uttryckliga bekräftelse i konversationen",
+  "reviewer": "Användaren",
+  "productionSha": "a53a4b9aeca912a8d8b18812ab1ec33d72c3478a",
+  "desktop": {
+    "readability": "manually-verified-by-user",
+    "focusIndicator": "manually-verified-by-user",
+    "bannerDismissWithEnter": "manually-verified-by-user",
+    "bannerDismissWithSpace": "manually-verified-by-user"
+  },
+  "mobile": {
+    "manualReviewPerformed": false,
+    "evidence": "Befintlig automatiserad Puppeteer-kontroll: bakgrundskontrast, tillgängligt namn, Tab-fokus och screenshots",
+    "inspection": "inspection.json"
+  },
+  "accessibleName": {
+    "value": "Stäng erbjudandet",
+    "evidence": "Automatiserat tillgänglighetsträd, båda vyer och tre sidor",
+    "separateManualNameReviewReported": false
+  },
+  "jonatanReview": "Separat granskningsunderlag från Jonatan har inte verifierats; användarens bekräftelse tillskrivs inte Jonatan",
+  "workStatus": "testing-concluded-by-user-instruction",
+  "newTestsOrMeasurementsDuringFinalization": false,
+  "fullWcagComplianceClaimed": false
+}

@@ -2,41 +2,24 @@
 
 ## Unreleased
 
-### Tillagt
+### Optimeringar
 
-- Automatiserade Lighthouse-/axe-baselinemätningar och rårapporter (redan i main).
-- Kontrollskript för HTTP-headers och hashade byggresurser.
-- Dokumentation av DevOps-ändringar, verifiering och AI-användning i OPTIMIZATIONS.md.
-- GitHub Actions för installation, bygge och publicerad Lighthouse med befintligt mätskript.
-- Commit-/resursmarkör som stoppar mätning av fel publicerad version.
-- Separat CI-läge för enstaka stickprov; vanliga femkörningsmätningar behålls.
-- Schemalagd production-monitorering med HTTP-kontroller var sjätte timme,
-  veckovis Lighthouse efter aktivering och 90 dagars artifact-historik.
-- Tester av saknad/fel publicerad version och felaktiga HTTP-svar.
+- 19 bilder konverterade till WebP, med anpassade storlekar, lazy loading och bildmått.
+- Minifiering och uppdelning av JavaScript per sida; gammal spårning och jQuery-laddning borttagna.
+- Dubbla fontanrop borttagna; font-display och preconnect används.
+- Semantiska kontroller, tillgängliga namn, landmärken, kontrast och fokusmarkering förbättrade.
+- Hero-preload, reserverat laddningsutrymme och direkt synlig kampanjbanner i PR #13.
 
-### Ändrat
+### Leverans och uppföljning
 
-- Production-konfiguration för SPA-rewrite och cache, med lång cache enbart
-  för hashade assets. Vites filnamnsmallar använder innehållshash.
+- Hashade byggresurser, cachepolicy och SPA-routing på Render.
+- CI med bygg- och versionskontroll samt publicerade Lighthouse-stickprov.
+- HTTP-monitoring var sjätte timme och veckovis Lighthouse.
 
-### Verifierat
+### Slutresultat – 15 december 2026
 
-- Publicerad routing, cache-headers, gzip/Brotli, Cloudflare HIT och SHA för
-  deployment a79a744 dokumenterade i HTTP-/deployment-efterrapporterna.
-- Användaren har verifierat lyckad Build och Lighthouse i CI #13, försök 2,
-  samt Availability och Lighthouse i Production monitoring #1 med artifacts.
-- Repository-variabeln `PRODUCTION_MEASUREMENTS_ENABLED=true` är aktiverad
-  enligt användaren. Schema och konfigurerad lagringstid har kontrollerats:
-  Build 7 dagar, Lighthouse-/monitoringrapporter 90 dagar.
-- Jobbtider, artifact-storlekar, källavgränsning och hur historiken bevaras
-  dokumenteras i [actions-verification.md](reports/devops/actions-verification.md).
-
-### Kvar före slutversion
-
-- Granska dokumentationsuppdateringen och kontrollera kommande schemalagda
-  monitoringkörningar samt arkivera viktiga artifacts innan de löper ut.
-- Kontrollera att alla avsedda frontendoptimeringar är publicerade och att
-  rätt SHA används före slutmätningen. Inga slutresultat för senaste main
-  påstås utifrån de tidigare redovisade Actions-körningarna.
-- Kör slutmätning med befintligt mätskript och dokumentera jämförelsen.
-- Skapa sluttagg först efter granskning. Inga befintliga taggar ändras.
+- Production a53a4b9: fem kalla och fem varma Lighthouse-mätningar per sida samt axe på tre sidor.
+- Kall Performance: 88 på startsidan, 97 på menyn och 93 på Om oss. Accessibility: 100 på alla sidor.
+- Kall CLS-median: 0,000490 / 0 / 0. Tidigare numeriska och automatiska mål uppfyllda.
+- Läsbarhet i datorvy, fokus och stängning med Enter/mellanslag manuellt verifierade. Mobilvyn är inte manuellt granskad.
+- [Slutrapport](reports/final-pr13/README.md) och [screenshots före/efter](reports/screenshots/comparison.md). Tidigare rapporter och baseline är bevarade.

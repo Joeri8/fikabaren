@@ -1,0 +1,116 @@
+{
+  "checkedAt": "2026-12-15T15:10:32.924Z",
+  "sources": {
+    "baseline": "reports/baseline/2026-12-14T11-47-09.565Z",
+    "yesterday": "reports/production/2026-12-14T14-26-26.710Z",
+    "production": "reports/production/2026-12-15T15-05-32.894Z"
+  },
+  "deployed": {
+    "sha": "a53a4b9aeca912a8d8b18812ab1ec33d72c3478a",
+    "entryAssets": [
+      "/assets/index-CyI_Zlf4.js",
+      "/assets/jsx-runtime-BHjaDo2T.js",
+      "/assets/style-_NZKQ1I5.css"
+    ]
+  },
+  "checks": [
+    {
+      "source": "baseline",
+      "reports": 30,
+      "groups": 6,
+      "mediansVerified": true,
+      "settingsVerified": true,
+      "coldWithoutHits": 15,
+      "warmWithHits": 15
+    },
+    {
+      "source": "yesterday",
+      "reports": 30,
+      "groups": 6,
+      "mediansVerified": true,
+      "settingsVerified": true,
+      "coldWithoutHits": 15,
+      "warmWithHits": 15
+    },
+    {
+      "source": "production",
+      "reports": 30,
+      "groups": 6,
+      "mediansVerified": true,
+      "settingsVerified": true,
+      "coldWithoutHits": 15,
+      "warmWithHits": 15
+    }
+  ],
+  "toolVersions": {
+    "lighthouse": "13.8.0",
+    "puppeteer": "26.1.0",
+    "@axe-core/puppeteer": "4.14.1",
+    "axe-core": "4.14.1"
+  },
+  "browser": "Edg/159.0.4402.55",
+  "baselineReused": true,
+  "manualContrast": {
+    "source": "Användarens bekräftelse 2026-12-15 och befintligt automatiserat granskningsunderlag",
+    "verified": false,
+    "verifiedMeaning": "Ingen generell manuell verifiering av båda vyerna; datorvy bekräftad, mobilvy inte manuellt granskad",
+    "currentInspection": {
+      "report": "manual-review/README.md",
+      "data": "manual-review/inspection.json",
+      "confirmation": "manual-review/user-confirmation.json",
+      "contrastCalculated": true,
+      "accessibleNameVerified": "Stäng erbjudandet",
+      "manualStatus": "desktop-confirmed-mobile-not-manually-reviewed",
+      "reviewer": "Användaren",
+      "attribution": "Användarens egen bekräftelse; inte Jonatans granskning",
+      "desktop": {
+        "readability": "manually-verified-by-user",
+        "focusIndicator": "manually-verified-by-user",
+        "bannerDismissWithEnter": "manually-verified-by-user",
+        "bannerDismissWithSpace": "manually-verified-by-user"
+      },
+      "mobile": {
+        "manualReviewPerformed": false,
+        "evidence": "Befintlig automatiserad Puppeteer-kontroll: bakgrundskontrast, tillgängligt namn, Tab-fokus och screenshots",
+        "inspection": "inspection.json"
+      }
+    }
+  },
+  "preservation": {
+    "yesterdayBranch": "docs/final-results",
+    "yesterdayBranchSha": "83cd457b39796847fb1bf1f97938f2dfeb37d0aa",
+    "filesComparedByGitObjectHash": 75,
+    "differences": 0,
+    "baselineAndFrontendDiffAgainstMain": "empty"
+  },
+  "manualAccessibilityInspection": {
+    "report": "manual-review/README.md",
+    "data": "manual-review/inspection.json",
+    "confirmation": "manual-review/user-confirmation.json",
+    "contrastCalculated": true,
+    "accessibleNameVerified": "Stäng erbjudandet",
+    "manualStatus": "desktop-confirmed-mobile-not-manually-reviewed",
+    "reviewer": "Användaren",
+    "attribution": "Användarens egen bekräftelse; inte Jonatans granskning",
+    "desktop": {
+      "readability": "manually-verified-by-user",
+      "focusIndicator": "manually-verified-by-user",
+      "bannerDismissWithEnter": "manually-verified-by-user",
+      "bannerDismissWithSpace": "manually-verified-by-user"
+    },
+    "mobile": {
+      "manualReviewPerformed": false,
+      "evidence": "Befintlig automatiserad Puppeteer-kontroll: bakgrundskontrast, tillgängligt namn, Tab-fokus och screenshots",
+      "inspection": "inspection.json"
+    }
+  },
+  "finalization": {
+    "date": "2026-12-15",
+    "testingConcluded": true,
+    "newTests": false,
+    "newMeasurements": false,
+    "newOptimizations": false,
+    "userConfirmation": "manual-review/user-confirmation.json",
+    "screenshots": "../screenshots/README.md"
+  }
+}

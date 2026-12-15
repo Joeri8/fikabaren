@@ -1,0 +1,80 @@
+[
+  {
+    "environment": "baseline",
+    "route": "/",
+    "url": "https://fikabaren-baseline.onrender.com/",
+    "finalUrl": "https://fikabaren-baseline.onrender.com/",
+    "status": 200,
+    "title": "Fikabaren",
+    "content": "Välkommen till Fikabaren\n\nNybakat, nybryggt och alltid lika mysigt. Slå dig ner för en riktig svensk fika.\n\nSe menyn\nBakat med kärlek sedan 1998\n\nFikabaren är ett litet hantverksbageri mitt i stan. Vi bakar på riktigt smör, mal vår egen kardemumma och brygger kaffe från ett lokalt rosteri. Varmt välkommen in!\n\nVeckans favoriter\n\nUtvalda av våra gäster baserat på 2500 recensioner.\n\nCaffè latte\n\nDubbel espresso med ångad mjölk. Välj havre- eller laktosfri mjölk utan extra kostnad.\n\n48,00 kr\nLäs mer\nKladdkaka\n\nSeg chokladkaka serverad med lättvispad grädde.\n\n48,00 kr\nLäs mer\nChokladboll\n\nHavre, kakao, smör och kaffe rullad i pärlsocker eller kokos.\n\n25,00 kr\nLäs mer\nBryggkaffe\n\nMellanrostat kaffe från vårt lokala rosteri. Påtår ingår.\n\n32,00 kr\nLäs mer\nSemla\n\nVetebulle fylld med mandelmassa och vispgrädde. Finns året runt hos oss!\n\n55,00 kr\nLäs mer\nChai latte\n\nKryddigt svart te med kanel, ingefära och kardemumma, toppat med mjölkskum.\n\n52,00 kr\nLäs mer\nLäs mer\nEtt vardagsrum för hela kvarteret\n\nHos oss får du gärna sitta kvar. Med 40 sittplatser, gratis wifi och påtår på bryggkaffet har Fikabaren blivit ett andra vardagsrum för både studenter, barnfamiljer och pensionärer.\n\nLäs mer\nFrån vårt Instagram\nDet här säger våra gäster\nFå veckans bakverk i inkorgen\nPrenumerera\nFikabaren\n\nHantverksbageri och kafé sedan 1998. Vi bakar allt från grunden, varje dag.\n\nÖppettider\n\nMån–fre 07–19\nLör–sön 09–17\n\nMåndag: Öppet nu\n\nHitta hit\n\nKanelgatan 12\n123 45 Bullerby\n\nLäs mer\nFölj oss\n\n© 2026 Fikabaren AB\n\nVi använder kakor 🍪 (både de digitala och de goda) för att förbättra din upplevelse.\n\nOkej!",
+    "expectedTextFound": true,
+    "errors": [],
+    "checkedAt": "2026-12-14T14:26:28.316Z",
+    "ok": true
+  },
+  {
+    "environment": "baseline",
+    "route": "/meny",
+    "url": "https://fikabaren-baseline.onrender.com/meny",
+    "finalUrl": "https://fikabaren-baseline.onrender.com/meny",
+    "status": 200,
+    "title": "Fikabaren",
+    "content": "Vår meny\n\nAllt bakas på plats varje morgon. Fråga personalen om allergener.\n\nPopulärast\nPris: lägst först\nPris: högst först\nAlla\nBakverk\nTårtor & bakelser\nSmåkakor\nDrycker\nSmörgåsar\nBakverk\nKanelbulle\n\nKlassisk kanelbulle bakad på smördeg med mycket kanel och pärlsocker. Bakas varje morgon i vårt eget bageri.\n\n38,00 kr\nLäs mer\nKardemummabulle\n\nKnuten bulle med nymald kardemumma och en glaze av smör och socker.\n\n40,00 kr\nLäs mer\nSemla\n\nVetebulle fylld med mandelmassa och vispgrädde. Finns året runt hos oss!\n\n55,00 kr\nLäs mer\nTårtor & bakelser\nPrinsessbakelse\n\nSockerkaksbotten, hallonsylt, vaniljkräm och vispad grädde under ett lock av grön marsipan.\n\n65,00 kr\nLäs mer\nKladdkaka\n\nSeg chokladkaka serverad med lättvispad grädde.\n\n48,00 kr\nLäs mer\nSmåkakor\nChokladboll\n\nHavre, kakao, smör och kaffe rullad i pärlsocker eller kokos.\n\n25,00 kr\nLäs mer\nPunschrulle\n\nKakfyllning smaksatt med arrak, inslagen i grön marsipan och doppad i choklad.\n\n30,00 kr\nLäs mer\nMazarin\n\nMördegsform med mandelfyllning och en tunn glasyr.\n\n32,00 kr\nLäs mer\nDrycker\nBryggkaffe\n\nMellanrostat kaffe från vårt lokala rosteri. Påtår ingår.\n\n32,00 kr\nLäs mer\nCaffè latte\n\nDubbel espresso med ångad mjölk. Välj havre- eller laktosfri mjölk utan extra kostnad.\n\n48,00 kr\nLäs mer\nChai latte\n\nKryddigt svart te med kanel, ingefära och kardemumma, toppat med mjölkskum.\n\n52,00 kr\nLäs mer\nSmörgåsar\nRäksmörgås\n\nSurdegsbröd med ägg, majonnäs, handskalade räkor, dill och citron.\n\n135,00 kr\nLäs mer\nFikabaren\n\nHantverksbageri och kafé sedan 1998. Vi bakar allt från grunden, varje dag.\n\nÖppettider\n\nMån–fre 07–19\nLör–sön 09–17\n\nMåndag: Öppet nu\n\nHitta hit\n\nKanelgatan 12\n123 45 Bullerby\n\nLäs mer\nFölj oss\n\n© 2026 Fikabaren AB\n\nVi använder kakor 🍪 (både de digitala och de goda) för att förbättra din upplevelse.\n\nOkej!",
+    "expectedTextFound": true,
+    "errors": [],
+    "checkedAt": "2026-12-14T14:26:29.343Z",
+    "ok": true
+  },
+  {
+    "environment": "baseline",
+    "route": "/om-oss",
+    "url": "https://fikabaren-baseline.onrender.com/om-oss",
+    "finalUrl": "https://fikabaren-baseline.onrender.com/om-oss",
+    "status": 200,
+    "title": "Fikabaren",
+    "content": "Om Fikabaren\n\nFikabaren startades 1998 av Birgitta Lind i en gammal mjölkbutik. Det som började med en ugn och tre sorters bullar har vuxit till ett av stadens mest älskade kaféer.\n\nVi tror på enkla råvaror, långa jäsningar och att fika är något man ska ta sig tid för. Därför har vi inga take away-muggar i plast och vi skänker allt som blir över till det lokala härbärget.\n\nFikabaren i siffror\nVi som jobbar här\nBirgitta Lind\nGrundare & bagare\nJonas Ek\nKonditor\nAmira Haddad\nBarista\nPelle Sundin\nKafévärd\nFikabaren\n\nHantverksbageri och kafé sedan 1998. Vi bakar allt från grunden, varje dag.\n\nÖppettider\n\nMån–fre 07–19\nLör–sön 09–17\n\nMåndag: Öppet nu\n\nHitta hit\n\nKanelgatan 12\n123 45 Bullerby\n\nLäs mer\nFölj oss\n\n© 2026 Fikabaren AB\n\nVi använder kakor 🍪 (både de digitala och de goda) för att förbättra din upplevelse.\n\nOkej!",
+    "expectedTextFound": true,
+    "errors": [],
+    "checkedAt": "2026-12-14T14:26:30.354Z",
+    "ok": true
+  },
+  {
+    "environment": "production",
+    "route": "/",
+    "url": "https://fikabaren-production.onrender.com/",
+    "finalUrl": "https://fikabaren-production.onrender.com/",
+    "status": 200,
+    "title": "Fikabaren",
+    "content": "Välkommen till Fikabaren\n\nNybakat, nybryggt och alltid lika mysigt. Slå dig ner för en riktig svensk fika.\n\nSe menyn\nBakat med kärlek sedan 1998\n\nFikabaren är ett litet hantverksbageri mitt i stan. Vi bakar på riktigt smör, mal vår egen kardemumma och brygger kaffe från ett lokalt rosteri. Varmt välkommen in!\n\nVeckans favoriter\n\nUtvalda av våra gäster baserat på 2500 recensioner.\n\nCaffè latte\n\nDubbel espresso med ångad mjölk. Välj havre- eller laktosfri mjölk utan extra kostnad.\n\n48,00 kr\nLäs mer\nKladdkaka\n\nSeg chokladkaka serverad med lättvispad grädde.\n\n48,00 kr\nLäs mer\nChokladboll\n\nHavre, kakao, smör och kaffe rullad i pärlsocker eller kokos.\n\n25,00 kr\nLäs mer\nBryggkaffe\n\nMellanrostat kaffe från vårt lokala rosteri. Påtår ingår.\n\n32,00 kr\nLäs mer\nSemla\n\nVetebulle fylld med mandelmassa och vispgrädde. Finns året runt hos oss!\n\n55,00 kr\nLäs mer\nChai latte\n\nKryddigt svart te med kanel, ingefära och kardemumma, toppat med mjölkskum.\n\n52,00 kr\nLäs mer\nLäs mer\nEtt vardagsrum för hela kvarteret\n\nHos oss får du gärna sitta kvar. Med 40 sittplatser, gratis wifi och påtår på bryggkaffet har Fikabaren blivit ett andra vardagsrum för både studenter, barnfamiljer och pensionärer.\n\nLäs mer\nFrån vårt Instagram\nDet här säger våra gäster\nFå veckans bakverk i inkorgen\nPrenumerera\nFikabaren\n\nHantverksbageri och kafé sedan 1998. Vi bakar allt från grunden, varje dag.\n\nÖppettider\n\nMån–fre 07–19\nLör–sön 09–17\n\nMåndag: Öppet nu\n\nHitta hit\n\nKanelgatan 12\n123 45 Bullerby\n\nLäs mer\nFölj oss\n\n© 2026 Fikabaren AB\n\nVi använder kakor 🍪 (både de digitala och de goda) för att förbättra din upplevelse.\n\nOkej!",
+    "expectedTextFound": true,
+    "errors": [],
+    "checkedAt": "2026-12-14T14:26:31.671Z",
+    "ok": true
+  },
+  {
+    "environment": "production",
+    "route": "/meny",
+    "url": "https://fikabaren-production.onrender.com/meny",
+    "finalUrl": "https://fikabaren-production.onrender.com/meny",
+    "status": 200,
+    "title": "Fikabaren",
+    "content": "Vår meny\n\nAllt bakas på plats varje morgon. Fråga personalen om allergener.\n\nPopulärast\nPris: lägst först\nPris: högst först\nAlla\nBakverk\nTårtor & bakelser\nSmåkakor\nDrycker\nSmörgåsar\nBakverk\nKanelbulle\n\nKlassisk kanelbulle bakad på smördeg med mycket kanel och pärlsocker. Bakas varje morgon i vårt eget bageri.\n\n38,00 kr\nLäs mer\nKardemummabulle\n\nKnuten bulle med nymald kardemumma och en glaze av smör och socker.\n\n40,00 kr\nLäs mer\nSemla\n\nVetebulle fylld med mandelmassa och vispgrädde. Finns året runt hos oss!\n\n55,00 kr\nLäs mer\nTårtor & bakelser\nPrinsessbakelse\n\nSockerkaksbotten, hallonsylt, vaniljkräm och vispad grädde under ett lock av grön marsipan.\n\n65,00 kr\nLäs mer\nKladdkaka\n\nSeg chokladkaka serverad med lättvispad grädde.\n\n48,00 kr\nLäs mer\nSmåkakor\nChokladboll\n\nHavre, kakao, smör och kaffe rullad i pärlsocker eller kokos.\n\n25,00 kr\nLäs mer\nPunschrulle\n\nKakfyllning smaksatt med arrak, inslagen i grön marsipan och doppad i choklad.\n\n30,00 kr\nLäs mer\nMazarin\n\nMördegsform med mandelfyllning och en tunn glasyr.\n\n32,00 kr\nLäs mer\nDrycker\nBryggkaffe\n\nMellanrostat kaffe från vårt lokala rosteri. Påtår ingår.\n\n32,00 kr\nLäs mer\nCaffè latte\n\nDubbel espresso med ångad mjölk. Välj havre- eller laktosfri mjölk utan extra kostnad.\n\n48,00 kr\nLäs mer\nChai latte\n\nKryddigt svart te med kanel, ingefära och kardemumma, toppat med mjölkskum.\n\n52,00 kr\nLäs mer\nSmörgåsar\nRäksmörgås\n\nSurdegsbröd med ägg, majonnäs, handskalade räkor, dill och citron.\n\n135,00 kr\nLäs mer\nFikabaren\n\nHantverksbageri och kafé sedan 1998. Vi bakar allt från grunden, varje dag.\n\nÖppettider\n\nMån–fre 07–19\nLör–sön 09–17\n\nMåndag: Öppet nu\n\nHitta hit\n\nKanelgatan 12\n123 45 Bullerby\n\nLäs mer\nFölj oss\n\n© 2026 Fikabaren AB\n\nVi använder kakor 🍪 (både de digitala och de goda) för att förbättra din upplevelse.\n\nOkej!",
+    "expectedTextFound": true,
+    "errors": [],
+    "checkedAt": "2026-12-14T14:26:33.262Z",
+    "ok": true
+  },
+  {
+    "environment": "production",
+    "route": "/om-oss",
+    "url": "https://fikabaren-production.onrender.com/om-oss",
+    "finalUrl": "https://fikabaren-production.onrender.com/om-oss",
+    "status": 200,
+    "title": "Fikabaren",
+    "content": "Om Fikabaren\n\nFikabaren startades 1998 av Birgitta Lind i en gammal mjölkbutik. Det som började med en ugn och tre sorters bullar har vuxit till ett av stadens mest älskade kaféer.\n\nVi tror på enkla råvaror, långa jäsningar och att fika är något man ska ta sig tid för. Därför har vi inga take away-muggar i plast och vi skänker allt som blir över till det lokala härbärget.\n\nFikabaren i siffror\nVi som jobbar här\nBirgitta Lind\nGrundare & bagare\nJonas Ek\nKonditor\nAmira Haddad\nBarista\nPelle Sundin\nKafévärd\nFikabaren\n\nHantverksbageri och kafé sedan 1998. Vi bakar allt från grunden, varje dag.\n\nÖppettider\n\nMån–fre 07–19\nLör–sön 09–17\n\nMåndag: Öppet nu\n\nHitta hit\n\nKanelgatan 12\n123 45 Bullerby\n\nLäs mer\nFölj oss\n\n© 2026 Fikabaren AB\n\nVi använder kakor 🍪 (både de digitala och de goda) för att förbättra din upplevelse.\n\nOkej!",
+    "expectedTextFound": true,
+    "errors": [],
+    "checkedAt": "2026-12-14T14:26:34.849Z",
+    "ok": true
+  }
+]

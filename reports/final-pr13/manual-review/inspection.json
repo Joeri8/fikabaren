@@ -1,0 +1,1565 @@
+{
+  "started": "2026-12-15T15:14:02.906Z",
+  "deploymentBefore": {
+    "sha": "a53a4b9aeca912a8d8b18812ab1ec33d72c3478a",
+    "entryAssets": [
+      "/assets/index-CyI_Zlf4.js",
+      "/assets/jsx-runtime-BHjaDo2T.js",
+      "/assets/style-_NZKQ1I5.css"
+    ]
+  },
+  "method": "Computed styles, CDP accessibility tree, rendered PNG background samples across text Range rectangles with only target text made transparent temporarily in browser. Conservative minimum across rectangles, not glyph-mask contrast; no source changes. Screenshots after fonts/images/animations settle. Manual review pending.",
+  "views": [
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "isMobile": true,
+        "hasTouch": true
+      },
+      "pages": [
+        {
+          "route": "/",
+          "url": "https://fikabaren-production.onrender.com/",
+          "elements": [
+            {
+              "selector": ".hero-title",
+              "tag": "H1",
+              "text": "Välkommen till Fikabaren",
+              "ariaLabel": null,
+              "box": {
+                "x": 32,
+                "y": 315.34375,
+                "width": 348,
+                "height": 96
+              },
+              "textRects": [
+                {
+                  "x": 76.828125,
+                  "y": 304.34375,
+                  "width": 258.328125,
+                  "height": 70
+                },
+                {
+                  "x": 121.4375,
+                  "y": 352.34375,
+                  "width": 169.125,
+                  "height": 70
+                }
+              ],
+              "style": {
+                "color": "rgb(255, 253, 249)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Pacifico, cursive",
+                "fontSize": "40px",
+                "fontWeight": "700",
+                "lineHeight": "48px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "class": "hero-overlay",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "hero",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "content",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            },
+            {
+              "selector": ".hero-text",
+              "tag": "P",
+              "text": "Nybakat, nybryggt och alltid lika mysigt. Slå dig ner för en riktig svensk fika.",
+              "ariaLabel": null,
+              "box": {
+                "x": 32,
+                "y": 430.53125,
+                "width": 348,
+                "height": 61.4375
+              },
+              "textRects": [
+                {
+                  "x": 40.21875,
+                  "y": 433.53125,
+                  "width": 331.546875,
+                  "height": 23
+                },
+                {
+                  "x": 62.609375,
+                  "y": 464.25,
+                  "width": 286.78125,
+                  "height": 23
+                }
+              ],
+              "style": {
+                "color": "rgb(217, 199, 176)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "19.2px",
+                "fontWeight": "400",
+                "lineHeight": "30.72px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "class": "hero-overlay",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "hero",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "content",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            },
+            {
+              "selector": ".promo-close",
+              "tag": "BUTTON",
+              "text": "✕",
+              "ariaLabel": "Stäng erbjudandet",
+              "box": {
+                "x": 371.578125,
+                "y": 12.796875,
+                "width": 24.421875,
+                "height": 26.3125
+              },
+              "textRects": [
+                {
+                  "x": 377.578125,
+                  "y": 16.796875,
+                  "width": 12.421875,
+                  "height": 18
+                }
+              ],
+              "style": {
+                "color": "rgb(42, 28, 19)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "15.2px",
+                "fontWeight": "400",
+                "lineHeight": "24.32px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "ASIDE",
+                  "class": "promo animate__animated animate__fadeInDown",
+                  "backgroundColor": "rgb(232, 168, 124)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            }
+          ],
+          "buttonAX": [
+            {
+              "role": "button",
+              "name": {
+                "type": "computedString",
+                "value": "Stäng erbjudandet",
+                "sources": [
+                  {
+                    "type": "relatedElement",
+                    "attribute": "aria-labelledby"
+                  },
+                  {
+                    "type": "attribute",
+                    "value": {
+                      "type": "computedString",
+                      "value": "Stäng erbjudandet"
+                    },
+                    "attribute": "aria-label",
+                    "attributeValue": {
+                      "type": "string",
+                      "value": "Stäng erbjudandet"
+                    }
+                  },
+                  {
+                    "type": "relatedElement",
+                    "superseded": true,
+                    "nativeSource": "label"
+                  },
+                  {
+                    "type": "contents",
+                    "value": {
+                      "type": "computedString",
+                      "value": "✕"
+                    },
+                    "superseded": true
+                  },
+                  {
+                    "type": "attribute",
+                    "attribute": "title",
+                    "superseded": true
+                  }
+                ]
+              },
+              "ignored": false,
+              "properties": [
+                {
+                  "name": "invalid",
+                  "value": {
+                    "type": "token",
+                    "value": "false"
+                  }
+                },
+                {
+                  "name": "focusable",
+                  "value": {
+                    "type": "booleanOrUndefined",
+                    "value": true
+                  }
+                }
+              ]
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".hero-title",
+              "textColor": "rgb(255, 253, 249)",
+              "fontSizePx": 40,
+              "fontWeight": "700",
+              "threshold": 3,
+              "minRectangleContrast": 3.9773670315835052,
+              "maxRectangleContrast": 15.620175417917263,
+              "sampledPixels": 93000,
+              "worstPixel": {
+                "cssX": 80,
+                "cssY": 372,
+                "backgroundRgb": [
+                  158,
+                  119,
+                  76
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            },
+            {
+              "selector": ".hero-text",
+              "textColor": "rgb(217, 199, 176)",
+              "fontSizePx": 19.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 6.438455307954635,
+              "maxRectangleContrast": 10.239718318723362,
+              "sampledPixels": 44444,
+              "worstPixel": {
+                "cssX": 40.57142857142857,
+                "cssY": 433.14285714285717,
+                "backgroundRgb": [
+                  83,
+                  57,
+                  37
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            },
+            {
+              "selector": ".promo-close",
+              "textColor": "rgb(42, 28, 19)",
+              "fontSizePx": 15.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 8.103328711125124,
+              "maxRectangleContrast": 8.103328711125124,
+              "sampledPixels": 736,
+              "worstPixel": {
+                "cssX": 377.14285714285717,
+                "cssY": 16.571428571428573,
+                "backgroundRgb": [
+                  232,
+                  168,
+                  124
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            }
+          ],
+          "keyboardFocus": {
+            "reached": true,
+            "active": true,
+            "focusVisible": true,
+            "outline": "3px solid rgb(107, 66, 38)",
+            "outlineOffset": "3px",
+            "boxShadow": "none"
+          },
+          "screenshots": {
+            "original": "mobile-home-original.png",
+            "background": "mobile-home-background.png",
+            "review": "mobile-home-review.png",
+            "focus": "mobile-home-keyboard-focus.png"
+          }
+        },
+        {
+          "route": "/meny",
+          "url": "https://fikabaren-production.onrender.com/meny",
+          "elements": [
+            {
+              "selector": ".promo-close",
+              "tag": "BUTTON",
+              "text": "✕",
+              "ariaLabel": "Stäng erbjudandet",
+              "box": {
+                "x": 371.578125,
+                "y": 12.796875,
+                "width": 24.421875,
+                "height": 26.3125
+              },
+              "textRects": [
+                {
+                  "x": 377.578125,
+                  "y": 16.796875,
+                  "width": 12.421875,
+                  "height": 18
+                }
+              ],
+              "style": {
+                "color": "rgb(42, 28, 19)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "15.2px",
+                "fontWeight": "400",
+                "lineHeight": "24.32px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "ASIDE",
+                  "class": "promo animate__animated animate__fadeInDown",
+                  "backgroundColor": "rgb(232, 168, 124)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            }
+          ],
+          "buttonAX": [
+            {
+              "role": "button",
+              "name": {
+                "type": "computedString",
+                "value": "Stäng erbjudandet",
+                "sources": [
+                  {
+                    "type": "relatedElement",
+                    "attribute": "aria-labelledby"
+                  },
+                  {
+                    "type": "attribute",
+                    "value": {
+                      "type": "computedString",
+                      "value": "Stäng erbjudandet"
+                    },
+                    "attribute": "aria-label",
+                    "attributeValue": {
+                      "type": "string",
+                      "value": "Stäng erbjudandet"
+                    }
+                  },
+                  {
+                    "type": "relatedElement",
+                    "superseded": true,
+                    "nativeSource": "label"
+                  },
+                  {
+                    "type": "contents",
+                    "value": {
+                      "type": "computedString",
+                      "value": "✕"
+                    },
+                    "superseded": true
+                  },
+                  {
+                    "type": "attribute",
+                    "attribute": "title",
+                    "superseded": true
+                  }
+                ]
+              },
+              "ignored": false,
+              "properties": [
+                {
+                  "name": "invalid",
+                  "value": {
+                    "type": "token",
+                    "value": "false"
+                  }
+                },
+                {
+                  "name": "focusable",
+                  "value": {
+                    "type": "booleanOrUndefined",
+                    "value": true
+                  }
+                }
+              ]
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".promo-close",
+              "textColor": "rgb(42, 28, 19)",
+              "fontSizePx": 15.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 8.103328711125124,
+              "maxRectangleContrast": 8.103328711125124,
+              "sampledPixels": 736,
+              "worstPixel": {
+                "cssX": 377.14285714285717,
+                "cssY": 16.571428571428573,
+                "backgroundRgb": [
+                  232,
+                  168,
+                  124
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            }
+          ],
+          "keyboardFocus": {
+            "reached": true,
+            "active": true,
+            "focusVisible": true,
+            "outline": "3px solid rgb(107, 66, 38)",
+            "outlineOffset": "3px",
+            "boxShadow": "none"
+          },
+          "screenshots": {
+            "original": "mobile-meny-original.png",
+            "background": "mobile-meny-background.png",
+            "review": "mobile-meny-review.png",
+            "focus": "mobile-meny-keyboard-focus.png"
+          }
+        },
+        {
+          "route": "/om-oss",
+          "url": "https://fikabaren-production.onrender.com/om-oss",
+          "elements": [
+            {
+              "selector": ".promo-close",
+              "tag": "BUTTON",
+              "text": "✕",
+              "ariaLabel": "Stäng erbjudandet",
+              "box": {
+                "x": 371.578125,
+                "y": 12.796875,
+                "width": 24.421875,
+                "height": 26.3125
+              },
+              "textRects": [
+                {
+                  "x": 377.578125,
+                  "y": 16.796875,
+                  "width": 12.421875,
+                  "height": 18
+                }
+              ],
+              "style": {
+                "color": "rgb(42, 28, 19)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "15.2px",
+                "fontWeight": "400",
+                "lineHeight": "24.32px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "ASIDE",
+                  "class": "promo animate__animated animate__fadeInDown",
+                  "backgroundColor": "rgb(232, 168, 124)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            }
+          ],
+          "buttonAX": [
+            {
+              "role": "button",
+              "name": {
+                "type": "computedString",
+                "value": "Stäng erbjudandet",
+                "sources": [
+                  {
+                    "type": "relatedElement",
+                    "attribute": "aria-labelledby"
+                  },
+                  {
+                    "type": "attribute",
+                    "value": {
+                      "type": "computedString",
+                      "value": "Stäng erbjudandet"
+                    },
+                    "attribute": "aria-label",
+                    "attributeValue": {
+                      "type": "string",
+                      "value": "Stäng erbjudandet"
+                    }
+                  },
+                  {
+                    "type": "relatedElement",
+                    "superseded": true,
+                    "nativeSource": "label"
+                  },
+                  {
+                    "type": "contents",
+                    "value": {
+                      "type": "computedString",
+                      "value": "✕"
+                    },
+                    "superseded": true
+                  },
+                  {
+                    "type": "attribute",
+                    "attribute": "title",
+                    "superseded": true
+                  }
+                ]
+              },
+              "ignored": false,
+              "properties": [
+                {
+                  "name": "invalid",
+                  "value": {
+                    "type": "token",
+                    "value": "false"
+                  }
+                },
+                {
+                  "name": "focusable",
+                  "value": {
+                    "type": "booleanOrUndefined",
+                    "value": true
+                  }
+                }
+              ]
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".promo-close",
+              "textColor": "rgb(42, 28, 19)",
+              "fontSizePx": 15.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 8.103328711125124,
+              "maxRectangleContrast": 8.103328711125124,
+              "sampledPixels": 736,
+              "worstPixel": {
+                "cssX": 377.14285714285717,
+                "cssY": 16.571428571428573,
+                "backgroundRgb": [
+                  232,
+                  168,
+                  124
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            }
+          ],
+          "keyboardFocus": {
+            "reached": true,
+            "active": true,
+            "focusVisible": true,
+            "outline": "3px solid rgb(107, 66, 38)",
+            "outlineOffset": "3px",
+            "boxShadow": "none"
+          },
+          "screenshots": {
+            "original": "mobile-om-oss-original.png",
+            "background": "mobile-om-oss-background.png",
+            "review": "mobile-om-oss-review.png",
+            "focus": "mobile-om-oss-keyboard-focus.png"
+          }
+        }
+      ]
+    },
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "deviceScaleFactor": 1,
+        "isMobile": false,
+        "hasTouch": false
+      },
+      "pages": [
+        {
+          "route": "/",
+          "url": "https://fikabaren-production.onrender.com/",
+          "elements": [
+            {
+              "selector": ".hero-title",
+              "tag": "H1",
+              "text": "Välkommen till Fikabaren",
+              "ariaLabel": null,
+              "box": {
+                "x": 392,
+                "y": 395.34375,
+                "width": 656,
+                "height": 192
+              },
+              "textRects": [
+                {
+                  "x": 461.671875,
+                  "y": 373.34375,
+                  "width": 516.640625,
+                  "height": 140
+                },
+                {
+                  "x": 550.875,
+                  "y": 469.34375,
+                  "width": 338.25,
+                  "height": 140
+                }
+              ],
+              "style": {
+                "color": "rgb(255, 253, 249)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Pacifico, cursive",
+                "fontSize": "80px",
+                "fontWeight": "700",
+                "lineHeight": "96px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "class": "hero-overlay",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "hero",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "content",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            },
+            {
+              "selector": ".hero-text",
+              "tag": "P",
+              "text": "Nybakat, nybryggt och alltid lika mysigt. Slå dig ner för en riktig svensk fika.",
+              "ariaLabel": null,
+              "box": {
+                "x": 392,
+                "y": 606.53125,
+                "width": 656,
+                "height": 30.71875
+              },
+              "textRects": [
+                {
+                  "x": 408.984375,
+                  "y": 609.53125,
+                  "width": 622.03125,
+                  "height": 23
+                }
+              ],
+              "style": {
+                "color": "rgb(217, 199, 176)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "19.2px",
+                "fontWeight": "400",
+                "lineHeight": "30.72px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "class": "hero-overlay",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "hero",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "content",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            },
+            {
+              "selector": ".promo-close",
+              "tag": "BUTTON",
+              "text": "✕",
+              "ariaLabel": "Stäng erbjudandet",
+              "box": {
+                "x": 1399.578125,
+                "y": 12.796875,
+                "width": 24.421875,
+                "height": 26.3125
+              },
+              "textRects": [
+                {
+                  "x": 1405.578125,
+                  "y": 16.796875,
+                  "width": 12.421875,
+                  "height": 18
+                }
+              ],
+              "style": {
+                "color": "rgb(42, 28, 19)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "15.2px",
+                "fontWeight": "400",
+                "lineHeight": "24.32px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "ASIDE",
+                  "class": "promo animate__animated animate__fadeInDown",
+                  "backgroundColor": "rgb(232, 168, 124)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            }
+          ],
+          "buttonAX": [
+            {
+              "role": "button",
+              "name": {
+                "type": "computedString",
+                "value": "Stäng erbjudandet",
+                "sources": [
+                  {
+                    "type": "relatedElement",
+                    "attribute": "aria-labelledby"
+                  },
+                  {
+                    "type": "attribute",
+                    "value": {
+                      "type": "computedString",
+                      "value": "Stäng erbjudandet"
+                    },
+                    "attribute": "aria-label",
+                    "attributeValue": {
+                      "type": "string",
+                      "value": "Stäng erbjudandet"
+                    }
+                  },
+                  {
+                    "type": "relatedElement",
+                    "superseded": true,
+                    "nativeSource": "label"
+                  },
+                  {
+                    "type": "contents",
+                    "value": {
+                      "type": "computedString",
+                      "value": "✕"
+                    },
+                    "superseded": true
+                  },
+                  {
+                    "type": "attribute",
+                    "attribute": "title",
+                    "superseded": true
+                  }
+                ]
+              },
+              "ignored": false,
+              "properties": [
+                {
+                  "name": "invalid",
+                  "value": {
+                    "type": "token",
+                    "value": "false"
+                  }
+                },
+                {
+                  "name": "focusable",
+                  "value": {
+                    "type": "booleanOrUndefined",
+                    "value": true
+                  }
+                }
+              ]
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".hero-title",
+              "textColor": "rgb(255, 253, 249)",
+              "fontSizePx": 80,
+              "fontWeight": "700",
+              "threshold": 3,
+              "minRectangleContrast": 3.6589613892909374,
+              "maxRectangleContrast": 15.963126944495171,
+              "sampledPixels": 120978,
+              "worstPixel": {
+                "cssX": 520,
+                "cssY": 447,
+                "backgroundRgb": [
+                  165,
+                  125,
+                  80
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            },
+            {
+              "selector": ".hero-text",
+              "textColor": "rgb(217, 199, 176)",
+              "fontSizePx": 19.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 7.2167811844892675,
+              "maxRectangleContrast": 10.279422702540693,
+              "sampledPixels": 14976,
+              "worstPixel": {
+                "cssX": 491,
+                "cssY": 624,
+                "backgroundRgb": [
+                  73,
+                  50,
+                  37
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            },
+            {
+              "selector": ".promo-close",
+              "textColor": "rgb(42, 28, 19)",
+              "fontSizePx": 15.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 8.103328711125124,
+              "maxRectangleContrast": 8.103328711125124,
+              "sampledPixels": 247,
+              "worstPixel": {
+                "cssX": 1405,
+                "cssY": 16,
+                "backgroundRgb": [
+                  232,
+                  168,
+                  124
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            }
+          ],
+          "keyboardFocus": {
+            "reached": true,
+            "active": true,
+            "focusVisible": true,
+            "outline": "3px solid rgb(107, 66, 38)",
+            "outlineOffset": "3px",
+            "boxShadow": "none"
+          },
+          "screenshots": {
+            "original": "desktop-home-original.png",
+            "background": "desktop-home-background.png",
+            "review": "desktop-home-review.png",
+            "focus": "desktop-home-keyboard-focus.png"
+          }
+        },
+        {
+          "route": "/meny",
+          "url": "https://fikabaren-production.onrender.com/meny",
+          "elements": [
+            {
+              "selector": ".promo-close",
+              "tag": "BUTTON",
+              "text": "✕",
+              "ariaLabel": "Stäng erbjudandet",
+              "box": {
+                "x": 1399.578125,
+                "y": 12.796875,
+                "width": 24.421875,
+                "height": 26.3125
+              },
+              "textRects": [
+                {
+                  "x": 1405.578125,
+                  "y": 16.796875,
+                  "width": 12.421875,
+                  "height": 18
+                }
+              ],
+              "style": {
+                "color": "rgb(42, 28, 19)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "15.2px",
+                "fontWeight": "400",
+                "lineHeight": "24.32px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "ASIDE",
+                  "class": "promo animate__animated animate__fadeInDown",
+                  "backgroundColor": "rgb(232, 168, 124)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            }
+          ],
+          "buttonAX": [
+            {
+              "role": "button",
+              "name": {
+                "type": "computedString",
+                "value": "Stäng erbjudandet",
+                "sources": [
+                  {
+                    "type": "relatedElement",
+                    "attribute": "aria-labelledby"
+                  },
+                  {
+                    "type": "attribute",
+                    "value": {
+                      "type": "computedString",
+                      "value": "Stäng erbjudandet"
+                    },
+                    "attribute": "aria-label",
+                    "attributeValue": {
+                      "type": "string",
+                      "value": "Stäng erbjudandet"
+                    }
+                  },
+                  {
+                    "type": "relatedElement",
+                    "superseded": true,
+                    "nativeSource": "label"
+                  },
+                  {
+                    "type": "contents",
+                    "value": {
+                      "type": "computedString",
+                      "value": "✕"
+                    },
+                    "superseded": true
+                  },
+                  {
+                    "type": "attribute",
+                    "attribute": "title",
+                    "superseded": true
+                  }
+                ]
+              },
+              "ignored": false,
+              "properties": [
+                {
+                  "name": "invalid",
+                  "value": {
+                    "type": "token",
+                    "value": "false"
+                  }
+                },
+                {
+                  "name": "focusable",
+                  "value": {
+                    "type": "booleanOrUndefined",
+                    "value": true
+                  }
+                }
+              ]
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".promo-close",
+              "textColor": "rgb(42, 28, 19)",
+              "fontSizePx": 15.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 8.103328711125124,
+              "maxRectangleContrast": 8.103328711125124,
+              "sampledPixels": 247,
+              "worstPixel": {
+                "cssX": 1405,
+                "cssY": 16,
+                "backgroundRgb": [
+                  232,
+                  168,
+                  124
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            }
+          ],
+          "keyboardFocus": {
+            "reached": true,
+            "active": true,
+            "focusVisible": true,
+            "outline": "3px solid rgb(107, 66, 38)",
+            "outlineOffset": "3px",
+            "boxShadow": "none"
+          },
+          "screenshots": {
+            "original": "desktop-meny-original.png",
+            "background": "desktop-meny-background.png",
+            "review": "desktop-meny-review.png",
+            "focus": "desktop-meny-keyboard-focus.png"
+          }
+        },
+        {
+          "route": "/om-oss",
+          "url": "https://fikabaren-production.onrender.com/om-oss",
+          "elements": [
+            {
+              "selector": ".promo-close",
+              "tag": "BUTTON",
+              "text": "✕",
+              "ariaLabel": "Stäng erbjudandet",
+              "box": {
+                "x": 1399.578125,
+                "y": 12.796875,
+                "width": 24.421875,
+                "height": 26.3125
+              },
+              "textRects": [
+                {
+                  "x": 1405.578125,
+                  "y": 16.796875,
+                  "width": 12.421875,
+                  "height": 18
+                }
+              ],
+              "style": {
+                "color": "rgb(42, 28, 19)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "backgroundImage": "none",
+                "fontFamily": "Lato, \"Open Sans\", sans-serif",
+                "fontSize": "15.2px",
+                "fontWeight": "400",
+                "lineHeight": "24.32px",
+                "opacity": "1",
+                "textShadow": "none",
+                "filter": "none",
+                "mixBlendMode": "normal"
+              },
+              "ancestors": [
+                {
+                  "tag": "ASIDE",
+                  "class": "promo animate__animated animate__fadeInDown",
+                  "backgroundColor": "rgb(232, 168, 124)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "app",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "DIV",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "backgroundColor": "rgb(248, 241, 231)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "backgroundImage": "none",
+                  "opacity": "1"
+                }
+              ]
+            }
+          ],
+          "buttonAX": [
+            {
+              "role": "button",
+              "name": {
+                "type": "computedString",
+                "value": "Stäng erbjudandet",
+                "sources": [
+                  {
+                    "type": "relatedElement",
+                    "attribute": "aria-labelledby"
+                  },
+                  {
+                    "type": "attribute",
+                    "value": {
+                      "type": "computedString",
+                      "value": "Stäng erbjudandet"
+                    },
+                    "attribute": "aria-label",
+                    "attributeValue": {
+                      "type": "string",
+                      "value": "Stäng erbjudandet"
+                    }
+                  },
+                  {
+                    "type": "relatedElement",
+                    "superseded": true,
+                    "nativeSource": "label"
+                  },
+                  {
+                    "type": "contents",
+                    "value": {
+                      "type": "computedString",
+                      "value": "✕"
+                    },
+                    "superseded": true
+                  },
+                  {
+                    "type": "attribute",
+                    "attribute": "title",
+                    "superseded": true
+                  }
+                ]
+              },
+              "ignored": false,
+              "properties": [
+                {
+                  "name": "invalid",
+                  "value": {
+                    "type": "token",
+                    "value": "false"
+                  }
+                },
+                {
+                  "name": "focusable",
+                  "value": {
+                    "type": "booleanOrUndefined",
+                    "value": true
+                  }
+                }
+              ]
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".promo-close",
+              "textColor": "rgb(42, 28, 19)",
+              "fontSizePx": 15.2,
+              "fontWeight": "400",
+              "threshold": 4.5,
+              "minRectangleContrast": 8.103328711125124,
+              "maxRectangleContrast": 8.103328711125124,
+              "sampledPixels": 247,
+              "worstPixel": {
+                "cssX": 1405,
+                "cssY": 16,
+                "backgroundRgb": [
+                  232,
+                  168,
+                  124
+                ]
+              },
+              "conservativeRectangleThresholdMet": true,
+              "manualStatus": "pending-user-confirmation"
+            }
+          ],
+          "keyboardFocus": {
+            "reached": true,
+            "active": true,
+            "focusVisible": true,
+            "outline": "3px solid rgb(107, 66, 38)",
+            "outlineOffset": "3px",
+            "boxShadow": "none"
+          },
+          "screenshots": {
+            "original": "desktop-om-oss-original.png",
+            "background": "desktop-om-oss-background.png",
+            "review": "desktop-om-oss-review.png",
+            "focus": "desktop-om-oss-keyboard-focus.png"
+          }
+        }
+      ]
+    }
+  ],
+  "manualReviewStatus": "pending-user-confirmation",
+  "browser": "Edg/159.0.4402.55",
+  "deploymentAfter": {
+    "sha": "a53a4b9aeca912a8d8b18812ab1ec33d72c3478a",
+    "entryAssets": [
+      "/assets/index-CyI_Zlf4.js",
+      "/assets/jsx-runtime-BHjaDo2T.js",
+      "/assets/style-_NZKQ1I5.css"
+    ]
+  },
+  "finished": "2026-12-15T15:14:11.211Z"
+}

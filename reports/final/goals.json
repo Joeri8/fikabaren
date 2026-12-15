@@ -1,0 +1,67 @@
+{
+  "primaryComparison": "cold-cache medians; warm cache is reported separately",
+  "homepagePerformance": {
+    "baseline": 67,
+    "production": 86,
+    "improvementPoints": 19,
+    "requiredImprovementPoints": 20,
+    "alternativeScore": 90,
+    "pass": false
+  },
+  "lcpAtLeast30PercentLowerOnEveryPage": true,
+  "dataAtLeast30PercentLowerOnEveryPage": true,
+  "accessibilityAtLeast95AllPagesAndCacheModes": true,
+  "noConfirmedCriticalOrSeriousAxeViolations": true,
+  "manualReviewRequired": [
+    {
+      "page": "/",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".hero-text"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "perPage": [
+    {
+      "page": "/",
+      "lcpReductionPercent": 72.63407325259027,
+      "transferredBytesReductionPercent": 86.09827410745622,
+      "accessibility": 100,
+      "axeCritical": 0,
+      "axeSerious": 0
+    },
+    {
+      "page": "/meny",
+      "lcpReductionPercent": 61.84981010714199,
+      "transferredBytesReductionPercent": 81.21052995600104,
+      "accessibility": 100,
+      "axeCritical": 0,
+      "axeSerious": 0
+    },
+    {
+      "page": "/om-oss",
+      "lcpReductionPercent": 53.70779740414111,
+      "transferredBytesReductionPercent": 67.03227416229267,
+      "accessibility": 100,
+      "axeCritical": 0,
+      "axeSerious": 0
+    }
+  ],
+  "allNumericAndAutomatedTargetsMet": false
+}

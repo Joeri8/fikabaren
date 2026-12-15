@@ -3,9 +3,9 @@
 Fikabaren är webbplatsen för ett litet hantverksbageri och kafé. Applikationen är byggd med
 **React** och **Vite** och används som utgångspunkt i gruppuppgiften *Produktionsoptimerad frontend*.
 
-> ⚠️ Applikationen fungerar, men den är **inte** optimerad för produktion. Den innehåller
-> avsiktliga brister inom prestanda, leverans och tillgänglighet. Er uppgift är att mäta, hitta och
-> åtgärda dem.
+Resultatet av optimeringsarbetet finns i [slutrapporten](reports/final-pr13/README.md),
+med [screenshots före och efter](reports/screenshots/comparison.md).
+Genomförda ändringar och AI-användning beskrivs i [OPTIMIZATIONS.md](OPTIMIZATIONS.md).
 
 ## Sidor
 
