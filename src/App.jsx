@@ -25,7 +25,7 @@ export default function App() {
       <PromoBanner />
       <Header />
       <main className="content">
-        <Suspense fallback={<div className="page">Laddar sidan...</div>}>
+        <Suspense fallback={<div className="page page-loading">Laddar sidan...</div>}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/meny" element={<Menu />} />
