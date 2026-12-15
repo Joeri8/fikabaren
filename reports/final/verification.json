@@ -1,0 +1,108 @@
+{
+  "checkedAt": "2026-12-14T14:32:26.392Z",
+  "sources": {
+    "baseline": "reports/baseline/2026-12-14T11-47-09.565Z",
+    "production": "reports/production/2026-12-14T14-26-26.710Z"
+  },
+  "expectedProductionSha": "4285a93de721ba64b792e945e05fab3e422c3120",
+  "publishedVersion": {
+    "sha": "4285a93de721ba64b792e945e05fab3e422c3120",
+    "entryAssets": [
+      "/assets/index-Cxl0uYGx.js",
+      "/assets/jsx-runtime-BHjaDo2T.js",
+      "/assets/style-DEhXA5vu.css"
+    ]
+  },
+  "mergedBranches": [
+    {
+      "branch": "origin/feature/images",
+      "sha": "218309b7a088c193ff28ded895c2c328ee7048ad",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/javascript",
+      "sha": "5bad86db0205285b3f0ff5c745ba45d4746f65be",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/accessibility",
+      "sha": "523ef061e454d1566ed922c985f404985907b0ab",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/rendering",
+      "sha": "d75951072967e6763ce439ffdf5f01c4b31a3d18",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/caching",
+      "sha": "e59f7647ce4c251c8e3c3a1a1317fc4506e12954",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/ci-cd",
+      "sha": "f81b225e84717fb41ea88a6f29eda7e2c37a9df0",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/monitoring",
+      "sha": "3d128565b5f7b35142e5a3bb76774008cf79d8df",
+      "mergedIntoMain": true
+    },
+    {
+      "branch": "origin/feature/lighthouse",
+      "sha": "e904daca63e09803f23a761d31f9199fa18db5aa",
+      "mergedIntoMain": true
+    }
+  ],
+  "profile": {
+    "formFactor": "mobile",
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.56,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "throttlingMethod": "simulate",
+    "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+    "onlyCategories": [
+      "performance",
+      "accessibility"
+    ],
+    "maxWaitForLoad": 120000
+  },
+  "browser": "Edg/159.0.4402.55",
+  "node": "v24.19.0",
+  "os": "win32 10.0.26300",
+  "cpus": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+  "versions": {
+    "lighthouse": "13.8.0",
+    "puppeteer": "26.1.0",
+    "@axe-core/puppeteer": "4.14.1",
+    "axe-core": "4.14.1"
+  },
+  "baselineReportsReused": true,
+  "lighthouseReportsPerVersion": 30,
+  "axeReportsPerVersion": 3,
+  "groupsOfFivePerVersion": 6,
+  "allRawReportMetricAndMedianChecks": "passed",
+  "coldCacheRunsWithoutHitsPerVersion": 15,
+  "warmCacheRunsWithHitsPerVersion": 15,
+  "baselineMetadataGitHeadIsLocalNotDeployedSha": true,
+  "finalDocumentationChecks": {
+    "checkedAt": "2026-12-14T14:36:22.494Z",
+    "frontendDocumentationPreserved": true,
+    "localLinksValid": true,
+    "credentialAndUserPathScanFiles": 71,
+    "credentialAndUserPathFindings": []
+  }
+}

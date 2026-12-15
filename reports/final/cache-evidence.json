@@ -1,0 +1,547 @@
+{
+  "definition": "Direct cache responses / HTTP(S) responses; HTTP 304 revalidations listed separately and not added to the existing percentage.",
+  "baseline": [
+    {
+      "page": "/",
+      "run": 1,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 28,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-1-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 1,
+      "cache": "warm",
+      "directCacheResponses": 9,
+      "httpResponses": 27,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-1-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 2,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 28,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-2-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 2,
+      "cache": "warm",
+      "directCacheResponses": 9,
+      "httpResponses": 27,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-2-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 3,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 28,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-3-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 3,
+      "cache": "warm",
+      "directCacheResponses": 9,
+      "httpResponses": 27,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-3-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 4,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 28,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-4-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 4,
+      "cache": "warm",
+      "directCacheResponses": 9,
+      "httpResponses": 27,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-4-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 5,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 28,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-5-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 5,
+      "cache": "warm",
+      "directCacheResponses": 9,
+      "httpResponses": 27,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/home-5-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 1,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 24,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-1-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 1,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 23,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-1-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 2,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 24,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-2-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 2,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 23,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-2-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 3,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 24,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-3-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 3,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 23,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-3-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 4,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 24,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-4-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 4,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 23,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-4-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 5,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 24,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-5-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 5,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 23,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/meny-5-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 1,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 17,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-1-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 1,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-1-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 2,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 17,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-2-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 2,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-2-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 3,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 17,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-3-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 3,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-3-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 4,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 17,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-4-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 4,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-4-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 5,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 17,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-5-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 5,
+      "cache": "warm",
+      "directCacheResponses": 6,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/baseline/2026-12-14T11-47-09.565Z/om-oss-5-warm.network.json"
+    }
+  ],
+  "production": [
+    {
+      "page": "/",
+      "run": 1,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-1-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 1,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-1-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 2,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-2-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 2,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-2-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 3,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-3-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 3,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-3-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 4,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-4-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 4,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-4-warm.network.json"
+    },
+    {
+      "page": "/",
+      "run": 5,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-5-cold.network.json"
+    },
+    {
+      "page": "/",
+      "run": 5,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/home-5-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 1,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-1-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 1,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-1-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 2,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-2-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 2,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-2-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 3,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-3-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 3,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-3-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 4,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-4-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 4,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-4-warm.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 5,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 18,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-5-cold.network.json"
+    },
+    {
+      "page": "/meny",
+      "run": 5,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 17,
+      "revalidated304": 9,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/meny-5-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 1,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-1-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 1,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 15,
+      "revalidated304": 7,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-1-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 2,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-2-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 2,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 15,
+      "revalidated304": 7,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-2-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 3,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-3-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 3,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 15,
+      "revalidated304": 7,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-3-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 4,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-4-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 4,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 15,
+      "revalidated304": 7,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-4-warm.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 5,
+      "cache": "cold",
+      "directCacheResponses": 0,
+      "httpResponses": 16,
+      "revalidated304": 0,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-5-cold.network.json"
+    },
+    {
+      "page": "/om-oss",
+      "run": 5,
+      "cache": "warm",
+      "directCacheResponses": 8,
+      "httpResponses": 15,
+      "revalidated304": 7,
+      "networkLog": "reports/production/2026-12-14T14-26-26.710Z/om-oss-5-warm.network.json"
+    }
+  ]
+}

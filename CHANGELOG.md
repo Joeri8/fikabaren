@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+### Slutmätning – 2026-12-14
+
+- Senaste main och publicerad production verifierade som
+  `4285a93de721ba64b792e945e05fab3e422c3120`; alla optimeringsbrancher ingår.
+- Befintligt mätskript kördes för fem kalla och fem varma mätningar per sida
+  på tre produktionssidor samt tre axe-kontroller. Giltiga baseline-rapporter
+  återanvändes med samma mobilprofil, verktygs-/webbläsarversioner och dator.
+- Kalla Performance-medianer: 67 → 86 på `/`, 76 → 86 på `/meny`, 67 → 82 på
+  `/om-oss`. Startsidan klarar inte +20 eller 90: förbättringen är +19 poäng.
+- LCP och överförda byte minskade minst 30 % på alla tre sidor. Accessibility
+  blev 100 på samtliga sidor och axe hittade 0 regelbrott. Två hero-texter på
+  startsidan behöver fortfarande manuell kontrastbedömning (`incomplete`).
+- Kall/varm cache verifierades mot nätverksloggar. CLS-regression till cirka
+  0,226 på menyn och Om oss redovisas; inga extra frontendändringar gjordes.
+- Rådata sparade under `reports/production/2026-12-14T14-26-26.710Z/` och
+  full jämförelse, målkontroll och metod i [reports/final](reports/final/README.md).
+
 ### Tillagt
 
 - Automatiserade Lighthouse-/axe-baselinemätningar och rårapporter (redan i main).
@@ -35,8 +52,9 @@
 
 - Granska dokumentationsuppdateringen och kontrollera kommande schemalagda
   monitoringkörningar samt arkivera viktiga artifacts innan de löper ut.
-- Kontrollera att alla avsedda frontendoptimeringar är publicerade och att
-  rätt SHA används före slutmätningen. Inga slutresultat för senaste main
-  påstås utifrån de tidigare redovisade Actions-körningarna.
-- Kör slutmätning med befintligt mätskript och dokumentera jämförelsen.
+- Slutmätningen är genomförd och rätt publicerad SHA verifierad. Granska det
+  missade Performance-målet, undersök CLS-regressionen och gör den manuella
+  kontrastbedömningen innan full måluppfyllelse kan påstås.
+- Minsta föreslagna Performance-åtgärd är preload av startsidans hero-bild.
+  Ingen ändring är gjord och ingen förbättring utlovas utan ny mätserie.
 - Skapa sluttagg först efter granskning. Inga befintliga taggar ändras.

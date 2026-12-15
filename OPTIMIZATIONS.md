@@ -1,5 +1,75 @@
 # DevOps och mätningar – G-nivå
 
+## Slutmätning 2026-12-14 – production 4285a93
+
+Samtliga optimeringsbrancher är inmergade i senaste hämtade main,
+`4285a93de721ba64b792e945e05fab3e422c3120`. Samma SHA och rätt byggresurser
+verifierades mot Render före och efter slutmätningen. Befintligt mätskript
+kördes utan `--ci`. Giltig baseline återanvändes: fem kalla och fem varma
+Lighthouse-körningar per sida och version på `/`, `/meny` och `/om-oss` samt
+axe på de tre sidorna. Totalt ingår 60 Lighthouse-rapporter och sex axe-rapporter.
+
+Samma dator, Edge 159.0.4402.55, Node 24.19.0, Lighthouse 13.8.0, Puppeteer
+26.1.0 och axe-core 4.14.1 användes som vid baseline. Mobilprofilen och
+throttling-inställningarna jämfördes i alla rårapporter och var identiska.
+Ingen resursblockering, nya workflows eller frontendändringar infördes.
+
+### Före/efter – medianer med kall cache
+
+| Mått | / | /meny | /om-oss |
+|---|---:|---:|---:|
+| Performance | 67 → 86 | 76 → 86 | 67 → 82 |
+| Accessibility | 42 → 100 | 41 → 100 | 50 → 100 |
+| LCP, ms | 14045,046 → 3843,557 | 6394,132 → 2439,374 | 6837,968 → 3165,446 |
+| TBT, ms | 230 → 153 | 45,5 → 0 | 38 → 0 |
+| CLS | 0,085026 → 0,001402 | 0 → 0,226116 | 0,000944 → 0,226116 |
+| TTFB, ms | 10,8 → 19 | 11,7 → 21,3 | 13 → 13,4 |
+| Överförda byte | 4427738 → 615532 | 2255508 → 423798 | 1338594 → 441304 |
+| Requests | 28 → 18 | 24 → 18 | 17 → 16 |
+| Överförda JavaScript-byte | 802621 → 231899 | 802619 → 233087 | 802308 → 304492 |
+| Avkodade JavaScript-byte | 5245783 → 1683997 | 5245783 → 1685996 | 5245783 → 1891269 |
+| Axe-regelbrott | 10 → 0 | 10 → 0 | 10 → 0 |
+
+Alla kalla körningar hade noll direkta cacheträffar. Med varm cache ökade
+median cacheandel från 33,33 % till 47,06 % på startsidan, 26,09 % till
+47,06 % på menyn och 37,50 % till 53,33 % på Om oss. Alla 15 varma
+produktionskörningar återanvände faktiskt cache. HTTP 304-återvalideringar
+redovisas separat från den direkta cacheprocenten. Varm startsida fick
+Performance 98; kall och varm cache jämförs separat och blandas inte.
+
+### Måluppfyllelse och kvarvarande arbete
+
+- **Inte uppfyllt:** startsidan fick 86, alltså +19 poäng mot baseline 67.
+  Målet är +20 eller minst 90. Här krävs minst 87; en poäng saknas.
+- **Uppfyllt:** LCP minskade 72,63 %, 61,85 % och 53,71 % på respektive sida.
+  Överförd datamängd minskade 86,10 %, 81,21 % och 67,03 %. Alla klarar 30 %.
+- **Uppfyllt automatiskt:** Accessibility är 100 på samtliga sidor och axe
+  hittade inga regelbrott, därmed inga bekräftade critical/serious-fel.
+  Startsidan har dock en `incomplete`-regel för kontrast i `h1` och
+  `.hero-text` mot bildbakgrund. Manuell bedömning återstår; den räknas inte
+  som ett konstaterat fel och har inte förklarats godkänd utan kontroll.
+- **Regression:** CLS steg till cirka 0,226 på menyn och Om oss. Rapporten
+  pekar främst på att footern flyttas, med en mindre del från typsnitt.
+  Uppgiften anger ingen separat CLS-gräns, men försämringen redovisas.
+
+Minsta föreslagna åtgärd för startsidans Performance är att pröva preload av
+`/images/hero.webp` i initial HTML. Lighthouse visar att LCP-bilden redan har
+hög prioritet men inte kan upptäckas i initialdokumentet. Effekten är inte
+garanterad och måste verifieras med en ny mätserie efter en eventuell ändring.
+För CLS är reserverat utrymme för Suspense-laddningsläget ett litet förslag
+att undersöka; orsaken behöver bekräftas. Inget av förslagen är implementerat.
+
+Fullständiga kalla/varma tabeller, metod, begränsningar och cachebevis finns i
+[slutrapporten](reports/final/README.md). Exakta medianer och förändringar:
+[comparison.json](reports/final/comparison.json) och
+[comparison.csv](reports/final/comparison.csv). Verifierad deployment,
+branchhistorik, verktyg och rapportkontroller:
+[verification.json](reports/final/verification.json).
+
+De efterföljande avsnitten bevarar tidigare utvecklingshistorik, lokala tester
+och tidigare verifieringar. Formuleringar där slutmätning ännu väntar beskriver
+det tidigare skedet; den aktuella slutmätningen ovan ersätter den statusen.
+
 ## Rendering och typsnitt – feature/rendering
 
 **Problem:** Två Google Fonts-anrop, varav ett blockerande CSS-`@import`,
@@ -62,15 +132,17 @@ publicering väntar. **Slutsats:** Initial JS-fil blev mindre utan nya bibliotek
 
 ## Status och avgränsning
 
-Utvecklingen startade från `origin/main` af3dca7. Denna dokumentationsuppdatering
-utgår från senaste hämtade `origin/main` af90f00, 2026-12-14, som innehåller
-DevOps-arbetet och Jonatans bild-, JavaScript- och tillgänglighetsändringar.
+Utvecklingen startade från `origin/main` af3dca7. Den föregående
+dokumentationsuppdateringen utgick från af90f00. Slutmätningen ovan utgår från
+senaste hämtade `origin/main` 4285a93, som även innehåller Jonatans
+renderings-/typsnittsändringar, utöver bilder, JavaScript och tillgänglighet.
 Den sparade HTTP-efterverifieringen gäller tidigare deployment a79a744;
 Actions-resultaten nedan gäller de körningar användaren redovisat och är
 inte nya slutmätningar eller bevis för publicering av senaste main.
 Baseline-branschen och taggen `v0.1.0-baseline`
 ska lämnas oförändrade. Inga ändringar görs i `src/`, `public/` eller HTML-mallen.
-Jonatan ansvarar för frontendoptimeringarna. Inga slutmätningar har körts här.
+Jonatan ansvarar för frontendoptimeringarna. Slutmätningen har nu genomförts
+och redovisas ovan; de tidigare baseline- och HTTP-rapporterna är bevarade.
 
 ## HTTP-cache och routing – feature/caching
 
@@ -374,6 +446,12 @@ slutmätningar och skapade inga commits, merges, pushar eller taggar.
 Den senare Actions-redovisningen bygger på användarens verifierade uppgifter
 och kontroll av workflows på senaste main. Inga nya Actions-körningar,
 slutmätningar eller autentiserade API-anrop gjordes i det steget.
+I det efterföljande slutmätningssteget återanvändes befintligt mätskript och
+baselinedata. AI körde produktionsmätningen, räknade och kontrollerade medianer
+mot rårapporterna samt skrev jämförelse och måluppfyllelse. Ett missat
+Performance-mål och CLS-regressioner redovisas utan att välja bort körningar.
+Frontend/baseline ändrades inte och inga commits, pushar, merges eller taggar
+gjordes under slutmätningssteget.
 Fullständig separat uppgiftsmall för AI-redovisning finns inte i
 repot; denna redovisning behöver kompletteras om läraren har fler formkrav.
 
