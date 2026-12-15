@@ -5,13 +5,21 @@ Se även [screenshots före och efter](reports/screenshots/comparison.md).
 
 ## Bilder
 
+**Problem:** Ursprungliga bilder var för stora för webben.
+
 19 bilder konverterades till WebP och skalades ned. Bildfilerna minskade
 från 28,78 MB till 369 kB lokalt. Bilder längre ned på sidan laddas med lazy
 loading. Hero-bilden prioriteras och bildmått reserverar utrymme för bilderna.
 Det minskar överföringen och risken för layoutförskjutningar.
 [PR #6](https://github.com/Joeri8/fikabaren/pull/6).
 
+**Slutsats:** Betydligt mindre bildfiler. Den samlade kalla överföringen på
+startsidan minskade från 4 427 738 till 615 600 byte efter samtliga åtgärder;
+bildoptimeringens isolerade andel av vinsten har inte mätts.
+
 ## JavaScript
+
+**Problem:** Stor initial bundle, avstängd minifiering och onödig spårningskod.
 
 Vites standardminifiering aktiverades. Oanvänd spårning och dess jQuery-laddning
 togs bort. Sidor utanför startsidan laddas med React.lazy och Suspense, så
@@ -20,7 +28,12 @@ I de lokala byggjämförelserna minskade den initiala JS-filen från 4 682,35 kB
 till 1 681,08 kB; sidfiler tillkommer vid navigering.
 [PR #10](https://github.com/Joeri8/fikabaren/pull/10).
 
+**Slutsats:** Mindre initial kod och senare laddning av sidkod. Startsidan
+överförde 802 621 → 231 959 JS-byte med kall cache i slutjämförelsen.
+
 ## Rendering och typsnitt
+
+**Problem:** Dubbla fontanrop och sent upptäckt hero-bild; förskjutningar när innehåll laddades.
 
 Det dubbla Google Fonts-anropet och blockerande CSS-importen togs bort.
 Endast Lato, Playfair Display och Pacifico hämtas, med display=swap och
@@ -33,7 +46,13 @@ stället för efter en fördröjning. Det åtgärdade den stora CLS-försämring
 på menyn och Om oss i mätserien efteråt.
 [PR #13](https://github.com/Joeri8/fikabaren/pull/13), commit a53a4b9.
 
+**Slutsats:** Efter PR #13 gick startsidans kalla Performance från 86 till 88
+och undersidornas CLS från cirka 0,226 till 0 i median. Den globala hero-preloaden
+ökar dock överföringen på undersidorna; hela jämförelsen finns i slutrapporten.
+
 ## Tillgänglighet
+
+**Problem:** Axe visade namn-, kontrast- och semantikfel på alla tre sidor.
 
 Klickbara div/span ersattes med knappar eller länkar. Kontroller och diagram
 fick namn, rubriker och landmärken förbättrades, fokusmarkering återställdes
@@ -47,7 +66,14 @@ Beräknad kontrast och tillgängligt namn finns i
 Läsbarheten i datorvy, fokusmarkeringen och stängning med Enter/mellanslag
 har verifierats manuellt. Mobilvyn har inte granskats manuellt.
 
+**Slutsats:** Bekräftade axe-regelbrott minskade från 10 till 0 per sida och
+Accessibility från 42/41/50 till 100. Incomplete-fynd och mobilgranskningens
+begränsning kvarstår enligt granskningsunderlaget.
+
 ## Cache och leverans
+
+**Problem:** Direktlänkar till undersidor gav tidigare 404 och byggresurser
+saknade hash och lämplig lång cachepolicy.
 
 Hashade JS-/CSS-filer har Cache-Control: public, max-age=31536000, immutable.
 HTML, version.json och filer med fasta namn har no-cache, så att de
@@ -61,6 +87,10 @@ gzip/Brotli och Cloudflare-svar. Komprimering och CDN fanns redan före
 optimeringen. Underlag: [HTTP före](reports/devops/http-before.json),
 [HTTP efter](reports/devops/http-after.json) och
 [byggkontroll](reports/devops/build-assets.json).
+
+**Slutsats:** Meny och Om oss gick från HTTP 404 till 200 vid direktbesök i
+HTTP-före/efterkontrollen. Alla 15 varma slutkörningar återanvände cache;
+medianen överförd JS var 0 byte. Komprimering/CDN räknas inte som nyinförda vinster.
 
 ## CI/CD och monitoring
 
@@ -80,9 +110,10 @@ innan de löper ut. Tider och tidigare bekräftade Actions-körningar finns i
 OpenAI Codex användes 14–15 december 2026 för DevOps-konfiguration,
 kontrollskript, körning av mätningar och sammanställning av dokumentation och
 rapportbilder. Resultaten kommer från sparade Lighthouse-/axe-rapporter.
-Den manuella datorgranskningen utfördes av studenten. Den fullständiga
-uppgiftsmallen finns inte i repot; denna redovisning utgår från de krav som
-dokumenterats under arbetet.
+Den manuella datorgranskningen utfördes av studenten. Ett råd som behövde
+rättas var att korta dokumentationen innan hela uppgiften var känd. Då
+saknades obligatoriska reflektionsfrågor och vissa resultat/slutsatser per
+optimering; de har nu kompletterats.
 
 ## Referenser
 

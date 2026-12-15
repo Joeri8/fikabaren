@@ -3,9 +3,17 @@
 Fikabaren är webbplatsen för ett litet hantverksbageri och kafé. Applikationen är byggd med
 **React** och **Vite** och används som utgångspunkt i gruppuppgiften *Produktionsoptimerad frontend*.
 
-Resultatet av optimeringsarbetet finns i [slutrapporten](reports/final-pr13/README.md),
-med [screenshots före och efter](reports/screenshots/comparison.md).
-Genomförda ändringar och AI-användning beskrivs i [OPTIMIZATIONS.md](OPTIMIZATIONS.md).
+## Inlämning
+
+- [Teknisk rapport, två sidor (PDF)](reports/TECHNICAL-REPORT.pdf), [textversion](reports/TECHNICAL-REPORT.md).
+- [Screenshots före och efter](reports/screenshots/comparison.md).
+- [Fullständiga mätresultat](reports/final-pr13/README.md).
+- [Optimeringar och AI-redovisning](OPTIMIZATIONS.md).
+- [Baseline på Render](https://fikabaren-baseline.onrender.com).
+- [Optimerad version på Render](https://fikabaren-production.onrender.com).
+
+Mätningarna avser production a53a4b9. Versionstaggarna v0.2.0 och v1.0.0
+återstår; v0.1.0-baseline finns. Mobilvyn har inte granskats manuellt.
 
 ## Sidor
 
@@ -36,7 +44,7 @@ aldrig mot utvecklingsservern.
 
 Fikabaren är en Single Page Application och publiceras som en **Render Static Site**:
 
-- **Build command:** `npm ci && npm run build`
+- **Build command:** `npm ci && npm run build && node scripts/check-assets.mjs && node scripts/write-version.mjs`
 - **Publish directory:** `dist`
 - **Rewrite rule:** `/*` → `/index.html` (krävs för att direktlänkar som `/meny` ska fungera)
 

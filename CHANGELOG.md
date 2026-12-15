@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## Unreleased – planerad v1.0.0
 
 ### Optimeringar
 
@@ -23,3 +23,14 @@
 - Kall CLS-median: 0,000490 / 0 / 0. Tidigare numeriska och automatiska mål uppfyllda.
 - Läsbarhet i datorvy, fokus och stängning med Enter/mellanslag manuellt verifierade. Mobilvyn är inte manuellt granskad.
 - [Slutrapport](reports/final-pr13/README.md) och [screenshots före/efter](reports/screenshots/comparison.md). Tidigare rapporter och baseline är bevarade.
+
+## v0.2.0 – planerad mellanversion
+
+Första optimerade mätserien före PR #13 avser commit 4285a93.
+Performance med kall cache var 86 / 86 / 82. Rapporten är sparad i
+[reports/final](reports/final/README.md). Git-taggen är ännu inte skapad.
+
+## v0.1.0-baseline
+
+Ursprunglig applikation, separat branch och Render-tjänst. Taggen är bevarad.
+[Baselineresultat](reports/baseline/README.md).
